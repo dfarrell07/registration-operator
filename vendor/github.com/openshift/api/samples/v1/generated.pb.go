@@ -20,9 +20,11 @@ import (
 )
 
 // Reference imports to suppress errors if they are not otherwise used.
-var _ = proto.Marshal
-var _ = fmt.Errorf
-var _ = math.Inf
+var (
+	_ = proto.Marshal
+	_ = fmt.Errorf
+	_ = math.Inf
+)
 
 // This is a compile-time assertion to ensure that this generated file
 // is compatible with the proto package it is being compiled against.
@@ -35,9 +37,11 @@ func (*Config) ProtoMessage() {}
 func (*Config) Descriptor() ([]byte, []int) {
 	return fileDescriptor_67d62912ac03ce1e, []int{0}
 }
+
 func (m *Config) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *Config) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -46,12 +50,15 @@ func (m *Config) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *Config) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Config.Merge(m, src)
 }
+
 func (m *Config) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *Config) XXX_DiscardUnknown() {
 	xxx_messageInfo_Config.DiscardUnknown(m)
 }
@@ -63,9 +70,11 @@ func (*ConfigCondition) ProtoMessage() {}
 func (*ConfigCondition) Descriptor() ([]byte, []int) {
 	return fileDescriptor_67d62912ac03ce1e, []int{1}
 }
+
 func (m *ConfigCondition) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ConfigCondition) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -74,12 +83,15 @@ func (m *ConfigCondition) XXX_Marshal(b []byte, deterministic bool) ([]byte, err
 	}
 	return b[:n], nil
 }
+
 func (m *ConfigCondition) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ConfigCondition.Merge(m, src)
 }
+
 func (m *ConfigCondition) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ConfigCondition) XXX_DiscardUnknown() {
 	xxx_messageInfo_ConfigCondition.DiscardUnknown(m)
 }
@@ -91,9 +103,11 @@ func (*ConfigList) ProtoMessage() {}
 func (*ConfigList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_67d62912ac03ce1e, []int{2}
 }
+
 func (m *ConfigList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ConfigList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -102,12 +116,15 @@ func (m *ConfigList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *ConfigList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ConfigList.Merge(m, src)
 }
+
 func (m *ConfigList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ConfigList) XXX_DiscardUnknown() {
 	xxx_messageInfo_ConfigList.DiscardUnknown(m)
 }
@@ -119,9 +136,11 @@ func (*ConfigSpec) ProtoMessage() {}
 func (*ConfigSpec) Descriptor() ([]byte, []int) {
 	return fileDescriptor_67d62912ac03ce1e, []int{3}
 }
+
 func (m *ConfigSpec) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ConfigSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -130,12 +149,15 @@ func (m *ConfigSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *ConfigSpec) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ConfigSpec.Merge(m, src)
 }
+
 func (m *ConfigSpec) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ConfigSpec) XXX_DiscardUnknown() {
 	xxx_messageInfo_ConfigSpec.DiscardUnknown(m)
 }
@@ -147,9 +169,11 @@ func (*ConfigStatus) ProtoMessage() {}
 func (*ConfigStatus) Descriptor() ([]byte, []int) {
 	return fileDescriptor_67d62912ac03ce1e, []int{4}
 }
+
 func (m *ConfigStatus) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ConfigStatus) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -158,12 +182,15 @@ func (m *ConfigStatus) XXX_Marshal(b []byte, deterministic bool) ([]byte, error)
 	}
 	return b[:n], nil
 }
+
 func (m *ConfigStatus) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ConfigStatus.Merge(m, src)
 }
+
 func (m *ConfigStatus) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ConfigStatus) XXX_DiscardUnknown() {
 	xxx_messageInfo_ConfigStatus.DiscardUnknown(m)
 }
@@ -550,6 +577,7 @@ func encodeVarintGenerated(dAtA []byte, offset int, v uint64) int {
 	dAtA[offset] = uint8(v)
 	return base
 }
+
 func (m *Config) Size() (n int) {
 	if m == nil {
 		return 0
@@ -676,14 +704,17 @@ func (m *ConfigStatus) Size() (n int) {
 func sovGenerated(x uint64) (n int) {
 	return (math_bits.Len64(x|1) + 6) / 7
 }
+
 func sozGenerated(x uint64) (n int) {
 	return sovGenerated(uint64((x << 1) ^ uint64((int64(x) >> 63))))
 }
+
 func (this *Config) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&Config{`,
+	s := strings.Join([]string{
+		`&Config{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Spec:` + strings.Replace(strings.Replace(this.Spec.String(), "ConfigSpec", "ConfigSpec", 1), `&`, ``, 1) + `,`,
 		`Status:` + strings.Replace(strings.Replace(this.Status.String(), "ConfigStatus", "ConfigStatus", 1), `&`, ``, 1) + `,`,
@@ -691,11 +722,13 @@ func (this *Config) String() string {
 	}, "")
 	return s
 }
+
 func (this *ConfigCondition) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ConfigCondition{`,
+	s := strings.Join([]string{
+		`&ConfigCondition{`,
 		`Type:` + fmt.Sprintf("%v", this.Type) + `,`,
 		`Status:` + fmt.Sprintf("%v", this.Status) + `,`,
 		`LastUpdateTime:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.LastUpdateTime), "Time", "v1.Time", 1), `&`, ``, 1) + `,`,
@@ -706,6 +739,7 @@ func (this *ConfigCondition) String() string {
 	}, "")
 	return s
 }
+
 func (this *ConfigList) String() string {
 	if this == nil {
 		return "nil"
@@ -715,18 +749,21 @@ func (this *ConfigList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "Config", "Config", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&ConfigList{`,
+	s := strings.Join([]string{
+		`&ConfigList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *ConfigSpec) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ConfigSpec{`,
+	s := strings.Join([]string{
+		`&ConfigSpec{`,
 		`ManagementState:` + fmt.Sprintf("%v", this.ManagementState) + `,`,
 		`SamplesRegistry:` + fmt.Sprintf("%v", this.SamplesRegistry) + `,`,
 		`Architectures:` + fmt.Sprintf("%v", this.Architectures) + `,`,
@@ -736,6 +773,7 @@ func (this *ConfigSpec) String() string {
 	}, "")
 	return s
 }
+
 func (this *ConfigStatus) String() string {
 	if this == nil {
 		return "nil"
@@ -745,7 +783,8 @@ func (this *ConfigStatus) String() string {
 		repeatedStringForConditions += strings.Replace(strings.Replace(f.String(), "ConfigCondition", "ConfigCondition", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForConditions += "}"
-	s := strings.Join([]string{`&ConfigStatus{`,
+	s := strings.Join([]string{
+		`&ConfigStatus{`,
 		`ManagementState:` + fmt.Sprintf("%v", this.ManagementState) + `,`,
 		`Conditions:` + repeatedStringForConditions + `,`,
 		`SamplesRegistry:` + fmt.Sprintf("%v", this.SamplesRegistry) + `,`,
@@ -757,6 +796,7 @@ func (this *ConfigStatus) String() string {
 	}, "")
 	return s
 }
+
 func valueToStringGenerated(v interface{}) string {
 	rv := reflect.ValueOf(v)
 	if rv.IsNil() {
@@ -765,6 +805,7 @@ func valueToStringGenerated(v interface{}) string {
 	pv := reflect.Indirect(rv).Interface()
 	return fmt.Sprintf("*%v", pv)
 }
+
 func (m *Config) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -917,6 +958,7 @@ func (m *Config) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ConfigCondition) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1164,6 +1206,7 @@ func (m *ConfigCondition) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ConfigList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1284,6 +1327,7 @@ func (m *ConfigList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ConfigSpec) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1497,6 +1541,7 @@ func (m *ConfigSpec) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ConfigStatus) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1776,6 +1821,7 @@ func (m *ConfigStatus) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func skipGenerated(dAtA []byte) (n int, err error) {
 	l := len(dAtA)
 	iNdEx := 0

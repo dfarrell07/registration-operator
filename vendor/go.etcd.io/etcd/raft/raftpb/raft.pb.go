@@ -33,9 +33,11 @@ import (
 )
 
 // Reference imports to suppress errors if they are not otherwise used.
-var _ = proto.Marshal
-var _ = fmt.Errorf
-var _ = math.Inf
+var (
+	_ = proto.Marshal
+	_ = fmt.Errorf
+	_ = math.Inf
+)
 
 // This is a compile-time assertion to ensure that this generated file
 // is compatible with the proto package it is being compiled against.
@@ -56,6 +58,7 @@ var EntryType_name = map[int32]string{
 	1: "EntryConfChange",
 	2: "EntryConfChangeV2",
 }
+
 var EntryType_value = map[string]int32{
 	"EntryNormal":       0,
 	"EntryConfChange":   1,
@@ -67,9 +70,11 @@ func (x EntryType) Enum() *EntryType {
 	*p = x
 	return p
 }
+
 func (x EntryType) String() string {
 	return proto.EnumName(EntryType_name, int32(x))
 }
+
 func (x *EntryType) UnmarshalJSON(data []byte) error {
 	value, err := proto.UnmarshalJSONEnum(EntryType_value, data, "EntryType")
 	if err != nil {
@@ -125,6 +130,7 @@ var MessageType_name = map[int32]string{
 	17: "MsgPreVote",
 	18: "MsgPreVoteResp",
 }
+
 var MessageType_value = map[string]int32{
 	"MsgHup":            0,
 	"MsgBeat":           1,
@@ -152,9 +158,11 @@ func (x MessageType) Enum() *MessageType {
 	*p = x
 	return p
 }
+
 func (x MessageType) String() string {
 	return proto.EnumName(MessageType_name, int32(x))
 }
+
 func (x *MessageType) UnmarshalJSON(data []byte) error {
 	value, err := proto.UnmarshalJSONEnum(MessageType_value, data, "MessageType")
 	if err != nil {
@@ -192,6 +200,7 @@ var ConfChangeTransition_name = map[int32]string{
 	1: "ConfChangeTransitionJointImplicit",
 	2: "ConfChangeTransitionJointExplicit",
 }
+
 var ConfChangeTransition_value = map[string]int32{
 	"ConfChangeTransitionAuto":          0,
 	"ConfChangeTransitionJointImplicit": 1,
@@ -203,9 +212,11 @@ func (x ConfChangeTransition) Enum() *ConfChangeTransition {
 	*p = x
 	return p
 }
+
 func (x ConfChangeTransition) String() string {
 	return proto.EnumName(ConfChangeTransition_name, int32(x))
 }
+
 func (x *ConfChangeTransition) UnmarshalJSON(data []byte) error {
 	value, err := proto.UnmarshalJSONEnum(ConfChangeTransition_value, data, "ConfChangeTransition")
 	if err != nil {
@@ -231,6 +242,7 @@ var ConfChangeType_name = map[int32]string{
 	2: "ConfChangeUpdateNode",
 	3: "ConfChangeAddLearnerNode",
 }
+
 var ConfChangeType_value = map[string]int32{
 	"ConfChangeAddNode":        0,
 	"ConfChangeRemoveNode":     1,
@@ -243,9 +255,11 @@ func (x ConfChangeType) Enum() *ConfChangeType {
 	*p = x
 	return p
 }
+
 func (x ConfChangeType) String() string {
 	return proto.EnumName(ConfChangeType_name, int32(x))
 }
+
 func (x *ConfChangeType) UnmarshalJSON(data []byte) error {
 	value, err := proto.UnmarshalJSONEnum(ConfChangeType_value, data, "ConfChangeType")
 	if err != nil {
@@ -436,6 +450,7 @@ func init() {
 	proto.RegisterEnum("raftpb.ConfChangeTransition", ConfChangeTransition_name, ConfChangeTransition_value)
 	proto.RegisterEnum("raftpb.ConfChangeType", ConfChangeType_name, ConfChangeType_value)
 }
+
 func (m *Entry) Marshal() (dAtA []byte, err error) {
 	size := m.Size()
 	dAtA = make([]byte, size)
@@ -822,6 +837,7 @@ func encodeVarintRaft(dAtA []byte, offset int, v uint64) int {
 	dAtA[offset] = uint8(v)
 	return offset + 1
 }
+
 func (m *Entry) Size() (n int) {
 	var l int
 	_ = l
@@ -995,9 +1011,11 @@ func sovRaft(x uint64) (n int) {
 	}
 	return n
 }
+
 func sozRaft(x uint64) (n int) {
 	return sovRaft(uint64((x << 1) ^ uint64((int64(x) >> 63))))
 }
+
 func (m *Entry) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1137,6 +1155,7 @@ func (m *Entry) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *SnapshotMetadata) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1256,6 +1275,7 @@ func (m *SnapshotMetadata) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *Snapshot) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1368,6 +1388,7 @@ func (m *Snapshot) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *Message) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1683,6 +1704,7 @@ func (m *Message) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *HardState) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1791,6 +1813,7 @@ func (m *HardState) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ConfState) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2110,6 +2133,7 @@ func (m *ConfState) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ConfChange) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2249,6 +2273,7 @@ func (m *ConfChange) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ConfChangeSingle) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2338,6 +2363,7 @@ func (m *ConfChangeSingle) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ConfChangeV2) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2470,6 +2496,7 @@ func (m *ConfChangeV2) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func skipRaft(dAtA []byte) (n int, err error) {
 	l := len(dAtA)
 	iNdEx := 0

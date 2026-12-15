@@ -41,8 +41,7 @@ type ProjectSpec struct {
 	ProjectRequestTemplate TemplateReference `json:"projectRequestTemplate"`
 }
 
-type ProjectStatus struct {
-}
+type ProjectStatus struct{}
 
 // +k8s:deepcopy-gen:interfaces=k8s.io/apimachinery/pkg/runtime.Object
 

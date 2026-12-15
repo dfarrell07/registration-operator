@@ -338,7 +338,8 @@ func (n *klusterletController) sync(ctx context.Context, controllerContext facto
 	_, _, _ = helpers.UpdateKlusterletStatus(ctx, n.klusterletClient, klusterletName,
 		helpers.UpdateKlusterletConditionFn(metav1.Condition{
 			Type: klusterletApplied, Status: metav1.ConditionTrue, Reason: "KlusterletApplied",
-			Message: "Klusterlet Component Applied"}),
+			Message: "Klusterlet Component Applied",
+		}),
 		helpers.UpdateKlusterletGenerationsFn(registrationGeneration, workGeneration),
 		func(oldStatus *operatorapiv1.KlusterletStatus) error {
 			oldStatus.ObservedGeneration = observedKlusterletGeneration

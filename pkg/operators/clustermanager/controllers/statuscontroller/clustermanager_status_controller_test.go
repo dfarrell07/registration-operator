@@ -144,5 +144,4 @@ func TestSyncStatus(t *testing.T) {
 			c.validateActions(t, fakeOperatorClient.Actions())
 		})
 	}
-
 }

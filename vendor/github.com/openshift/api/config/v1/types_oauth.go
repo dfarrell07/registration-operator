@@ -39,8 +39,7 @@ type OAuthSpec struct {
 }
 
 // OAuthStatus shows current known state of OAuth server in the cluster
-type OAuthStatus struct {
-	// TODO Fill in with status of identityProviders and templates (and maybe tokenConfig)
+type OAuthStatus struct { // TODO Fill in with status of identityProviders and templates (and maybe tokenConfig)
 }
 
 // TokenConfig holds the necessary configuration options for authorization and access tokens

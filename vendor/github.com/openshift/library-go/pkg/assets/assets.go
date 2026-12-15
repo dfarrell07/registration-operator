@@ -13,9 +13,9 @@ import (
 type Permission os.FileMode
 
 const (
-	PermissionDirectoryDefault Permission = 0755
-	PermissionFileDefault      Permission = 0644
-	PermissionFileRestricted   Permission = 0600
+	PermissionDirectoryDefault Permission = 0o755
+	PermissionFileDefault      Permission = 0o644
+	PermissionFileRestricted   Permission = 0o600
 )
 
 // Asset defines a single static asset.

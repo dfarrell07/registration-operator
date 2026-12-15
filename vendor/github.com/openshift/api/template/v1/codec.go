@@ -7,8 +7,10 @@ import (
 	"github.com/openshift/api/pkg/serialization"
 )
 
-var _ runtime.NestedObjectDecoder = &Template{}
-var _ runtime.NestedObjectEncoder = &Template{}
+var (
+	_ runtime.NestedObjectDecoder = &Template{}
+	_ runtime.NestedObjectEncoder = &Template{}
+)
 
 // DecodeNestedObjects decodes the object as a runtime.Unknown with JSON content.
 func (c *Template) DecodeNestedObjects(d runtime.Decoder) error {
@@ -23,6 +25,7 @@ func (c *Template) DecodeNestedObjects(d runtime.Decoder) error {
 	}
 	return nil
 }
+
 func (c *Template) EncodeNestedObjects(e runtime.Encoder) error {
 	for i := range c.Objects {
 		if err := serialization.EncodeNestedRawExtension(unstructured.UnstructuredJSONScheme, &c.Objects[i]); err != nil {

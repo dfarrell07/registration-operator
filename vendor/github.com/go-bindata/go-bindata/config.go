@@ -192,7 +192,7 @@ func (c *Config) validate() error {
 		// sure the directory it is to be in exists.
 		dir, _ := filepath.Split(c.Output)
 		if dir != "" {
-			err = os.MkdirAll(dir, 0744)
+			err = os.MkdirAll(dir, 0o744)
 
 			if err != nil {
 				return fmt.Errorf("Create output directory: %v", err)

@@ -54,6 +54,7 @@ func (g combinedConfigMapInterface) Get(_ context.Context, name string, options 
 	}
 	return ret.DeepCopy(), nil
 }
+
 func (g combinedConfigMapInterface) List(_ context.Context, options metav1.ListOptions) (*corev1.ConfigMapList, error) {
 	if !equality.Semantic.DeepEqual(options, emptyListOptions) {
 		return nil, fmt.Errorf("ListOptions are not honored by cached client: %#v", options)

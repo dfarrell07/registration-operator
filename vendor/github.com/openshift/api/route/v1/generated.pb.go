@@ -20,9 +20,11 @@ import (
 )
 
 // Reference imports to suppress errors if they are not otherwise used.
-var _ = proto.Marshal
-var _ = fmt.Errorf
-var _ = math.Inf
+var (
+	_ = proto.Marshal
+	_ = fmt.Errorf
+	_ = math.Inf
+)
 
 // This is a compile-time assertion to ensure that this generated file
 // is compatible with the proto package it is being compiled against.
@@ -35,9 +37,11 @@ func (*Route) ProtoMessage() {}
 func (*Route) Descriptor() ([]byte, []int) {
 	return fileDescriptor_373b8fa7ff738721, []int{0}
 }
+
 func (m *Route) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *Route) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -46,12 +50,15 @@ func (m *Route) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *Route) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Route.Merge(m, src)
 }
+
 func (m *Route) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *Route) XXX_DiscardUnknown() {
 	xxx_messageInfo_Route.DiscardUnknown(m)
 }
@@ -63,9 +70,11 @@ func (*RouteIngress) ProtoMessage() {}
 func (*RouteIngress) Descriptor() ([]byte, []int) {
 	return fileDescriptor_373b8fa7ff738721, []int{1}
 }
+
 func (m *RouteIngress) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *RouteIngress) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -74,12 +83,15 @@ func (m *RouteIngress) XXX_Marshal(b []byte, deterministic bool) ([]byte, error)
 	}
 	return b[:n], nil
 }
+
 func (m *RouteIngress) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_RouteIngress.Merge(m, src)
 }
+
 func (m *RouteIngress) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *RouteIngress) XXX_DiscardUnknown() {
 	xxx_messageInfo_RouteIngress.DiscardUnknown(m)
 }
@@ -91,9 +103,11 @@ func (*RouteIngressCondition) ProtoMessage() {}
 func (*RouteIngressCondition) Descriptor() ([]byte, []int) {
 	return fileDescriptor_373b8fa7ff738721, []int{2}
 }
+
 func (m *RouteIngressCondition) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *RouteIngressCondition) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -102,12 +116,15 @@ func (m *RouteIngressCondition) XXX_Marshal(b []byte, deterministic bool) ([]byt
 	}
 	return b[:n], nil
 }
+
 func (m *RouteIngressCondition) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_RouteIngressCondition.Merge(m, src)
 }
+
 func (m *RouteIngressCondition) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *RouteIngressCondition) XXX_DiscardUnknown() {
 	xxx_messageInfo_RouteIngressCondition.DiscardUnknown(m)
 }
@@ -119,9 +136,11 @@ func (*RouteList) ProtoMessage() {}
 func (*RouteList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_373b8fa7ff738721, []int{3}
 }
+
 func (m *RouteList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *RouteList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -130,12 +149,15 @@ func (m *RouteList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *RouteList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_RouteList.Merge(m, src)
 }
+
 func (m *RouteList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *RouteList) XXX_DiscardUnknown() {
 	xxx_messageInfo_RouteList.DiscardUnknown(m)
 }
@@ -147,9 +169,11 @@ func (*RoutePort) ProtoMessage() {}
 func (*RoutePort) Descriptor() ([]byte, []int) {
 	return fileDescriptor_373b8fa7ff738721, []int{4}
 }
+
 func (m *RoutePort) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *RoutePort) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -158,12 +182,15 @@ func (m *RoutePort) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *RoutePort) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_RoutePort.Merge(m, src)
 }
+
 func (m *RoutePort) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *RoutePort) XXX_DiscardUnknown() {
 	xxx_messageInfo_RoutePort.DiscardUnknown(m)
 }
@@ -175,9 +202,11 @@ func (*RouteSpec) ProtoMessage() {}
 func (*RouteSpec) Descriptor() ([]byte, []int) {
 	return fileDescriptor_373b8fa7ff738721, []int{5}
 }
+
 func (m *RouteSpec) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *RouteSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -186,12 +215,15 @@ func (m *RouteSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *RouteSpec) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_RouteSpec.Merge(m, src)
 }
+
 func (m *RouteSpec) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *RouteSpec) XXX_DiscardUnknown() {
 	xxx_messageInfo_RouteSpec.DiscardUnknown(m)
 }
@@ -203,9 +235,11 @@ func (*RouteStatus) ProtoMessage() {}
 func (*RouteStatus) Descriptor() ([]byte, []int) {
 	return fileDescriptor_373b8fa7ff738721, []int{6}
 }
+
 func (m *RouteStatus) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *RouteStatus) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -214,12 +248,15 @@ func (m *RouteStatus) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) 
 	}
 	return b[:n], nil
 }
+
 func (m *RouteStatus) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_RouteStatus.Merge(m, src)
 }
+
 func (m *RouteStatus) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *RouteStatus) XXX_DiscardUnknown() {
 	xxx_messageInfo_RouteStatus.DiscardUnknown(m)
 }
@@ -231,9 +268,11 @@ func (*RouteTargetReference) ProtoMessage() {}
 func (*RouteTargetReference) Descriptor() ([]byte, []int) {
 	return fileDescriptor_373b8fa7ff738721, []int{7}
 }
+
 func (m *RouteTargetReference) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *RouteTargetReference) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -242,12 +281,15 @@ func (m *RouteTargetReference) XXX_Marshal(b []byte, deterministic bool) ([]byte
 	}
 	return b[:n], nil
 }
+
 func (m *RouteTargetReference) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_RouteTargetReference.Merge(m, src)
 }
+
 func (m *RouteTargetReference) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *RouteTargetReference) XXX_DiscardUnknown() {
 	xxx_messageInfo_RouteTargetReference.DiscardUnknown(m)
 }
@@ -259,9 +301,11 @@ func (*RouterShard) ProtoMessage() {}
 func (*RouterShard) Descriptor() ([]byte, []int) {
 	return fileDescriptor_373b8fa7ff738721, []int{8}
 }
+
 func (m *RouterShard) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *RouterShard) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -270,12 +314,15 @@ func (m *RouterShard) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) 
 	}
 	return b[:n], nil
 }
+
 func (m *RouterShard) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_RouterShard.Merge(m, src)
 }
+
 func (m *RouterShard) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *RouterShard) XXX_DiscardUnknown() {
 	xxx_messageInfo_RouterShard.DiscardUnknown(m)
 }
@@ -287,9 +334,11 @@ func (*TLSConfig) ProtoMessage() {}
 func (*TLSConfig) Descriptor() ([]byte, []int) {
 	return fileDescriptor_373b8fa7ff738721, []int{9}
 }
+
 func (m *TLSConfig) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *TLSConfig) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -298,12 +347,15 @@ func (m *TLSConfig) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *TLSConfig) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_TLSConfig.Merge(m, src)
 }
+
 func (m *TLSConfig) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *TLSConfig) XXX_DiscardUnknown() {
 	xxx_messageInfo_TLSConfig.DiscardUnknown(m)
 }
@@ -912,6 +964,7 @@ func encodeVarintGenerated(dAtA []byte, offset int, v uint64) int {
 	dAtA[offset] = uint8(v)
 	return base
 }
+
 func (m *Route) Size() (n int) {
 	if m == nil {
 		return 0
@@ -1100,14 +1153,17 @@ func (m *TLSConfig) Size() (n int) {
 func sovGenerated(x uint64) (n int) {
 	return (math_bits.Len64(x|1) + 6) / 7
 }
+
 func sozGenerated(x uint64) (n int) {
 	return sovGenerated(uint64((x << 1) ^ uint64((int64(x) >> 63))))
 }
+
 func (this *Route) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&Route{`,
+	s := strings.Join([]string{
+		`&Route{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Spec:` + strings.Replace(strings.Replace(this.Spec.String(), "RouteSpec", "RouteSpec", 1), `&`, ``, 1) + `,`,
 		`Status:` + strings.Replace(strings.Replace(this.Status.String(), "RouteStatus", "RouteStatus", 1), `&`, ``, 1) + `,`,
@@ -1115,6 +1171,7 @@ func (this *Route) String() string {
 	}, "")
 	return s
 }
+
 func (this *RouteIngress) String() string {
 	if this == nil {
 		return "nil"
@@ -1124,7 +1181,8 @@ func (this *RouteIngress) String() string {
 		repeatedStringForConditions += strings.Replace(strings.Replace(f.String(), "RouteIngressCondition", "RouteIngressCondition", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForConditions += "}"
-	s := strings.Join([]string{`&RouteIngress{`,
+	s := strings.Join([]string{
+		`&RouteIngress{`,
 		`Host:` + fmt.Sprintf("%v", this.Host) + `,`,
 		`RouterName:` + fmt.Sprintf("%v", this.RouterName) + `,`,
 		`Conditions:` + repeatedStringForConditions + `,`,
@@ -1134,11 +1192,13 @@ func (this *RouteIngress) String() string {
 	}, "")
 	return s
 }
+
 func (this *RouteIngressCondition) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&RouteIngressCondition{`,
+	s := strings.Join([]string{
+		`&RouteIngressCondition{`,
 		`Type:` + fmt.Sprintf("%v", this.Type) + `,`,
 		`Status:` + fmt.Sprintf("%v", this.Status) + `,`,
 		`Reason:` + fmt.Sprintf("%v", this.Reason) + `,`,
@@ -1148,6 +1208,7 @@ func (this *RouteIngressCondition) String() string {
 	}, "")
 	return s
 }
+
 func (this *RouteList) String() string {
 	if this == nil {
 		return "nil"
@@ -1157,23 +1218,27 @@ func (this *RouteList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "Route", "Route", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&RouteList{`,
+	s := strings.Join([]string{
+		`&RouteList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *RoutePort) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&RoutePort{`,
+	s := strings.Join([]string{
+		`&RoutePort{`,
 		`TargetPort:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.TargetPort), "IntOrString", "intstr.IntOrString", 1), `&`, ``, 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *RouteSpec) String() string {
 	if this == nil {
 		return "nil"
@@ -1183,7 +1248,8 @@ func (this *RouteSpec) String() string {
 		repeatedStringForAlternateBackends += strings.Replace(strings.Replace(f.String(), "RouteTargetReference", "RouteTargetReference", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForAlternateBackends += "}"
-	s := strings.Join([]string{`&RouteSpec{`,
+	s := strings.Join([]string{
+		`&RouteSpec{`,
 		`Host:` + fmt.Sprintf("%v", this.Host) + `,`,
 		`Path:` + fmt.Sprintf("%v", this.Path) + `,`,
 		`To:` + strings.Replace(strings.Replace(this.To.String(), "RouteTargetReference", "RouteTargetReference", 1), `&`, ``, 1) + `,`,
@@ -1196,6 +1262,7 @@ func (this *RouteSpec) String() string {
 	}, "")
 	return s
 }
+
 func (this *RouteStatus) String() string {
 	if this == nil {
 		return "nil"
@@ -1205,17 +1272,20 @@ func (this *RouteStatus) String() string {
 		repeatedStringForIngress += strings.Replace(strings.Replace(f.String(), "RouteIngress", "RouteIngress", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForIngress += "}"
-	s := strings.Join([]string{`&RouteStatus{`,
+	s := strings.Join([]string{
+		`&RouteStatus{`,
 		`Ingress:` + repeatedStringForIngress + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *RouteTargetReference) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&RouteTargetReference{`,
+	s := strings.Join([]string{
+		`&RouteTargetReference{`,
 		`Kind:` + fmt.Sprintf("%v", this.Kind) + `,`,
 		`Name:` + fmt.Sprintf("%v", this.Name) + `,`,
 		`Weight:` + valueToStringGenerated(this.Weight) + `,`,
@@ -1223,22 +1293,26 @@ func (this *RouteTargetReference) String() string {
 	}, "")
 	return s
 }
+
 func (this *RouterShard) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&RouterShard{`,
+	s := strings.Join([]string{
+		`&RouterShard{`,
 		`ShardName:` + fmt.Sprintf("%v", this.ShardName) + `,`,
 		`DNSSuffix:` + fmt.Sprintf("%v", this.DNSSuffix) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *TLSConfig) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&TLSConfig{`,
+	s := strings.Join([]string{
+		`&TLSConfig{`,
 		`Termination:` + fmt.Sprintf("%v", this.Termination) + `,`,
 		`Certificate:` + fmt.Sprintf("%v", this.Certificate) + `,`,
 		`Key:` + fmt.Sprintf("%v", this.Key) + `,`,
@@ -1249,6 +1323,7 @@ func (this *TLSConfig) String() string {
 	}, "")
 	return s
 }
+
 func valueToStringGenerated(v interface{}) string {
 	rv := reflect.ValueOf(v)
 	if rv.IsNil() {
@@ -1257,6 +1332,7 @@ func valueToStringGenerated(v interface{}) string {
 	pv := reflect.Indirect(rv).Interface()
 	return fmt.Sprintf("*%v", pv)
 }
+
 func (m *Route) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1409,6 +1485,7 @@ func (m *Route) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *RouteIngress) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1624,6 +1701,7 @@ func (m *RouteIngress) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *RouteIngressCondition) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1841,6 +1919,7 @@ func (m *RouteIngressCondition) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *RouteList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1961,6 +2040,7 @@ func (m *RouteList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *RoutePort) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2047,6 +2127,7 @@ func (m *RoutePort) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *RouteSpec) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2367,6 +2448,7 @@ func (m *RouteSpec) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *RouteStatus) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2454,6 +2536,7 @@ func (m *RouteStatus) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *RouteTargetReference) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2591,6 +2674,7 @@ func (m *RouteTargetReference) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *RouterShard) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2708,6 +2792,7 @@ func (m *RouterShard) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *TLSConfig) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2953,6 +3038,7 @@ func (m *TLSConfig) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func skipGenerated(dAtA []byte) (n int, err error) {
 	l := len(dAtA)
 	iNdEx := 0

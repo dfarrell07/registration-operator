@@ -234,7 +234,6 @@ func TestDeleteCRD(t *testing.T) {
 		}
 		return true, &apiextensionsv1.CustomResourceDefinition{}, errors.NewNotFound(
 			apiextensionsv1.Resource("customresourcedefinitions"), crdNames[0])
-
 	})
 	syncContext := testinghelper.NewFakeSyncContext(t, "testhub")
 	err := controller.controller.sync(nil, syncContext)

@@ -12,6 +12,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
+//go:build darwin
 // +build darwin
 
 package fileutil
@@ -35,7 +36,8 @@ func preallocFixed(f *os.File, sizeInBytes int64) error {
 	fstore := &syscall.Fstore_t{
 		Flags:   syscall.F_ALLOCATEALL,
 		Posmode: syscall.F_PEOFPOSMODE,
-		Length:  sizeInBytes}
+		Length:  sizeInBytes,
+	}
 	p := unsafe.Pointer(fstore)
 	_, _, errno := syscall.Syscall(syscall.SYS_FCNTL, f.Fd(), uintptr(syscall.F_PREALLOCATE), uintptr(p))
 	if errno == 0 || errno == syscall.ENOTSUP {

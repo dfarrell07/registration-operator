@@ -18,9 +18,11 @@ import (
 )
 
 // Reference imports to suppress errors if they are not otherwise used.
-var _ = proto.Marshal
-var _ = fmt.Errorf
-var _ = math.Inf
+var (
+	_ = proto.Marshal
+	_ = fmt.Errorf
+	_ = math.Inf
+)
 
 // This is a compile-time assertion to ensure that this generated file
 // is compatible with the proto package it is being compiled against.
@@ -33,9 +35,11 @@ func (*Group) ProtoMessage() {}
 func (*Group) Descriptor() ([]byte, []int) {
 	return fileDescriptor_ea159b02d89a1362, []int{0}
 }
+
 func (m *Group) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *Group) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -44,12 +48,15 @@ func (m *Group) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *Group) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Group.Merge(m, src)
 }
+
 func (m *Group) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *Group) XXX_DiscardUnknown() {
 	xxx_messageInfo_Group.DiscardUnknown(m)
 }
@@ -61,9 +68,11 @@ func (*GroupList) ProtoMessage() {}
 func (*GroupList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_ea159b02d89a1362, []int{1}
 }
+
 func (m *GroupList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *GroupList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -72,12 +81,15 @@ func (m *GroupList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *GroupList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_GroupList.Merge(m, src)
 }
+
 func (m *GroupList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *GroupList) XXX_DiscardUnknown() {
 	xxx_messageInfo_GroupList.DiscardUnknown(m)
 }
@@ -89,9 +101,11 @@ func (*Identity) ProtoMessage() {}
 func (*Identity) Descriptor() ([]byte, []int) {
 	return fileDescriptor_ea159b02d89a1362, []int{2}
 }
+
 func (m *Identity) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *Identity) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -100,12 +114,15 @@ func (m *Identity) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *Identity) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Identity.Merge(m, src)
 }
+
 func (m *Identity) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *Identity) XXX_DiscardUnknown() {
 	xxx_messageInfo_Identity.DiscardUnknown(m)
 }
@@ -117,9 +134,11 @@ func (*IdentityList) ProtoMessage() {}
 func (*IdentityList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_ea159b02d89a1362, []int{3}
 }
+
 func (m *IdentityList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *IdentityList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -128,12 +147,15 @@ func (m *IdentityList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error)
 	}
 	return b[:n], nil
 }
+
 func (m *IdentityList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_IdentityList.Merge(m, src)
 }
+
 func (m *IdentityList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *IdentityList) XXX_DiscardUnknown() {
 	xxx_messageInfo_IdentityList.DiscardUnknown(m)
 }
@@ -145,9 +167,11 @@ func (*OptionalNames) ProtoMessage() {}
 func (*OptionalNames) Descriptor() ([]byte, []int) {
 	return fileDescriptor_ea159b02d89a1362, []int{4}
 }
+
 func (m *OptionalNames) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *OptionalNames) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -156,12 +180,15 @@ func (m *OptionalNames) XXX_Marshal(b []byte, deterministic bool) ([]byte, error
 	}
 	return b[:n], nil
 }
+
 func (m *OptionalNames) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_OptionalNames.Merge(m, src)
 }
+
 func (m *OptionalNames) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *OptionalNames) XXX_DiscardUnknown() {
 	xxx_messageInfo_OptionalNames.DiscardUnknown(m)
 }
@@ -173,9 +200,11 @@ func (*User) ProtoMessage() {}
 func (*User) Descriptor() ([]byte, []int) {
 	return fileDescriptor_ea159b02d89a1362, []int{5}
 }
+
 func (m *User) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *User) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -184,12 +213,15 @@ func (m *User) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *User) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_User.Merge(m, src)
 }
+
 func (m *User) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *User) XXX_DiscardUnknown() {
 	xxx_messageInfo_User.DiscardUnknown(m)
 }
@@ -201,9 +233,11 @@ func (*UserIdentityMapping) ProtoMessage() {}
 func (*UserIdentityMapping) Descriptor() ([]byte, []int) {
 	return fileDescriptor_ea159b02d89a1362, []int{6}
 }
+
 func (m *UserIdentityMapping) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *UserIdentityMapping) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -212,12 +246,15 @@ func (m *UserIdentityMapping) XXX_Marshal(b []byte, deterministic bool) ([]byte,
 	}
 	return b[:n], nil
 }
+
 func (m *UserIdentityMapping) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_UserIdentityMapping.Merge(m, src)
 }
+
 func (m *UserIdentityMapping) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *UserIdentityMapping) XXX_DiscardUnknown() {
 	xxx_messageInfo_UserIdentityMapping.DiscardUnknown(m)
 }
@@ -229,9 +266,11 @@ func (*UserList) ProtoMessage() {}
 func (*UserList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_ea159b02d89a1362, []int{7}
 }
+
 func (m *UserList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *UserList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -240,12 +279,15 @@ func (m *UserList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *UserList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_UserList.Merge(m, src)
 }
+
 func (m *UserList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *UserList) XXX_DiscardUnknown() {
 	xxx_messageInfo_UserList.DiscardUnknown(m)
 }
@@ -733,6 +775,7 @@ func encodeVarintGenerated(dAtA []byte, offset int, v uint64) int {
 	dAtA[offset] = uint8(v)
 	return base
 }
+
 func (m *Group) Size() (n int) {
 	if m == nil {
 		return 0
@@ -882,20 +925,24 @@ func (m *UserList) Size() (n int) {
 func sovGenerated(x uint64) (n int) {
 	return (math_bits.Len64(x|1) + 6) / 7
 }
+
 func sozGenerated(x uint64) (n int) {
 	return sovGenerated(uint64((x << 1) ^ uint64((int64(x) >> 63))))
 }
+
 func (this *Group) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&Group{`,
+	s := strings.Join([]string{
+		`&Group{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Users:` + strings.Replace(fmt.Sprintf("%v", this.Users), "OptionalNames", "OptionalNames", 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *GroupList) String() string {
 	if this == nil {
 		return "nil"
@@ -905,13 +952,15 @@ func (this *GroupList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "Group", "Group", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&GroupList{`,
+	s := strings.Join([]string{
+		`&GroupList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *Identity) String() string {
 	if this == nil {
 		return "nil"
@@ -926,7 +975,8 @@ func (this *Identity) String() string {
 		mapStringForExtra += fmt.Sprintf("%v: %v,", k, this.Extra[k])
 	}
 	mapStringForExtra += "}"
-	s := strings.Join([]string{`&Identity{`,
+	s := strings.Join([]string{
+		`&Identity{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`ProviderName:` + fmt.Sprintf("%v", this.ProviderName) + `,`,
 		`ProviderUserName:` + fmt.Sprintf("%v", this.ProviderUserName) + `,`,
@@ -936,6 +986,7 @@ func (this *Identity) String() string {
 	}, "")
 	return s
 }
+
 func (this *IdentityList) String() string {
 	if this == nil {
 		return "nil"
@@ -945,18 +996,21 @@ func (this *IdentityList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "Identity", "Identity", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&IdentityList{`,
+	s := strings.Join([]string{
+		`&IdentityList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *User) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&User{`,
+	s := strings.Join([]string{
+		`&User{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`FullName:` + fmt.Sprintf("%v", this.FullName) + `,`,
 		`Identities:` + fmt.Sprintf("%v", this.Identities) + `,`,
@@ -965,11 +1019,13 @@ func (this *User) String() string {
 	}, "")
 	return s
 }
+
 func (this *UserIdentityMapping) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&UserIdentityMapping{`,
+	s := strings.Join([]string{
+		`&UserIdentityMapping{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Identity:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.Identity), "ObjectReference", "v11.ObjectReference", 1), `&`, ``, 1) + `,`,
 		`User:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.User), "ObjectReference", "v11.ObjectReference", 1), `&`, ``, 1) + `,`,
@@ -977,6 +1033,7 @@ func (this *UserIdentityMapping) String() string {
 	}, "")
 	return s
 }
+
 func (this *UserList) String() string {
 	if this == nil {
 		return "nil"
@@ -986,13 +1043,15 @@ func (this *UserList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "User", "User", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&UserList{`,
+	s := strings.Join([]string{
+		`&UserList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func valueToStringGenerated(v interface{}) string {
 	rv := reflect.ValueOf(v)
 	if rv.IsNil() {
@@ -1001,6 +1060,7 @@ func valueToStringGenerated(v interface{}) string {
 	pv := reflect.Indirect(rv).Interface()
 	return fmt.Sprintf("*%v", pv)
 }
+
 func (m *Group) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1123,6 +1183,7 @@ func (m *Group) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *GroupList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1243,6 +1304,7 @@ func (m *GroupList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *Identity) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1553,6 +1615,7 @@ func (m *Identity) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *IdentityList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1673,6 +1736,7 @@ func (m *IdentityList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *OptionalNames) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1758,6 +1822,7 @@ func (m *OptionalNames) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *User) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1940,6 +2005,7 @@ func (m *User) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *UserIdentityMapping) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2092,6 +2158,7 @@ func (m *UserIdentityMapping) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *UserList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2212,6 +2279,7 @@ func (m *UserList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func skipGenerated(dAtA []byte) (n int, err error) {
 	l := len(dAtA)
 	iNdEx := 0

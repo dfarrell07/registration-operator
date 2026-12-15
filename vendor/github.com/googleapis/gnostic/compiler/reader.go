@@ -27,13 +27,17 @@ import (
 	yaml "gopkg.in/yaml.v2"
 )
 
-var fileCache map[string][]byte
-var infoCache map[string]interface{}
-var count int64
+var (
+	fileCache map[string][]byte
+	infoCache map[string]interface{}
+	count     int64
+)
 
-var verboseReader = false
-var fileCacheEnable = true
-var infoCacheEnable = true
+var (
+	verboseReader   = false
+	fileCacheEnable = true
+	infoCacheEnable = true
+)
 
 func initializeFileCache() {
 	if fileCache == nil {

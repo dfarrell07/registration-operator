@@ -42,7 +42,7 @@ func BlockToFile(path string, block *pem.Block, mode os.FileMode) error {
 	if err != nil {
 		return err
 	}
-	if err := os.MkdirAll(filepath.Dir(path), os.FileMode(0755)); err != nil {
+	if err := os.MkdirAll(filepath.Dir(path), os.FileMode(0o755)); err != nil {
 		return err
 	}
 	return ioutil.WriteFile(path, b, mode)

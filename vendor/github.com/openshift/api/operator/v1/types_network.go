@@ -21,8 +21,7 @@ type Network struct {
 
 // NetworkStatus is currently unused. Instead, status
 // is reported in the Network.config.openshift.io object.
-type NetworkStatus struct {
-}
+type NetworkStatus struct{}
 
 // +k8s:deepcopy-gen:interfaces=k8s.io/apimachinery/pkg/runtime.Object
 

@@ -34,8 +34,7 @@ type ManagedClusterSet struct {
 }
 
 // ManagedClusterSetSpec describes the attributes of the ManagedClusterSet
-type ManagedClusterSetSpec struct {
-}
+type ManagedClusterSetSpec struct{}
 
 // ManagedClusterSetStatus represents the current status of the ManagedClusterSet.
 type ManagedClusterSetStatus struct {

@@ -73,9 +73,7 @@ const (
 	limitsUnlimited = "unlimited"
 )
 
-var (
-	limitsDelimiter = regexp.MustCompile("  +")
-)
+var limitsDelimiter = regexp.MustCompile("  +")
 
 // NewLimits returns the current soft limits of the process.
 //

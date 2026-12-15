@@ -33,8 +33,7 @@ type IngressSpec struct {
 	Domain string `json:"domain"`
 }
 
-type IngressStatus struct {
-}
+type IngressStatus struct{}
 
 // +k8s:deepcopy-gen:interfaces=k8s.io/apimachinery/pkg/runtime.Object
 

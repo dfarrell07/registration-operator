@@ -729,7 +729,7 @@ type OAuthConfig struct {
 	// AlwaysShowProviderSelection will force the provider selection page to render even when there is only a single provider.
 	AlwaysShowProviderSelection bool `json:"alwaysShowProviderSelection"`
 
-	//IdentityProviders is an ordered list of ways for a user to identify themselves
+	// IdentityProviders is an ordered list of ways for a user to identify themselves
 	IdentityProviders []IdentityProvider `json:"identityProviders"`
 
 	// GrantConfig describes how to handle grants

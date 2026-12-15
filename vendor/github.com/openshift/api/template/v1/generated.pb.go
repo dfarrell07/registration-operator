@@ -21,9 +21,11 @@ import (
 )
 
 // Reference imports to suppress errors if they are not otherwise used.
-var _ = proto.Marshal
-var _ = fmt.Errorf
-var _ = math.Inf
+var (
+	_ = proto.Marshal
+	_ = fmt.Errorf
+	_ = math.Inf
+)
 
 // This is a compile-time assertion to ensure that this generated file
 // is compatible with the proto package it is being compiled against.
@@ -36,9 +38,11 @@ func (*BrokerTemplateInstance) ProtoMessage() {}
 func (*BrokerTemplateInstance) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8d3ee9f55fa8363e, []int{0}
 }
+
 func (m *BrokerTemplateInstance) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *BrokerTemplateInstance) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -47,12 +51,15 @@ func (m *BrokerTemplateInstance) XXX_Marshal(b []byte, deterministic bool) ([]by
 	}
 	return b[:n], nil
 }
+
 func (m *BrokerTemplateInstance) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_BrokerTemplateInstance.Merge(m, src)
 }
+
 func (m *BrokerTemplateInstance) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *BrokerTemplateInstance) XXX_DiscardUnknown() {
 	xxx_messageInfo_BrokerTemplateInstance.DiscardUnknown(m)
 }
@@ -64,9 +71,11 @@ func (*BrokerTemplateInstanceList) ProtoMessage() {}
 func (*BrokerTemplateInstanceList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8d3ee9f55fa8363e, []int{1}
 }
+
 func (m *BrokerTemplateInstanceList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *BrokerTemplateInstanceList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -75,12 +84,15 @@ func (m *BrokerTemplateInstanceList) XXX_Marshal(b []byte, deterministic bool) (
 	}
 	return b[:n], nil
 }
+
 func (m *BrokerTemplateInstanceList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_BrokerTemplateInstanceList.Merge(m, src)
 }
+
 func (m *BrokerTemplateInstanceList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *BrokerTemplateInstanceList) XXX_DiscardUnknown() {
 	xxx_messageInfo_BrokerTemplateInstanceList.DiscardUnknown(m)
 }
@@ -92,9 +104,11 @@ func (*BrokerTemplateInstanceSpec) ProtoMessage() {}
 func (*BrokerTemplateInstanceSpec) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8d3ee9f55fa8363e, []int{2}
 }
+
 func (m *BrokerTemplateInstanceSpec) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *BrokerTemplateInstanceSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -103,12 +117,15 @@ func (m *BrokerTemplateInstanceSpec) XXX_Marshal(b []byte, deterministic bool) (
 	}
 	return b[:n], nil
 }
+
 func (m *BrokerTemplateInstanceSpec) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_BrokerTemplateInstanceSpec.Merge(m, src)
 }
+
 func (m *BrokerTemplateInstanceSpec) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *BrokerTemplateInstanceSpec) XXX_DiscardUnknown() {
 	xxx_messageInfo_BrokerTemplateInstanceSpec.DiscardUnknown(m)
 }
@@ -120,9 +137,11 @@ func (*ExtraValue) ProtoMessage() {}
 func (*ExtraValue) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8d3ee9f55fa8363e, []int{3}
 }
+
 func (m *ExtraValue) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ExtraValue) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -131,12 +150,15 @@ func (m *ExtraValue) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *ExtraValue) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ExtraValue.Merge(m, src)
 }
+
 func (m *ExtraValue) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ExtraValue) XXX_DiscardUnknown() {
 	xxx_messageInfo_ExtraValue.DiscardUnknown(m)
 }
@@ -148,9 +170,11 @@ func (*Parameter) ProtoMessage() {}
 func (*Parameter) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8d3ee9f55fa8363e, []int{4}
 }
+
 func (m *Parameter) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *Parameter) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -159,12 +183,15 @@ func (m *Parameter) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *Parameter) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Parameter.Merge(m, src)
 }
+
 func (m *Parameter) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *Parameter) XXX_DiscardUnknown() {
 	xxx_messageInfo_Parameter.DiscardUnknown(m)
 }
@@ -176,9 +203,11 @@ func (*Template) ProtoMessage() {}
 func (*Template) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8d3ee9f55fa8363e, []int{5}
 }
+
 func (m *Template) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *Template) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -187,12 +216,15 @@ func (m *Template) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *Template) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Template.Merge(m, src)
 }
+
 func (m *Template) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *Template) XXX_DiscardUnknown() {
 	xxx_messageInfo_Template.DiscardUnknown(m)
 }
@@ -204,9 +236,11 @@ func (*TemplateInstance) ProtoMessage() {}
 func (*TemplateInstance) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8d3ee9f55fa8363e, []int{6}
 }
+
 func (m *TemplateInstance) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *TemplateInstance) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -215,12 +249,15 @@ func (m *TemplateInstance) XXX_Marshal(b []byte, deterministic bool) ([]byte, er
 	}
 	return b[:n], nil
 }
+
 func (m *TemplateInstance) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_TemplateInstance.Merge(m, src)
 }
+
 func (m *TemplateInstance) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *TemplateInstance) XXX_DiscardUnknown() {
 	xxx_messageInfo_TemplateInstance.DiscardUnknown(m)
 }
@@ -232,9 +269,11 @@ func (*TemplateInstanceCondition) ProtoMessage() {}
 func (*TemplateInstanceCondition) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8d3ee9f55fa8363e, []int{7}
 }
+
 func (m *TemplateInstanceCondition) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *TemplateInstanceCondition) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -243,12 +282,15 @@ func (m *TemplateInstanceCondition) XXX_Marshal(b []byte, deterministic bool) ([
 	}
 	return b[:n], nil
 }
+
 func (m *TemplateInstanceCondition) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_TemplateInstanceCondition.Merge(m, src)
 }
+
 func (m *TemplateInstanceCondition) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *TemplateInstanceCondition) XXX_DiscardUnknown() {
 	xxx_messageInfo_TemplateInstanceCondition.DiscardUnknown(m)
 }
@@ -260,9 +302,11 @@ func (*TemplateInstanceList) ProtoMessage() {}
 func (*TemplateInstanceList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8d3ee9f55fa8363e, []int{8}
 }
+
 func (m *TemplateInstanceList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *TemplateInstanceList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -271,12 +315,15 @@ func (m *TemplateInstanceList) XXX_Marshal(b []byte, deterministic bool) ([]byte
 	}
 	return b[:n], nil
 }
+
 func (m *TemplateInstanceList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_TemplateInstanceList.Merge(m, src)
 }
+
 func (m *TemplateInstanceList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *TemplateInstanceList) XXX_DiscardUnknown() {
 	xxx_messageInfo_TemplateInstanceList.DiscardUnknown(m)
 }
@@ -288,9 +335,11 @@ func (*TemplateInstanceObject) ProtoMessage() {}
 func (*TemplateInstanceObject) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8d3ee9f55fa8363e, []int{9}
 }
+
 func (m *TemplateInstanceObject) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *TemplateInstanceObject) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -299,12 +348,15 @@ func (m *TemplateInstanceObject) XXX_Marshal(b []byte, deterministic bool) ([]by
 	}
 	return b[:n], nil
 }
+
 func (m *TemplateInstanceObject) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_TemplateInstanceObject.Merge(m, src)
 }
+
 func (m *TemplateInstanceObject) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *TemplateInstanceObject) XXX_DiscardUnknown() {
 	xxx_messageInfo_TemplateInstanceObject.DiscardUnknown(m)
 }
@@ -316,9 +368,11 @@ func (*TemplateInstanceRequester) ProtoMessage() {}
 func (*TemplateInstanceRequester) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8d3ee9f55fa8363e, []int{10}
 }
+
 func (m *TemplateInstanceRequester) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *TemplateInstanceRequester) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -327,12 +381,15 @@ func (m *TemplateInstanceRequester) XXX_Marshal(b []byte, deterministic bool) ([
 	}
 	return b[:n], nil
 }
+
 func (m *TemplateInstanceRequester) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_TemplateInstanceRequester.Merge(m, src)
 }
+
 func (m *TemplateInstanceRequester) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *TemplateInstanceRequester) XXX_DiscardUnknown() {
 	xxx_messageInfo_TemplateInstanceRequester.DiscardUnknown(m)
 }
@@ -344,9 +401,11 @@ func (*TemplateInstanceSpec) ProtoMessage() {}
 func (*TemplateInstanceSpec) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8d3ee9f55fa8363e, []int{11}
 }
+
 func (m *TemplateInstanceSpec) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *TemplateInstanceSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -355,12 +414,15 @@ func (m *TemplateInstanceSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte
 	}
 	return b[:n], nil
 }
+
 func (m *TemplateInstanceSpec) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_TemplateInstanceSpec.Merge(m, src)
 }
+
 func (m *TemplateInstanceSpec) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *TemplateInstanceSpec) XXX_DiscardUnknown() {
 	xxx_messageInfo_TemplateInstanceSpec.DiscardUnknown(m)
 }
@@ -372,9 +434,11 @@ func (*TemplateInstanceStatus) ProtoMessage() {}
 func (*TemplateInstanceStatus) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8d3ee9f55fa8363e, []int{12}
 }
+
 func (m *TemplateInstanceStatus) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *TemplateInstanceStatus) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -383,12 +447,15 @@ func (m *TemplateInstanceStatus) XXX_Marshal(b []byte, deterministic bool) ([]by
 	}
 	return b[:n], nil
 }
+
 func (m *TemplateInstanceStatus) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_TemplateInstanceStatus.Merge(m, src)
 }
+
 func (m *TemplateInstanceStatus) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *TemplateInstanceStatus) XXX_DiscardUnknown() {
 	xxx_messageInfo_TemplateInstanceStatus.DiscardUnknown(m)
 }
@@ -400,9 +467,11 @@ func (*TemplateList) ProtoMessage() {}
 func (*TemplateList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8d3ee9f55fa8363e, []int{13}
 }
+
 func (m *TemplateList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *TemplateList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -411,12 +480,15 @@ func (m *TemplateList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error)
 	}
 	return b[:n], nil
 }
+
 func (m *TemplateList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_TemplateList.Merge(m, src)
 }
+
 func (m *TemplateList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *TemplateList) XXX_DiscardUnknown() {
 	xxx_messageInfo_TemplateList.DiscardUnknown(m)
 }
@@ -1276,6 +1348,7 @@ func encodeVarintGenerated(dAtA []byte, offset int, v uint64) int {
 	dAtA[offset] = uint8(v)
 	return base
 }
+
 func (m *BrokerTemplateInstance) Size() (n int) {
 	if m == nil {
 		return 0
@@ -1545,20 +1618,24 @@ func (m *TemplateList) Size() (n int) {
 func sovGenerated(x uint64) (n int) {
 	return (math_bits.Len64(x|1) + 6) / 7
 }
+
 func sozGenerated(x uint64) (n int) {
 	return sovGenerated(uint64((x << 1) ^ uint64((int64(x) >> 63))))
 }
+
 func (this *BrokerTemplateInstance) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&BrokerTemplateInstance{`,
+	s := strings.Join([]string{
+		`&BrokerTemplateInstance{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Spec:` + strings.Replace(strings.Replace(this.Spec.String(), "BrokerTemplateInstanceSpec", "BrokerTemplateInstanceSpec", 1), `&`, ``, 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *BrokerTemplateInstanceList) String() string {
 	if this == nil {
 		return "nil"
@@ -1568,18 +1645,21 @@ func (this *BrokerTemplateInstanceList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "BrokerTemplateInstance", "BrokerTemplateInstance", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&BrokerTemplateInstanceList{`,
+	s := strings.Join([]string{
+		`&BrokerTemplateInstanceList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *BrokerTemplateInstanceSpec) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&BrokerTemplateInstanceSpec{`,
+	s := strings.Join([]string{
+		`&BrokerTemplateInstanceSpec{`,
 		`TemplateInstance:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.TemplateInstance), "ObjectReference", "v11.ObjectReference", 1), `&`, ``, 1) + `,`,
 		`Secret:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.Secret), "ObjectReference", "v11.ObjectReference", 1), `&`, ``, 1) + `,`,
 		`BindingIDs:` + fmt.Sprintf("%v", this.BindingIDs) + `,`,
@@ -1587,11 +1667,13 @@ func (this *BrokerTemplateInstanceSpec) String() string {
 	}, "")
 	return s
 }
+
 func (this *Parameter) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&Parameter{`,
+	s := strings.Join([]string{
+		`&Parameter{`,
 		`Name:` + fmt.Sprintf("%v", this.Name) + `,`,
 		`DisplayName:` + fmt.Sprintf("%v", this.DisplayName) + `,`,
 		`Description:` + fmt.Sprintf("%v", this.Description) + `,`,
@@ -1603,6 +1685,7 @@ func (this *Parameter) String() string {
 	}, "")
 	return s
 }
+
 func (this *Template) String() string {
 	if this == nil {
 		return "nil"
@@ -1627,7 +1710,8 @@ func (this *Template) String() string {
 		mapStringForObjectLabels += fmt.Sprintf("%v: %v,", k, this.ObjectLabels[k])
 	}
 	mapStringForObjectLabels += "}"
-	s := strings.Join([]string{`&Template{`,
+	s := strings.Join([]string{
+		`&Template{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Message:` + fmt.Sprintf("%v", this.Message) + `,`,
 		`Objects:` + repeatedStringForObjects + `,`,
@@ -1637,11 +1721,13 @@ func (this *Template) String() string {
 	}, "")
 	return s
 }
+
 func (this *TemplateInstance) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&TemplateInstance{`,
+	s := strings.Join([]string{
+		`&TemplateInstance{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Spec:` + strings.Replace(strings.Replace(this.Spec.String(), "TemplateInstanceSpec", "TemplateInstanceSpec", 1), `&`, ``, 1) + `,`,
 		`Status:` + strings.Replace(strings.Replace(this.Status.String(), "TemplateInstanceStatus", "TemplateInstanceStatus", 1), `&`, ``, 1) + `,`,
@@ -1649,11 +1735,13 @@ func (this *TemplateInstance) String() string {
 	}, "")
 	return s
 }
+
 func (this *TemplateInstanceCondition) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&TemplateInstanceCondition{`,
+	s := strings.Join([]string{
+		`&TemplateInstanceCondition{`,
 		`Type:` + fmt.Sprintf("%v", this.Type) + `,`,
 		`Status:` + fmt.Sprintf("%v", this.Status) + `,`,
 		`LastTransitionTime:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.LastTransitionTime), "Time", "v1.Time", 1), `&`, ``, 1) + `,`,
@@ -1663,6 +1751,7 @@ func (this *TemplateInstanceCondition) String() string {
 	}, "")
 	return s
 }
+
 func (this *TemplateInstanceList) String() string {
 	if this == nil {
 		return "nil"
@@ -1672,23 +1761,27 @@ func (this *TemplateInstanceList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "TemplateInstance", "TemplateInstance", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&TemplateInstanceList{`,
+	s := strings.Join([]string{
+		`&TemplateInstanceList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *TemplateInstanceObject) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&TemplateInstanceObject{`,
+	s := strings.Join([]string{
+		`&TemplateInstanceObject{`,
 		`Ref:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.Ref), "ObjectReference", "v11.ObjectReference", 1), `&`, ``, 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *TemplateInstanceRequester) String() string {
 	if this == nil {
 		return "nil"
@@ -1703,7 +1796,8 @@ func (this *TemplateInstanceRequester) String() string {
 		mapStringForExtra += fmt.Sprintf("%v: %v,", k, this.Extra[k])
 	}
 	mapStringForExtra += "}"
-	s := strings.Join([]string{`&TemplateInstanceRequester{`,
+	s := strings.Join([]string{
+		`&TemplateInstanceRequester{`,
 		`Username:` + fmt.Sprintf("%v", this.Username) + `,`,
 		`UID:` + fmt.Sprintf("%v", this.UID) + `,`,
 		`Groups:` + fmt.Sprintf("%v", this.Groups) + `,`,
@@ -1712,11 +1806,13 @@ func (this *TemplateInstanceRequester) String() string {
 	}, "")
 	return s
 }
+
 func (this *TemplateInstanceSpec) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&TemplateInstanceSpec{`,
+	s := strings.Join([]string{
+		`&TemplateInstanceSpec{`,
 		`Template:` + strings.Replace(strings.Replace(this.Template.String(), "Template", "Template", 1), `&`, ``, 1) + `,`,
 		`Secret:` + strings.Replace(fmt.Sprintf("%v", this.Secret), "LocalObjectReference", "v11.LocalObjectReference", 1) + `,`,
 		`Requester:` + strings.Replace(this.Requester.String(), "TemplateInstanceRequester", "TemplateInstanceRequester", 1) + `,`,
@@ -1724,6 +1820,7 @@ func (this *TemplateInstanceSpec) String() string {
 	}, "")
 	return s
 }
+
 func (this *TemplateInstanceStatus) String() string {
 	if this == nil {
 		return "nil"
@@ -1738,13 +1835,15 @@ func (this *TemplateInstanceStatus) String() string {
 		repeatedStringForObjects += strings.Replace(strings.Replace(f.String(), "TemplateInstanceObject", "TemplateInstanceObject", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForObjects += "}"
-	s := strings.Join([]string{`&TemplateInstanceStatus{`,
+	s := strings.Join([]string{
+		`&TemplateInstanceStatus{`,
 		`Conditions:` + repeatedStringForConditions + `,`,
 		`Objects:` + repeatedStringForObjects + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *TemplateList) String() string {
 	if this == nil {
 		return "nil"
@@ -1754,13 +1853,15 @@ func (this *TemplateList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "Template", "Template", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&TemplateList{`,
+	s := strings.Join([]string{
+		`&TemplateList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func valueToStringGenerated(v interface{}) string {
 	rv := reflect.ValueOf(v)
 	if rv.IsNil() {
@@ -1769,6 +1870,7 @@ func valueToStringGenerated(v interface{}) string {
 	pv := reflect.Indirect(rv).Interface()
 	return fmt.Sprintf("*%v", pv)
 }
+
 func (m *BrokerTemplateInstance) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1888,6 +1990,7 @@ func (m *BrokerTemplateInstance) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *BrokerTemplateInstanceList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2008,6 +2111,7 @@ func (m *BrokerTemplateInstanceList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *BrokerTemplateInstanceSpec) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2159,6 +2263,7 @@ func (m *BrokerTemplateInstanceSpec) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ExtraValue) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2244,6 +2349,7 @@ func (m *ExtraValue) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *Parameter) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2509,6 +2615,7 @@ func (m *Parameter) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *Template) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2822,6 +2929,7 @@ func (m *Template) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *TemplateInstance) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2974,6 +3082,7 @@ func (m *TemplateInstance) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *TemplateInstanceCondition) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -3188,6 +3297,7 @@ func (m *TemplateInstanceCondition) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *TemplateInstanceList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -3308,6 +3418,7 @@ func (m *TemplateInstanceList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *TemplateInstanceObject) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -3394,6 +3505,7 @@ func (m *TemplateInstanceObject) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *TemplateInstanceRequester) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -3672,6 +3784,7 @@ func (m *TemplateInstanceRequester) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *TemplateInstanceSpec) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -3830,6 +3943,7 @@ func (m *TemplateInstanceSpec) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *TemplateInstanceStatus) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -3951,6 +4065,7 @@ func (m *TemplateInstanceStatus) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *TemplateList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -4071,6 +4186,7 @@ func (m *TemplateList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func skipGenerated(dAtA []byte) (n int, err error) {
 	l := len(dAtA)
 	iNdEx := 0

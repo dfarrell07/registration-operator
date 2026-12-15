@@ -27,8 +27,8 @@ func Translate(c *Config) error {
 		return err
 	}
 
-	var knownFuncs = make(map[string]int)
-	var visitedPaths = make(map[string]bool)
+	knownFuncs := make(map[string]int)
+	visitedPaths := make(map[string]bool)
 	// Locate all the assets.
 	for _, input := range c.Input {
 		err = findFiles(input.Path, c.Prefix, input.Recursive, &toc, c.Ignore, knownFuncs, visitedPaths)

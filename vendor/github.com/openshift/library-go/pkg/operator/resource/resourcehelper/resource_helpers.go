@@ -9,9 +9,7 @@ import (
 	"github.com/openshift/api"
 )
 
-var (
-	openshiftScheme = runtime.NewScheme()
-)
+var openshiftScheme = runtime.NewScheme()
 
 func init() {
 	if err := api.Install(openshiftScheme); err != nil {

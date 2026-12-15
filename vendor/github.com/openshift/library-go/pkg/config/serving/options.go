@@ -44,7 +44,7 @@ func ToServingOptions(servingInfo configv1.HTTPServingInfo) (*genericapiserverop
 	}
 
 	// TODO sort out what we should do here
-	//servingOptions.HTTP2MaxStreamsPerConnection = ??
+	// servingOptions.HTTP2MaxStreamsPerConnection = ??
 
 	servingOptionsWithLoopback := servingOptions.WithLoopback()
 	return servingOptionsWithLoopback, nil

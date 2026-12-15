@@ -28,8 +28,7 @@ type ClusterOperator struct {
 }
 
 // ClusterOperatorSpec is empty for now, but you could imagine holding information like "pause".
-type ClusterOperatorSpec struct {
-}
+type ClusterOperatorSpec struct{}
 
 // ClusterOperatorStatus provides information about the status of the operator.
 // +k8s:deepcopy-gen=true

@@ -54,7 +54,7 @@ type Tester struct {
 // Default of bootstrapHubSecret is helpers.KlusterletDefaultNamespace/helpers.BootstrapHubKubeConfig.
 func NewTester(kubeconfigPath string) (*Tester, error) {
 	var err error
-	var tester = Tester{
+	tester := Tester{
 		EventuallyTimeout:                60 * time.Second, // seconds
 		EventuallyInterval:               1 * time.Second,  // seconds
 		clusterManagerNamespace:          helpers.ClusterManagerNamespace,
@@ -110,8 +110,8 @@ func (t *Tester) SetOperatorNamespace(ns string) *Tester {
 
 func (t *Tester) SetBootstrapHubSecret(bootstrapHubSecret string) error {
 	var err error
-	var bootstrapHubSecretName = helpers.BootstrapHubKubeConfig
-	var bootstrapHubSecretNamespace = helpers.KlusterletDefaultNamespace
+	bootstrapHubSecretName := helpers.BootstrapHubKubeConfig
+	bootstrapHubSecretNamespace := helpers.KlusterletDefaultNamespace
 	if bootstrapHubSecret != "" {
 		bootstrapHubSecretNamespace, bootstrapHubSecretName, err = cache.SplitMetaNamespaceKey(bootstrapHubSecret)
 		if err != nil {
@@ -135,7 +135,7 @@ func (t *Tester) CreateKlusterlet(name, clusterName, agentNamespace string) (*op
 		return nil, fmt.Errorf("the name should not be null")
 	}
 
-	var klusterlet = &operatorapiv1.Klusterlet{
+	klusterlet := &operatorapiv1.Klusterlet{
 		ObjectMeta: metav1.ObjectMeta{
 			Name: name,
 		},
@@ -214,11 +214,12 @@ func (t *Tester) GetCreatedManagedCluster(clusterName string) (*clusterv1.Manage
 
 func (t *Tester) ApproveCSR(clusterName string) error {
 	var csrs *certificatesv1beta1.CertificateSigningRequestList
-	var csrClient = t.KubeClient.CertificatesV1beta1().CertificateSigningRequests()
+	csrClient := t.KubeClient.CertificatesV1beta1().CertificateSigningRequests()
 	var err error
 
 	if csrs, err = csrClient.List(context.TODO(), metav1.ListOptions{
-		LabelSelector: fmt.Sprintf("open-cluster-management.io/cluster-name = %v", clusterName)}); err != nil {
+		LabelSelector: fmt.Sprintf("open-cluster-management.io/cluster-name = %v", clusterName),
+	}); err != nil {
 		return err
 	}
 	if len(csrs.Items) == 0 {
@@ -281,7 +282,7 @@ func (t *Tester) CheckManagedClusterStatus(clusterName string) error {
 		return err
 	}
 
-	var okCount = 0
+	okCount := 0
 	for _, condition := range managedCluster.Status.Conditions {
 		if (condition.Type == clusterv1.ManagedClusterConditionHubAccepted ||
 			condition.Type == clusterv1.ManagedClusterConditionJoined ||

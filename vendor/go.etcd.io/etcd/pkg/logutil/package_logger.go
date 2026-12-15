@@ -52,6 +52,7 @@ func (l *packageLogger) Fatalf(format string, args ...interface{})   { l.p.Fatal
 func (l *packageLogger) V(lvl int) bool {
 	return l.p.LevelAt(capnslog.LogLevel(lvl))
 }
+
 func (l *packageLogger) Lvl(lvl int) grpclog.LoggerV2 {
 	if l.p.LevelAt(capnslog.LogLevel(lvl)) {
 		return l

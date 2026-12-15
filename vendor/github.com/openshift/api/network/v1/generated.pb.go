@@ -17,9 +17,11 @@ import (
 )
 
 // Reference imports to suppress errors if they are not otherwise used.
-var _ = proto.Marshal
-var _ = fmt.Errorf
-var _ = math.Inf
+var (
+	_ = proto.Marshal
+	_ = fmt.Errorf
+	_ = math.Inf
+)
 
 // This is a compile-time assertion to ensure that this generated file
 // is compatible with the proto package it is being compiled against.
@@ -32,9 +34,11 @@ func (*ClusterNetwork) ProtoMessage() {}
 func (*ClusterNetwork) Descriptor() ([]byte, []int) {
 	return fileDescriptor_38d1cb27735fa5d9, []int{0}
 }
+
 func (m *ClusterNetwork) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ClusterNetwork) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -43,12 +47,15 @@ func (m *ClusterNetwork) XXX_Marshal(b []byte, deterministic bool) ([]byte, erro
 	}
 	return b[:n], nil
 }
+
 func (m *ClusterNetwork) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ClusterNetwork.Merge(m, src)
 }
+
 func (m *ClusterNetwork) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ClusterNetwork) XXX_DiscardUnknown() {
 	xxx_messageInfo_ClusterNetwork.DiscardUnknown(m)
 }
@@ -60,9 +67,11 @@ func (*ClusterNetworkEntry) ProtoMessage() {}
 func (*ClusterNetworkEntry) Descriptor() ([]byte, []int) {
 	return fileDescriptor_38d1cb27735fa5d9, []int{1}
 }
+
 func (m *ClusterNetworkEntry) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ClusterNetworkEntry) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -71,12 +80,15 @@ func (m *ClusterNetworkEntry) XXX_Marshal(b []byte, deterministic bool) ([]byte,
 	}
 	return b[:n], nil
 }
+
 func (m *ClusterNetworkEntry) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ClusterNetworkEntry.Merge(m, src)
 }
+
 func (m *ClusterNetworkEntry) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ClusterNetworkEntry) XXX_DiscardUnknown() {
 	xxx_messageInfo_ClusterNetworkEntry.DiscardUnknown(m)
 }
@@ -88,9 +100,11 @@ func (*ClusterNetworkList) ProtoMessage() {}
 func (*ClusterNetworkList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_38d1cb27735fa5d9, []int{2}
 }
+
 func (m *ClusterNetworkList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ClusterNetworkList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -99,12 +113,15 @@ func (m *ClusterNetworkList) XXX_Marshal(b []byte, deterministic bool) ([]byte, 
 	}
 	return b[:n], nil
 }
+
 func (m *ClusterNetworkList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ClusterNetworkList.Merge(m, src)
 }
+
 func (m *ClusterNetworkList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ClusterNetworkList) XXX_DiscardUnknown() {
 	xxx_messageInfo_ClusterNetworkList.DiscardUnknown(m)
 }
@@ -116,9 +133,11 @@ func (*EgressNetworkPolicy) ProtoMessage() {}
 func (*EgressNetworkPolicy) Descriptor() ([]byte, []int) {
 	return fileDescriptor_38d1cb27735fa5d9, []int{3}
 }
+
 func (m *EgressNetworkPolicy) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *EgressNetworkPolicy) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -127,12 +146,15 @@ func (m *EgressNetworkPolicy) XXX_Marshal(b []byte, deterministic bool) ([]byte,
 	}
 	return b[:n], nil
 }
+
 func (m *EgressNetworkPolicy) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_EgressNetworkPolicy.Merge(m, src)
 }
+
 func (m *EgressNetworkPolicy) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *EgressNetworkPolicy) XXX_DiscardUnknown() {
 	xxx_messageInfo_EgressNetworkPolicy.DiscardUnknown(m)
 }
@@ -144,9 +166,11 @@ func (*EgressNetworkPolicyList) ProtoMessage() {}
 func (*EgressNetworkPolicyList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_38d1cb27735fa5d9, []int{4}
 }
+
 func (m *EgressNetworkPolicyList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *EgressNetworkPolicyList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -155,12 +179,15 @@ func (m *EgressNetworkPolicyList) XXX_Marshal(b []byte, deterministic bool) ([]b
 	}
 	return b[:n], nil
 }
+
 func (m *EgressNetworkPolicyList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_EgressNetworkPolicyList.Merge(m, src)
 }
+
 func (m *EgressNetworkPolicyList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *EgressNetworkPolicyList) XXX_DiscardUnknown() {
 	xxx_messageInfo_EgressNetworkPolicyList.DiscardUnknown(m)
 }
@@ -172,9 +199,11 @@ func (*EgressNetworkPolicyPeer) ProtoMessage() {}
 func (*EgressNetworkPolicyPeer) Descriptor() ([]byte, []int) {
 	return fileDescriptor_38d1cb27735fa5d9, []int{5}
 }
+
 func (m *EgressNetworkPolicyPeer) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *EgressNetworkPolicyPeer) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -183,12 +212,15 @@ func (m *EgressNetworkPolicyPeer) XXX_Marshal(b []byte, deterministic bool) ([]b
 	}
 	return b[:n], nil
 }
+
 func (m *EgressNetworkPolicyPeer) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_EgressNetworkPolicyPeer.Merge(m, src)
 }
+
 func (m *EgressNetworkPolicyPeer) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *EgressNetworkPolicyPeer) XXX_DiscardUnknown() {
 	xxx_messageInfo_EgressNetworkPolicyPeer.DiscardUnknown(m)
 }
@@ -200,9 +232,11 @@ func (*EgressNetworkPolicyRule) ProtoMessage() {}
 func (*EgressNetworkPolicyRule) Descriptor() ([]byte, []int) {
 	return fileDescriptor_38d1cb27735fa5d9, []int{6}
 }
+
 func (m *EgressNetworkPolicyRule) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *EgressNetworkPolicyRule) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -211,12 +245,15 @@ func (m *EgressNetworkPolicyRule) XXX_Marshal(b []byte, deterministic bool) ([]b
 	}
 	return b[:n], nil
 }
+
 func (m *EgressNetworkPolicyRule) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_EgressNetworkPolicyRule.Merge(m, src)
 }
+
 func (m *EgressNetworkPolicyRule) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *EgressNetworkPolicyRule) XXX_DiscardUnknown() {
 	xxx_messageInfo_EgressNetworkPolicyRule.DiscardUnknown(m)
 }
@@ -228,9 +265,11 @@ func (*EgressNetworkPolicySpec) ProtoMessage() {}
 func (*EgressNetworkPolicySpec) Descriptor() ([]byte, []int) {
 	return fileDescriptor_38d1cb27735fa5d9, []int{7}
 }
+
 func (m *EgressNetworkPolicySpec) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *EgressNetworkPolicySpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -239,12 +278,15 @@ func (m *EgressNetworkPolicySpec) XXX_Marshal(b []byte, deterministic bool) ([]b
 	}
 	return b[:n], nil
 }
+
 func (m *EgressNetworkPolicySpec) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_EgressNetworkPolicySpec.Merge(m, src)
 }
+
 func (m *EgressNetworkPolicySpec) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *EgressNetworkPolicySpec) XXX_DiscardUnknown() {
 	xxx_messageInfo_EgressNetworkPolicySpec.DiscardUnknown(m)
 }
@@ -256,9 +298,11 @@ func (*HostSubnet) ProtoMessage() {}
 func (*HostSubnet) Descriptor() ([]byte, []int) {
 	return fileDescriptor_38d1cb27735fa5d9, []int{8}
 }
+
 func (m *HostSubnet) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *HostSubnet) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -267,12 +311,15 @@ func (m *HostSubnet) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *HostSubnet) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_HostSubnet.Merge(m, src)
 }
+
 func (m *HostSubnet) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *HostSubnet) XXX_DiscardUnknown() {
 	xxx_messageInfo_HostSubnet.DiscardUnknown(m)
 }
@@ -284,9 +331,11 @@ func (*HostSubnetList) ProtoMessage() {}
 func (*HostSubnetList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_38d1cb27735fa5d9, []int{9}
 }
+
 func (m *HostSubnetList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *HostSubnetList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -295,12 +344,15 @@ func (m *HostSubnetList) XXX_Marshal(b []byte, deterministic bool) ([]byte, erro
 	}
 	return b[:n], nil
 }
+
 func (m *HostSubnetList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_HostSubnetList.Merge(m, src)
 }
+
 func (m *HostSubnetList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *HostSubnetList) XXX_DiscardUnknown() {
 	xxx_messageInfo_HostSubnetList.DiscardUnknown(m)
 }
@@ -312,9 +364,11 @@ func (*NetNamespace) ProtoMessage() {}
 func (*NetNamespace) Descriptor() ([]byte, []int) {
 	return fileDescriptor_38d1cb27735fa5d9, []int{10}
 }
+
 func (m *NetNamespace) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *NetNamespace) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -323,12 +377,15 @@ func (m *NetNamespace) XXX_Marshal(b []byte, deterministic bool) ([]byte, error)
 	}
 	return b[:n], nil
 }
+
 func (m *NetNamespace) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_NetNamespace.Merge(m, src)
 }
+
 func (m *NetNamespace) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *NetNamespace) XXX_DiscardUnknown() {
 	xxx_messageInfo_NetNamespace.DiscardUnknown(m)
 }
@@ -340,9 +397,11 @@ func (*NetNamespaceList) ProtoMessage() {}
 func (*NetNamespaceList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_38d1cb27735fa5d9, []int{11}
 }
+
 func (m *NetNamespaceList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *NetNamespaceList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -351,12 +410,15 @@ func (m *NetNamespaceList) XXX_Marshal(b []byte, deterministic bool) ([]byte, er
 	}
 	return b[:n], nil
 }
+
 func (m *NetNamespaceList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_NetNamespaceList.Merge(m, src)
 }
+
 func (m *NetNamespaceList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *NetNamespaceList) XXX_DiscardUnknown() {
 	xxx_messageInfo_NetNamespaceList.DiscardUnknown(m)
 }
@@ -1021,6 +1083,7 @@ func encodeVarintGenerated(dAtA []byte, offset int, v uint64) int {
 	dAtA[offset] = uint8(v)
 	return base
 }
+
 func (m *ClusterNetwork) Size() (n int) {
 	if m == nil {
 		return 0
@@ -1237,9 +1300,11 @@ func (m *NetNamespaceList) Size() (n int) {
 func sovGenerated(x uint64) (n int) {
 	return (math_bits.Len64(x|1) + 6) / 7
 }
+
 func sozGenerated(x uint64) (n int) {
 	return sovGenerated(uint64((x << 1) ^ uint64((int64(x) >> 63))))
 }
+
 func (this *ClusterNetwork) String() string {
 	if this == nil {
 		return "nil"
@@ -1249,7 +1314,8 @@ func (this *ClusterNetwork) String() string {
 		repeatedStringForClusterNetworks += strings.Replace(strings.Replace(f.String(), "ClusterNetworkEntry", "ClusterNetworkEntry", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForClusterNetworks += "}"
-	s := strings.Join([]string{`&ClusterNetwork{`,
+	s := strings.Join([]string{
+		`&ClusterNetwork{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Network:` + fmt.Sprintf("%v", this.Network) + `,`,
 		`HostSubnetLength:` + fmt.Sprintf("%v", this.HostSubnetLength) + `,`,
@@ -1262,17 +1328,20 @@ func (this *ClusterNetwork) String() string {
 	}, "")
 	return s
 }
+
 func (this *ClusterNetworkEntry) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ClusterNetworkEntry{`,
+	s := strings.Join([]string{
+		`&ClusterNetworkEntry{`,
 		`CIDR:` + fmt.Sprintf("%v", this.CIDR) + `,`,
 		`HostSubnetLength:` + fmt.Sprintf("%v", this.HostSubnetLength) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *ClusterNetworkList) String() string {
 	if this == nil {
 		return "nil"
@@ -1282,24 +1351,28 @@ func (this *ClusterNetworkList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "ClusterNetwork", "ClusterNetwork", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&ClusterNetworkList{`,
+	s := strings.Join([]string{
+		`&ClusterNetworkList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *EgressNetworkPolicy) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&EgressNetworkPolicy{`,
+	s := strings.Join([]string{
+		`&EgressNetworkPolicy{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Spec:` + strings.Replace(strings.Replace(this.Spec.String(), "EgressNetworkPolicySpec", "EgressNetworkPolicySpec", 1), `&`, ``, 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *EgressNetworkPolicyList) String() string {
 	if this == nil {
 		return "nil"
@@ -1309,35 +1382,41 @@ func (this *EgressNetworkPolicyList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "EgressNetworkPolicy", "EgressNetworkPolicy", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&EgressNetworkPolicyList{`,
+	s := strings.Join([]string{
+		`&EgressNetworkPolicyList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *EgressNetworkPolicyPeer) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&EgressNetworkPolicyPeer{`,
+	s := strings.Join([]string{
+		`&EgressNetworkPolicyPeer{`,
 		`CIDRSelector:` + fmt.Sprintf("%v", this.CIDRSelector) + `,`,
 		`DNSName:` + fmt.Sprintf("%v", this.DNSName) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *EgressNetworkPolicyRule) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&EgressNetworkPolicyRule{`,
+	s := strings.Join([]string{
+		`&EgressNetworkPolicyRule{`,
 		`Type:` + fmt.Sprintf("%v", this.Type) + `,`,
 		`To:` + strings.Replace(strings.Replace(this.To.String(), "EgressNetworkPolicyPeer", "EgressNetworkPolicyPeer", 1), `&`, ``, 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *EgressNetworkPolicySpec) String() string {
 	if this == nil {
 		return "nil"
@@ -1347,17 +1426,20 @@ func (this *EgressNetworkPolicySpec) String() string {
 		repeatedStringForEgress += strings.Replace(strings.Replace(f.String(), "EgressNetworkPolicyRule", "EgressNetworkPolicyRule", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForEgress += "}"
-	s := strings.Join([]string{`&EgressNetworkPolicySpec{`,
+	s := strings.Join([]string{
+		`&EgressNetworkPolicySpec{`,
 		`Egress:` + repeatedStringForEgress + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *HostSubnet) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&HostSubnet{`,
+	s := strings.Join([]string{
+		`&HostSubnet{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Host:` + fmt.Sprintf("%v", this.Host) + `,`,
 		`HostIP:` + fmt.Sprintf("%v", this.HostIP) + `,`,
@@ -1368,6 +1450,7 @@ func (this *HostSubnet) String() string {
 	}, "")
 	return s
 }
+
 func (this *HostSubnetList) String() string {
 	if this == nil {
 		return "nil"
@@ -1377,18 +1460,21 @@ func (this *HostSubnetList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "HostSubnet", "HostSubnet", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&HostSubnetList{`,
+	s := strings.Join([]string{
+		`&HostSubnetList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *NetNamespace) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&NetNamespace{`,
+	s := strings.Join([]string{
+		`&NetNamespace{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`NetName:` + fmt.Sprintf("%v", this.NetName) + `,`,
 		`NetID:` + fmt.Sprintf("%v", this.NetID) + `,`,
@@ -1397,6 +1483,7 @@ func (this *NetNamespace) String() string {
 	}, "")
 	return s
 }
+
 func (this *NetNamespaceList) String() string {
 	if this == nil {
 		return "nil"
@@ -1406,13 +1493,15 @@ func (this *NetNamespaceList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "NetNamespace", "NetNamespace", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&NetNamespaceList{`,
+	s := strings.Join([]string{
+		`&NetNamespaceList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func valueToStringGenerated(v interface{}) string {
 	rv := reflect.ValueOf(v)
 	if rv.IsNil() {
@@ -1421,6 +1510,7 @@ func valueToStringGenerated(v interface{}) string {
 	pv := reflect.Indirect(rv).Interface()
 	return fmt.Sprintf("*%v", pv)
 }
+
 func (m *ClusterNetwork) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1696,6 +1786,7 @@ func (m *ClusterNetwork) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ClusterNetworkEntry) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1800,6 +1891,7 @@ func (m *ClusterNetworkEntry) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ClusterNetworkList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1920,6 +2012,7 @@ func (m *ClusterNetworkList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *EgressNetworkPolicy) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2039,6 +2132,7 @@ func (m *EgressNetworkPolicy) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *EgressNetworkPolicyList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2159,6 +2253,7 @@ func (m *EgressNetworkPolicyList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *EgressNetworkPolicyPeer) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2276,6 +2371,7 @@ func (m *EgressNetworkPolicyPeer) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *EgressNetworkPolicyRule) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2394,6 +2490,7 @@ func (m *EgressNetworkPolicyRule) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *EgressNetworkPolicySpec) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2481,6 +2578,7 @@ func (m *EgressNetworkPolicySpec) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *HostSubnet) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2727,6 +2825,7 @@ func (m *HostSubnet) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *HostSubnetList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2847,6 +2946,7 @@ func (m *HostSubnetList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *NetNamespace) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -3016,6 +3116,7 @@ func (m *NetNamespace) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *NetNamespaceList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -3136,6 +3237,7 @@ func (m *NetNamespaceList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func skipGenerated(dAtA []byte) (n int, err error) {
 	l := len(dAtA)
 	iNdEx := 0

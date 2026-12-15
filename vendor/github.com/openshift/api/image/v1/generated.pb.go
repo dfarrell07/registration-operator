@@ -21,9 +21,11 @@ import (
 )
 
 // Reference imports to suppress errors if they are not otherwise used.
-var _ = proto.Marshal
-var _ = fmt.Errorf
-var _ = math.Inf
+var (
+	_ = proto.Marshal
+	_ = fmt.Errorf
+	_ = math.Inf
+)
 
 // This is a compile-time assertion to ensure that this generated file
 // is compatible with the proto package it is being compiled against.
@@ -36,9 +38,11 @@ func (*DockerImageReference) ProtoMessage() {}
 func (*DockerImageReference) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{0}
 }
+
 func (m *DockerImageReference) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *DockerImageReference) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -47,12 +51,15 @@ func (m *DockerImageReference) XXX_Marshal(b []byte, deterministic bool) ([]byte
 	}
 	return b[:n], nil
 }
+
 func (m *DockerImageReference) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_DockerImageReference.Merge(m, src)
 }
+
 func (m *DockerImageReference) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *DockerImageReference) XXX_DiscardUnknown() {
 	xxx_messageInfo_DockerImageReference.DiscardUnknown(m)
 }
@@ -64,9 +71,11 @@ func (*Image) ProtoMessage() {}
 func (*Image) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{1}
 }
+
 func (m *Image) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *Image) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -75,12 +84,15 @@ func (m *Image) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *Image) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Image.Merge(m, src)
 }
+
 func (m *Image) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *Image) XXX_DiscardUnknown() {
 	xxx_messageInfo_Image.DiscardUnknown(m)
 }
@@ -92,9 +104,11 @@ func (*ImageBlobReferences) ProtoMessage() {}
 func (*ImageBlobReferences) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{2}
 }
+
 func (m *ImageBlobReferences) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ImageBlobReferences) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -103,12 +117,15 @@ func (m *ImageBlobReferences) XXX_Marshal(b []byte, deterministic bool) ([]byte,
 	}
 	return b[:n], nil
 }
+
 func (m *ImageBlobReferences) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ImageBlobReferences.Merge(m, src)
 }
+
 func (m *ImageBlobReferences) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ImageBlobReferences) XXX_DiscardUnknown() {
 	xxx_messageInfo_ImageBlobReferences.DiscardUnknown(m)
 }
@@ -120,9 +137,11 @@ func (*ImageImportSpec) ProtoMessage() {}
 func (*ImageImportSpec) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{3}
 }
+
 func (m *ImageImportSpec) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ImageImportSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -131,12 +150,15 @@ func (m *ImageImportSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, err
 	}
 	return b[:n], nil
 }
+
 func (m *ImageImportSpec) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ImageImportSpec.Merge(m, src)
 }
+
 func (m *ImageImportSpec) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ImageImportSpec) XXX_DiscardUnknown() {
 	xxx_messageInfo_ImageImportSpec.DiscardUnknown(m)
 }
@@ -148,9 +170,11 @@ func (*ImageImportStatus) ProtoMessage() {}
 func (*ImageImportStatus) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{4}
 }
+
 func (m *ImageImportStatus) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ImageImportStatus) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -159,12 +183,15 @@ func (m *ImageImportStatus) XXX_Marshal(b []byte, deterministic bool) ([]byte, e
 	}
 	return b[:n], nil
 }
+
 func (m *ImageImportStatus) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ImageImportStatus.Merge(m, src)
 }
+
 func (m *ImageImportStatus) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ImageImportStatus) XXX_DiscardUnknown() {
 	xxx_messageInfo_ImageImportStatus.DiscardUnknown(m)
 }
@@ -176,9 +203,11 @@ func (*ImageLayer) ProtoMessage() {}
 func (*ImageLayer) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{5}
 }
+
 func (m *ImageLayer) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ImageLayer) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -187,12 +216,15 @@ func (m *ImageLayer) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *ImageLayer) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ImageLayer.Merge(m, src)
 }
+
 func (m *ImageLayer) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ImageLayer) XXX_DiscardUnknown() {
 	xxx_messageInfo_ImageLayer.DiscardUnknown(m)
 }
@@ -204,9 +236,11 @@ func (*ImageLayerData) ProtoMessage() {}
 func (*ImageLayerData) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{6}
 }
+
 func (m *ImageLayerData) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ImageLayerData) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -215,12 +249,15 @@ func (m *ImageLayerData) XXX_Marshal(b []byte, deterministic bool) ([]byte, erro
 	}
 	return b[:n], nil
 }
+
 func (m *ImageLayerData) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ImageLayerData.Merge(m, src)
 }
+
 func (m *ImageLayerData) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ImageLayerData) XXX_DiscardUnknown() {
 	xxx_messageInfo_ImageLayerData.DiscardUnknown(m)
 }
@@ -232,9 +269,11 @@ func (*ImageList) ProtoMessage() {}
 func (*ImageList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{7}
 }
+
 func (m *ImageList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ImageList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -243,12 +282,15 @@ func (m *ImageList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *ImageList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ImageList.Merge(m, src)
 }
+
 func (m *ImageList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ImageList) XXX_DiscardUnknown() {
 	xxx_messageInfo_ImageList.DiscardUnknown(m)
 }
@@ -260,9 +302,11 @@ func (*ImageLookupPolicy) ProtoMessage() {}
 func (*ImageLookupPolicy) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{8}
 }
+
 func (m *ImageLookupPolicy) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ImageLookupPolicy) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -271,12 +315,15 @@ func (m *ImageLookupPolicy) XXX_Marshal(b []byte, deterministic bool) ([]byte, e
 	}
 	return b[:n], nil
 }
+
 func (m *ImageLookupPolicy) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ImageLookupPolicy.Merge(m, src)
 }
+
 func (m *ImageLookupPolicy) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ImageLookupPolicy) XXX_DiscardUnknown() {
 	xxx_messageInfo_ImageLookupPolicy.DiscardUnknown(m)
 }
@@ -288,9 +335,11 @@ func (*ImageSignature) ProtoMessage() {}
 func (*ImageSignature) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{9}
 }
+
 func (m *ImageSignature) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ImageSignature) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -299,12 +348,15 @@ func (m *ImageSignature) XXX_Marshal(b []byte, deterministic bool) ([]byte, erro
 	}
 	return b[:n], nil
 }
+
 func (m *ImageSignature) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ImageSignature.Merge(m, src)
 }
+
 func (m *ImageSignature) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ImageSignature) XXX_DiscardUnknown() {
 	xxx_messageInfo_ImageSignature.DiscardUnknown(m)
 }
@@ -316,9 +368,11 @@ func (*ImageStream) ProtoMessage() {}
 func (*ImageStream) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{10}
 }
+
 func (m *ImageStream) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ImageStream) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -327,12 +381,15 @@ func (m *ImageStream) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) 
 	}
 	return b[:n], nil
 }
+
 func (m *ImageStream) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ImageStream.Merge(m, src)
 }
+
 func (m *ImageStream) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ImageStream) XXX_DiscardUnknown() {
 	xxx_messageInfo_ImageStream.DiscardUnknown(m)
 }
@@ -344,9 +401,11 @@ func (*ImageStreamImage) ProtoMessage() {}
 func (*ImageStreamImage) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{11}
 }
+
 func (m *ImageStreamImage) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ImageStreamImage) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -355,12 +414,15 @@ func (m *ImageStreamImage) XXX_Marshal(b []byte, deterministic bool) ([]byte, er
 	}
 	return b[:n], nil
 }
+
 func (m *ImageStreamImage) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ImageStreamImage.Merge(m, src)
 }
+
 func (m *ImageStreamImage) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ImageStreamImage) XXX_DiscardUnknown() {
 	xxx_messageInfo_ImageStreamImage.DiscardUnknown(m)
 }
@@ -372,9 +434,11 @@ func (*ImageStreamImport) ProtoMessage() {}
 func (*ImageStreamImport) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{12}
 }
+
 func (m *ImageStreamImport) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ImageStreamImport) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -383,12 +447,15 @@ func (m *ImageStreamImport) XXX_Marshal(b []byte, deterministic bool) ([]byte, e
 	}
 	return b[:n], nil
 }
+
 func (m *ImageStreamImport) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ImageStreamImport.Merge(m, src)
 }
+
 func (m *ImageStreamImport) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ImageStreamImport) XXX_DiscardUnknown() {
 	xxx_messageInfo_ImageStreamImport.DiscardUnknown(m)
 }
@@ -400,9 +467,11 @@ func (*ImageStreamImportSpec) ProtoMessage() {}
 func (*ImageStreamImportSpec) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{13}
 }
+
 func (m *ImageStreamImportSpec) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ImageStreamImportSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -411,12 +480,15 @@ func (m *ImageStreamImportSpec) XXX_Marshal(b []byte, deterministic bool) ([]byt
 	}
 	return b[:n], nil
 }
+
 func (m *ImageStreamImportSpec) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ImageStreamImportSpec.Merge(m, src)
 }
+
 func (m *ImageStreamImportSpec) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ImageStreamImportSpec) XXX_DiscardUnknown() {
 	xxx_messageInfo_ImageStreamImportSpec.DiscardUnknown(m)
 }
@@ -428,9 +500,11 @@ func (*ImageStreamImportStatus) ProtoMessage() {}
 func (*ImageStreamImportStatus) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{14}
 }
+
 func (m *ImageStreamImportStatus) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ImageStreamImportStatus) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -439,12 +513,15 @@ func (m *ImageStreamImportStatus) XXX_Marshal(b []byte, deterministic bool) ([]b
 	}
 	return b[:n], nil
 }
+
 func (m *ImageStreamImportStatus) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ImageStreamImportStatus.Merge(m, src)
 }
+
 func (m *ImageStreamImportStatus) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ImageStreamImportStatus) XXX_DiscardUnknown() {
 	xxx_messageInfo_ImageStreamImportStatus.DiscardUnknown(m)
 }
@@ -456,9 +533,11 @@ func (*ImageStreamLayers) ProtoMessage() {}
 func (*ImageStreamLayers) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{15}
 }
+
 func (m *ImageStreamLayers) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ImageStreamLayers) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -467,12 +546,15 @@ func (m *ImageStreamLayers) XXX_Marshal(b []byte, deterministic bool) ([]byte, e
 	}
 	return b[:n], nil
 }
+
 func (m *ImageStreamLayers) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ImageStreamLayers.Merge(m, src)
 }
+
 func (m *ImageStreamLayers) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ImageStreamLayers) XXX_DiscardUnknown() {
 	xxx_messageInfo_ImageStreamLayers.DiscardUnknown(m)
 }
@@ -484,9 +566,11 @@ func (*ImageStreamList) ProtoMessage() {}
 func (*ImageStreamList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{16}
 }
+
 func (m *ImageStreamList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ImageStreamList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -495,12 +579,15 @@ func (m *ImageStreamList) XXX_Marshal(b []byte, deterministic bool) ([]byte, err
 	}
 	return b[:n], nil
 }
+
 func (m *ImageStreamList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ImageStreamList.Merge(m, src)
 }
+
 func (m *ImageStreamList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ImageStreamList) XXX_DiscardUnknown() {
 	xxx_messageInfo_ImageStreamList.DiscardUnknown(m)
 }
@@ -512,9 +599,11 @@ func (*ImageStreamMapping) ProtoMessage() {}
 func (*ImageStreamMapping) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{17}
 }
+
 func (m *ImageStreamMapping) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ImageStreamMapping) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -523,12 +612,15 @@ func (m *ImageStreamMapping) XXX_Marshal(b []byte, deterministic bool) ([]byte, 
 	}
 	return b[:n], nil
 }
+
 func (m *ImageStreamMapping) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ImageStreamMapping.Merge(m, src)
 }
+
 func (m *ImageStreamMapping) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ImageStreamMapping) XXX_DiscardUnknown() {
 	xxx_messageInfo_ImageStreamMapping.DiscardUnknown(m)
 }
@@ -540,9 +632,11 @@ func (*ImageStreamSpec) ProtoMessage() {}
 func (*ImageStreamSpec) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{18}
 }
+
 func (m *ImageStreamSpec) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ImageStreamSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -551,12 +645,15 @@ func (m *ImageStreamSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, err
 	}
 	return b[:n], nil
 }
+
 func (m *ImageStreamSpec) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ImageStreamSpec.Merge(m, src)
 }
+
 func (m *ImageStreamSpec) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ImageStreamSpec) XXX_DiscardUnknown() {
 	xxx_messageInfo_ImageStreamSpec.DiscardUnknown(m)
 }
@@ -568,9 +665,11 @@ func (*ImageStreamStatus) ProtoMessage() {}
 func (*ImageStreamStatus) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{19}
 }
+
 func (m *ImageStreamStatus) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ImageStreamStatus) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -579,12 +678,15 @@ func (m *ImageStreamStatus) XXX_Marshal(b []byte, deterministic bool) ([]byte, e
 	}
 	return b[:n], nil
 }
+
 func (m *ImageStreamStatus) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ImageStreamStatus.Merge(m, src)
 }
+
 func (m *ImageStreamStatus) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ImageStreamStatus) XXX_DiscardUnknown() {
 	xxx_messageInfo_ImageStreamStatus.DiscardUnknown(m)
 }
@@ -596,9 +698,11 @@ func (*ImageStreamTag) ProtoMessage() {}
 func (*ImageStreamTag) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{20}
 }
+
 func (m *ImageStreamTag) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ImageStreamTag) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -607,12 +711,15 @@ func (m *ImageStreamTag) XXX_Marshal(b []byte, deterministic bool) ([]byte, erro
 	}
 	return b[:n], nil
 }
+
 func (m *ImageStreamTag) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ImageStreamTag.Merge(m, src)
 }
+
 func (m *ImageStreamTag) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ImageStreamTag) XXX_DiscardUnknown() {
 	xxx_messageInfo_ImageStreamTag.DiscardUnknown(m)
 }
@@ -624,9 +731,11 @@ func (*ImageStreamTagList) ProtoMessage() {}
 func (*ImageStreamTagList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{21}
 }
+
 func (m *ImageStreamTagList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ImageStreamTagList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -635,12 +744,15 @@ func (m *ImageStreamTagList) XXX_Marshal(b []byte, deterministic bool) ([]byte, 
 	}
 	return b[:n], nil
 }
+
 func (m *ImageStreamTagList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ImageStreamTagList.Merge(m, src)
 }
+
 func (m *ImageStreamTagList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ImageStreamTagList) XXX_DiscardUnknown() {
 	xxx_messageInfo_ImageStreamTagList.DiscardUnknown(m)
 }
@@ -652,9 +764,11 @@ func (*ImageTag) ProtoMessage() {}
 func (*ImageTag) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{22}
 }
+
 func (m *ImageTag) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ImageTag) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -663,12 +777,15 @@ func (m *ImageTag) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *ImageTag) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ImageTag.Merge(m, src)
 }
+
 func (m *ImageTag) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ImageTag) XXX_DiscardUnknown() {
 	xxx_messageInfo_ImageTag.DiscardUnknown(m)
 }
@@ -680,9 +797,11 @@ func (*ImageTagList) ProtoMessage() {}
 func (*ImageTagList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{23}
 }
+
 func (m *ImageTagList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ImageTagList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -691,12 +810,15 @@ func (m *ImageTagList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error)
 	}
 	return b[:n], nil
 }
+
 func (m *ImageTagList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ImageTagList.Merge(m, src)
 }
+
 func (m *ImageTagList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ImageTagList) XXX_DiscardUnknown() {
 	xxx_messageInfo_ImageTagList.DiscardUnknown(m)
 }
@@ -708,9 +830,11 @@ func (*NamedTagEventList) ProtoMessage() {}
 func (*NamedTagEventList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{24}
 }
+
 func (m *NamedTagEventList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *NamedTagEventList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -719,12 +843,15 @@ func (m *NamedTagEventList) XXX_Marshal(b []byte, deterministic bool) ([]byte, e
 	}
 	return b[:n], nil
 }
+
 func (m *NamedTagEventList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_NamedTagEventList.Merge(m, src)
 }
+
 func (m *NamedTagEventList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *NamedTagEventList) XXX_DiscardUnknown() {
 	xxx_messageInfo_NamedTagEventList.DiscardUnknown(m)
 }
@@ -736,9 +863,11 @@ func (*RepositoryImportSpec) ProtoMessage() {}
 func (*RepositoryImportSpec) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{25}
 }
+
 func (m *RepositoryImportSpec) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *RepositoryImportSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -747,12 +876,15 @@ func (m *RepositoryImportSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte
 	}
 	return b[:n], nil
 }
+
 func (m *RepositoryImportSpec) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_RepositoryImportSpec.Merge(m, src)
 }
+
 func (m *RepositoryImportSpec) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *RepositoryImportSpec) XXX_DiscardUnknown() {
 	xxx_messageInfo_RepositoryImportSpec.DiscardUnknown(m)
 }
@@ -764,9 +896,11 @@ func (*RepositoryImportStatus) ProtoMessage() {}
 func (*RepositoryImportStatus) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{26}
 }
+
 func (m *RepositoryImportStatus) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *RepositoryImportStatus) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -775,12 +909,15 @@ func (m *RepositoryImportStatus) XXX_Marshal(b []byte, deterministic bool) ([]by
 	}
 	return b[:n], nil
 }
+
 func (m *RepositoryImportStatus) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_RepositoryImportStatus.Merge(m, src)
 }
+
 func (m *RepositoryImportStatus) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *RepositoryImportStatus) XXX_DiscardUnknown() {
 	xxx_messageInfo_RepositoryImportStatus.DiscardUnknown(m)
 }
@@ -792,9 +929,11 @@ func (*SignatureCondition) ProtoMessage() {}
 func (*SignatureCondition) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{27}
 }
+
 func (m *SignatureCondition) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *SignatureCondition) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -803,12 +942,15 @@ func (m *SignatureCondition) XXX_Marshal(b []byte, deterministic bool) ([]byte, 
 	}
 	return b[:n], nil
 }
+
 func (m *SignatureCondition) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_SignatureCondition.Merge(m, src)
 }
+
 func (m *SignatureCondition) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *SignatureCondition) XXX_DiscardUnknown() {
 	xxx_messageInfo_SignatureCondition.DiscardUnknown(m)
 }
@@ -820,9 +962,11 @@ func (*SignatureGenericEntity) ProtoMessage() {}
 func (*SignatureGenericEntity) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{28}
 }
+
 func (m *SignatureGenericEntity) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *SignatureGenericEntity) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -831,12 +975,15 @@ func (m *SignatureGenericEntity) XXX_Marshal(b []byte, deterministic bool) ([]by
 	}
 	return b[:n], nil
 }
+
 func (m *SignatureGenericEntity) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_SignatureGenericEntity.Merge(m, src)
 }
+
 func (m *SignatureGenericEntity) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *SignatureGenericEntity) XXX_DiscardUnknown() {
 	xxx_messageInfo_SignatureGenericEntity.DiscardUnknown(m)
 }
@@ -848,9 +995,11 @@ func (*SignatureIssuer) ProtoMessage() {}
 func (*SignatureIssuer) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{29}
 }
+
 func (m *SignatureIssuer) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *SignatureIssuer) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -859,12 +1008,15 @@ func (m *SignatureIssuer) XXX_Marshal(b []byte, deterministic bool) ([]byte, err
 	}
 	return b[:n], nil
 }
+
 func (m *SignatureIssuer) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_SignatureIssuer.Merge(m, src)
 }
+
 func (m *SignatureIssuer) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *SignatureIssuer) XXX_DiscardUnknown() {
 	xxx_messageInfo_SignatureIssuer.DiscardUnknown(m)
 }
@@ -876,9 +1028,11 @@ func (*SignatureSubject) ProtoMessage() {}
 func (*SignatureSubject) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{30}
 }
+
 func (m *SignatureSubject) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *SignatureSubject) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -887,12 +1041,15 @@ func (m *SignatureSubject) XXX_Marshal(b []byte, deterministic bool) ([]byte, er
 	}
 	return b[:n], nil
 }
+
 func (m *SignatureSubject) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_SignatureSubject.Merge(m, src)
 }
+
 func (m *SignatureSubject) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *SignatureSubject) XXX_DiscardUnknown() {
 	xxx_messageInfo_SignatureSubject.DiscardUnknown(m)
 }
@@ -904,9 +1061,11 @@ func (*TagEvent) ProtoMessage() {}
 func (*TagEvent) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{31}
 }
+
 func (m *TagEvent) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *TagEvent) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -915,12 +1074,15 @@ func (m *TagEvent) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *TagEvent) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_TagEvent.Merge(m, src)
 }
+
 func (m *TagEvent) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *TagEvent) XXX_DiscardUnknown() {
 	xxx_messageInfo_TagEvent.DiscardUnknown(m)
 }
@@ -932,9 +1094,11 @@ func (*TagEventCondition) ProtoMessage() {}
 func (*TagEventCondition) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{32}
 }
+
 func (m *TagEventCondition) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *TagEventCondition) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -943,12 +1107,15 @@ func (m *TagEventCondition) XXX_Marshal(b []byte, deterministic bool) ([]byte, e
 	}
 	return b[:n], nil
 }
+
 func (m *TagEventCondition) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_TagEventCondition.Merge(m, src)
 }
+
 func (m *TagEventCondition) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *TagEventCondition) XXX_DiscardUnknown() {
 	xxx_messageInfo_TagEventCondition.DiscardUnknown(m)
 }
@@ -960,9 +1127,11 @@ func (*TagImportPolicy) ProtoMessage() {}
 func (*TagImportPolicy) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{33}
 }
+
 func (m *TagImportPolicy) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *TagImportPolicy) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -971,12 +1140,15 @@ func (m *TagImportPolicy) XXX_Marshal(b []byte, deterministic bool) ([]byte, err
 	}
 	return b[:n], nil
 }
+
 func (m *TagImportPolicy) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_TagImportPolicy.Merge(m, src)
 }
+
 func (m *TagImportPolicy) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *TagImportPolicy) XXX_DiscardUnknown() {
 	xxx_messageInfo_TagImportPolicy.DiscardUnknown(m)
 }
@@ -988,9 +1160,11 @@ func (*TagReference) ProtoMessage() {}
 func (*TagReference) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{34}
 }
+
 func (m *TagReference) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *TagReference) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -999,12 +1173,15 @@ func (m *TagReference) XXX_Marshal(b []byte, deterministic bool) ([]byte, error)
 	}
 	return b[:n], nil
 }
+
 func (m *TagReference) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_TagReference.Merge(m, src)
 }
+
 func (m *TagReference) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *TagReference) XXX_DiscardUnknown() {
 	xxx_messageInfo_TagReference.DiscardUnknown(m)
 }
@@ -1016,9 +1193,11 @@ func (*TagReferencePolicy) ProtoMessage() {}
 func (*TagReferencePolicy) Descriptor() ([]byte, []int) {
 	return fileDescriptor_650a0b34f65fde60, []int{35}
 }
+
 func (m *TagReferencePolicy) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *TagReferencePolicy) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -1027,12 +1206,15 @@ func (m *TagReferencePolicy) XXX_Marshal(b []byte, deterministic bool) ([]byte, 
 	}
 	return b[:n], nil
 }
+
 func (m *TagReferencePolicy) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_TagReferencePolicy.Merge(m, src)
 }
+
 func (m *TagReferencePolicy) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *TagReferencePolicy) XXX_DiscardUnknown() {
 	xxx_messageInfo_TagReferencePolicy.DiscardUnknown(m)
 }
@@ -3255,6 +3437,7 @@ func encodeVarintGenerated(dAtA []byte, offset int, v uint64) int {
 	dAtA[offset] = uint8(v)
 	return base
 }
+
 func (m *DockerImageReference) Size() (n int) {
 	if m == nil {
 		return 0
@@ -3952,14 +4135,17 @@ func (m *TagReferencePolicy) Size() (n int) {
 func sovGenerated(x uint64) (n int) {
 	return (math_bits.Len64(x|1) + 6) / 7
 }
+
 func sozGenerated(x uint64) (n int) {
 	return sovGenerated(uint64((x << 1) ^ uint64((int64(x) >> 63))))
 }
+
 func (this *DockerImageReference) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&DockerImageReference{`,
+	s := strings.Join([]string{
+		`&DockerImageReference{`,
 		`Registry:` + fmt.Sprintf("%v", this.Registry) + `,`,
 		`Namespace:` + fmt.Sprintf("%v", this.Namespace) + `,`,
 		`Name:` + fmt.Sprintf("%v", this.Name) + `,`,
@@ -3969,6 +4155,7 @@ func (this *DockerImageReference) String() string {
 	}, "")
 	return s
 }
+
 func (this *Image) String() string {
 	if this == nil {
 		return "nil"
@@ -3983,7 +4170,8 @@ func (this *Image) String() string {
 		repeatedStringForSignatures += strings.Replace(strings.Replace(f.String(), "ImageSignature", "ImageSignature", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForSignatures += "}"
-	s := strings.Join([]string{`&Image{`,
+	s := strings.Join([]string{
+		`&Image{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`DockerImageReference:` + fmt.Sprintf("%v", this.DockerImageReference) + `,`,
 		`DockerImageMetadata:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.DockerImageMetadata), "RawExtension", "runtime.RawExtension", 1), `&`, ``, 1) + `,`,
@@ -3998,11 +4186,13 @@ func (this *Image) String() string {
 	}, "")
 	return s
 }
+
 func (this *ImageBlobReferences) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ImageBlobReferences{`,
+	s := strings.Join([]string{
+		`&ImageBlobReferences{`,
 		`Layers:` + fmt.Sprintf("%v", this.Layers) + `,`,
 		`Config:` + valueToStringGenerated(this.Config) + `,`,
 		`ImageMissing:` + fmt.Sprintf("%v", this.ImageMissing) + `,`,
@@ -4010,11 +4200,13 @@ func (this *ImageBlobReferences) String() string {
 	}, "")
 	return s
 }
+
 func (this *ImageImportSpec) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ImageImportSpec{`,
+	s := strings.Join([]string{
+		`&ImageImportSpec{`,
 		`From:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.From), "ObjectReference", "v11.ObjectReference", 1), `&`, ``, 1) + `,`,
 		`To:` + strings.Replace(fmt.Sprintf("%v", this.To), "LocalObjectReference", "v11.LocalObjectReference", 1) + `,`,
 		`ImportPolicy:` + strings.Replace(strings.Replace(this.ImportPolicy.String(), "TagImportPolicy", "TagImportPolicy", 1), `&`, ``, 1) + `,`,
@@ -4024,11 +4216,13 @@ func (this *ImageImportSpec) String() string {
 	}, "")
 	return s
 }
+
 func (this *ImageImportStatus) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ImageImportStatus{`,
+	s := strings.Join([]string{
+		`&ImageImportStatus{`,
 		`Status:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.Status), "Status", "v1.Status", 1), `&`, ``, 1) + `,`,
 		`Image:` + strings.Replace(this.Image.String(), "Image", "Image", 1) + `,`,
 		`Tag:` + fmt.Sprintf("%v", this.Tag) + `,`,
@@ -4036,11 +4230,13 @@ func (this *ImageImportStatus) String() string {
 	}, "")
 	return s
 }
+
 func (this *ImageLayer) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ImageLayer{`,
+	s := strings.Join([]string{
+		`&ImageLayer{`,
 		`Name:` + fmt.Sprintf("%v", this.Name) + `,`,
 		`LayerSize:` + fmt.Sprintf("%v", this.LayerSize) + `,`,
 		`MediaType:` + fmt.Sprintf("%v", this.MediaType) + `,`,
@@ -4048,17 +4244,20 @@ func (this *ImageLayer) String() string {
 	}, "")
 	return s
 }
+
 func (this *ImageLayerData) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ImageLayerData{`,
+	s := strings.Join([]string{
+		`&ImageLayerData{`,
 		`LayerSize:` + valueToStringGenerated(this.LayerSize) + `,`,
 		`MediaType:` + fmt.Sprintf("%v", this.MediaType) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *ImageList) String() string {
 	if this == nil {
 		return "nil"
@@ -4068,23 +4267,27 @@ func (this *ImageList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "Image", "Image", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&ImageList{`,
+	s := strings.Join([]string{
+		`&ImageList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *ImageLookupPolicy) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ImageLookupPolicy{`,
+	s := strings.Join([]string{
+		`&ImageLookupPolicy{`,
 		`Local:` + fmt.Sprintf("%v", this.Local) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *ImageSignature) String() string {
 	if this == nil {
 		return "nil"
@@ -4104,7 +4307,8 @@ func (this *ImageSignature) String() string {
 		mapStringForSignedClaims += fmt.Sprintf("%v: %v,", k, this.SignedClaims[k])
 	}
 	mapStringForSignedClaims += "}"
-	s := strings.Join([]string{`&ImageSignature{`,
+	s := strings.Join([]string{
+		`&ImageSignature{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Type:` + fmt.Sprintf("%v", this.Type) + `,`,
 		`Content:` + valueToStringGenerated(this.Content) + `,`,
@@ -4118,11 +4322,13 @@ func (this *ImageSignature) String() string {
 	}, "")
 	return s
 }
+
 func (this *ImageStream) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ImageStream{`,
+	s := strings.Join([]string{
+		`&ImageStream{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Spec:` + strings.Replace(strings.Replace(this.Spec.String(), "ImageStreamSpec", "ImageStreamSpec", 1), `&`, ``, 1) + `,`,
 		`Status:` + strings.Replace(strings.Replace(this.Status.String(), "ImageStreamStatus", "ImageStreamStatus", 1), `&`, ``, 1) + `,`,
@@ -4130,22 +4336,26 @@ func (this *ImageStream) String() string {
 	}, "")
 	return s
 }
+
 func (this *ImageStreamImage) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ImageStreamImage{`,
+	s := strings.Join([]string{
+		`&ImageStreamImage{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Image:` + strings.Replace(strings.Replace(this.Image.String(), "Image", "Image", 1), `&`, ``, 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *ImageStreamImport) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ImageStreamImport{`,
+	s := strings.Join([]string{
+		`&ImageStreamImport{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Spec:` + strings.Replace(strings.Replace(this.Spec.String(), "ImageStreamImportSpec", "ImageStreamImportSpec", 1), `&`, ``, 1) + `,`,
 		`Status:` + strings.Replace(strings.Replace(this.Status.String(), "ImageStreamImportStatus", "ImageStreamImportStatus", 1), `&`, ``, 1) + `,`,
@@ -4153,6 +4363,7 @@ func (this *ImageStreamImport) String() string {
 	}, "")
 	return s
 }
+
 func (this *ImageStreamImportSpec) String() string {
 	if this == nil {
 		return "nil"
@@ -4162,7 +4373,8 @@ func (this *ImageStreamImportSpec) String() string {
 		repeatedStringForImages += strings.Replace(strings.Replace(f.String(), "ImageImportSpec", "ImageImportSpec", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForImages += "}"
-	s := strings.Join([]string{`&ImageStreamImportSpec{`,
+	s := strings.Join([]string{
+		`&ImageStreamImportSpec{`,
 		`Import:` + fmt.Sprintf("%v", this.Import) + `,`,
 		`Repository:` + strings.Replace(this.Repository.String(), "RepositoryImportSpec", "RepositoryImportSpec", 1) + `,`,
 		`Images:` + repeatedStringForImages + `,`,
@@ -4170,6 +4382,7 @@ func (this *ImageStreamImportSpec) String() string {
 	}, "")
 	return s
 }
+
 func (this *ImageStreamImportStatus) String() string {
 	if this == nil {
 		return "nil"
@@ -4179,7 +4392,8 @@ func (this *ImageStreamImportStatus) String() string {
 		repeatedStringForImages += strings.Replace(strings.Replace(f.String(), "ImageImportStatus", "ImageImportStatus", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForImages += "}"
-	s := strings.Join([]string{`&ImageStreamImportStatus{`,
+	s := strings.Join([]string{
+		`&ImageStreamImportStatus{`,
 		`Import:` + strings.Replace(this.Import.String(), "ImageStream", "ImageStream", 1) + `,`,
 		`Repository:` + strings.Replace(this.Repository.String(), "RepositoryImportStatus", "RepositoryImportStatus", 1) + `,`,
 		`Images:` + repeatedStringForImages + `,`,
@@ -4187,6 +4401,7 @@ func (this *ImageStreamImportStatus) String() string {
 	}, "")
 	return s
 }
+
 func (this *ImageStreamLayers) String() string {
 	if this == nil {
 		return "nil"
@@ -4211,7 +4426,8 @@ func (this *ImageStreamLayers) String() string {
 		mapStringForImages += fmt.Sprintf("%v: %v,", k, this.Images[k])
 	}
 	mapStringForImages += "}"
-	s := strings.Join([]string{`&ImageStreamLayers{`,
+	s := strings.Join([]string{
+		`&ImageStreamLayers{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Blobs:` + mapStringForBlobs + `,`,
 		`Images:` + mapStringForImages + `,`,
@@ -4219,6 +4435,7 @@ func (this *ImageStreamLayers) String() string {
 	}, "")
 	return s
 }
+
 func (this *ImageStreamList) String() string {
 	if this == nil {
 		return "nil"
@@ -4228,18 +4445,21 @@ func (this *ImageStreamList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "ImageStream", "ImageStream", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&ImageStreamList{`,
+	s := strings.Join([]string{
+		`&ImageStreamList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *ImageStreamMapping) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ImageStreamMapping{`,
+	s := strings.Join([]string{
+		`&ImageStreamMapping{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Image:` + strings.Replace(strings.Replace(this.Image.String(), "Image", "Image", 1), `&`, ``, 1) + `,`,
 		`Tag:` + fmt.Sprintf("%v", this.Tag) + `,`,
@@ -4247,6 +4467,7 @@ func (this *ImageStreamMapping) String() string {
 	}, "")
 	return s
 }
+
 func (this *ImageStreamSpec) String() string {
 	if this == nil {
 		return "nil"
@@ -4256,7 +4477,8 @@ func (this *ImageStreamSpec) String() string {
 		repeatedStringForTags += strings.Replace(strings.Replace(f.String(), "TagReference", "TagReference", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForTags += "}"
-	s := strings.Join([]string{`&ImageStreamSpec{`,
+	s := strings.Join([]string{
+		`&ImageStreamSpec{`,
 		`DockerImageRepository:` + fmt.Sprintf("%v", this.DockerImageRepository) + `,`,
 		`Tags:` + repeatedStringForTags + `,`,
 		`LookupPolicy:` + strings.Replace(strings.Replace(this.LookupPolicy.String(), "ImageLookupPolicy", "ImageLookupPolicy", 1), `&`, ``, 1) + `,`,
@@ -4264,6 +4486,7 @@ func (this *ImageStreamSpec) String() string {
 	}, "")
 	return s
 }
+
 func (this *ImageStreamStatus) String() string {
 	if this == nil {
 		return "nil"
@@ -4273,7 +4496,8 @@ func (this *ImageStreamStatus) String() string {
 		repeatedStringForTags += strings.Replace(strings.Replace(f.String(), "NamedTagEventList", "NamedTagEventList", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForTags += "}"
-	s := strings.Join([]string{`&ImageStreamStatus{`,
+	s := strings.Join([]string{
+		`&ImageStreamStatus{`,
 		`DockerImageRepository:` + fmt.Sprintf("%v", this.DockerImageRepository) + `,`,
 		`Tags:` + repeatedStringForTags + `,`,
 		`PublicDockerImageRepository:` + fmt.Sprintf("%v", this.PublicDockerImageRepository) + `,`,
@@ -4281,6 +4505,7 @@ func (this *ImageStreamStatus) String() string {
 	}, "")
 	return s
 }
+
 func (this *ImageStreamTag) String() string {
 	if this == nil {
 		return "nil"
@@ -4290,7 +4515,8 @@ func (this *ImageStreamTag) String() string {
 		repeatedStringForConditions += strings.Replace(strings.Replace(f.String(), "TagEventCondition", "TagEventCondition", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForConditions += "}"
-	s := strings.Join([]string{`&ImageStreamTag{`,
+	s := strings.Join([]string{
+		`&ImageStreamTag{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Tag:` + strings.Replace(this.Tag.String(), "TagReference", "TagReference", 1) + `,`,
 		`Generation:` + fmt.Sprintf("%v", this.Generation) + `,`,
@@ -4301,6 +4527,7 @@ func (this *ImageStreamTag) String() string {
 	}, "")
 	return s
 }
+
 func (this *ImageStreamTagList) String() string {
 	if this == nil {
 		return "nil"
@@ -4310,18 +4537,21 @@ func (this *ImageStreamTagList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "ImageStreamTag", "ImageStreamTag", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&ImageStreamTagList{`,
+	s := strings.Join([]string{
+		`&ImageStreamTagList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *ImageTag) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ImageTag{`,
+	s := strings.Join([]string{
+		`&ImageTag{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Spec:` + strings.Replace(this.Spec.String(), "TagReference", "TagReference", 1) + `,`,
 		`Status:` + strings.Replace(this.Status.String(), "NamedTagEventList", "NamedTagEventList", 1) + `,`,
@@ -4330,6 +4560,7 @@ func (this *ImageTag) String() string {
 	}, "")
 	return s
 }
+
 func (this *ImageTagList) String() string {
 	if this == nil {
 		return "nil"
@@ -4339,13 +4570,15 @@ func (this *ImageTagList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "ImageTag", "ImageTag", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&ImageTagList{`,
+	s := strings.Join([]string{
+		`&ImageTagList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *NamedTagEventList) String() string {
 	if this == nil {
 		return "nil"
@@ -4360,7 +4593,8 @@ func (this *NamedTagEventList) String() string {
 		repeatedStringForConditions += strings.Replace(strings.Replace(f.String(), "TagEventCondition", "TagEventCondition", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForConditions += "}"
-	s := strings.Join([]string{`&NamedTagEventList{`,
+	s := strings.Join([]string{
+		`&NamedTagEventList{`,
 		`Tag:` + fmt.Sprintf("%v", this.Tag) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`Conditions:` + repeatedStringForConditions + `,`,
@@ -4368,11 +4602,13 @@ func (this *NamedTagEventList) String() string {
 	}, "")
 	return s
 }
+
 func (this *RepositoryImportSpec) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&RepositoryImportSpec{`,
+	s := strings.Join([]string{
+		`&RepositoryImportSpec{`,
 		`From:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.From), "ObjectReference", "v11.ObjectReference", 1), `&`, ``, 1) + `,`,
 		`ImportPolicy:` + strings.Replace(strings.Replace(this.ImportPolicy.String(), "TagImportPolicy", "TagImportPolicy", 1), `&`, ``, 1) + `,`,
 		`IncludeManifest:` + fmt.Sprintf("%v", this.IncludeManifest) + `,`,
@@ -4381,6 +4617,7 @@ func (this *RepositoryImportSpec) String() string {
 	}, "")
 	return s
 }
+
 func (this *RepositoryImportStatus) String() string {
 	if this == nil {
 		return "nil"
@@ -4390,7 +4627,8 @@ func (this *RepositoryImportStatus) String() string {
 		repeatedStringForImages += strings.Replace(strings.Replace(f.String(), "ImageImportStatus", "ImageImportStatus", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForImages += "}"
-	s := strings.Join([]string{`&RepositoryImportStatus{`,
+	s := strings.Join([]string{
+		`&RepositoryImportStatus{`,
 		`Status:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.Status), "Status", "v1.Status", 1), `&`, ``, 1) + `,`,
 		`Images:` + repeatedStringForImages + `,`,
 		`AdditionalTags:` + fmt.Sprintf("%v", this.AdditionalTags) + `,`,
@@ -4398,11 +4636,13 @@ func (this *RepositoryImportStatus) String() string {
 	}, "")
 	return s
 }
+
 func (this *SignatureCondition) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&SignatureCondition{`,
+	s := strings.Join([]string{
+		`&SignatureCondition{`,
 		`Type:` + fmt.Sprintf("%v", this.Type) + `,`,
 		`Status:` + fmt.Sprintf("%v", this.Status) + `,`,
 		`LastProbeTime:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.LastProbeTime), "Time", "v1.Time", 1), `&`, ``, 1) + `,`,
@@ -4413,43 +4653,51 @@ func (this *SignatureCondition) String() string {
 	}, "")
 	return s
 }
+
 func (this *SignatureGenericEntity) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&SignatureGenericEntity{`,
+	s := strings.Join([]string{
+		`&SignatureGenericEntity{`,
 		`Organization:` + fmt.Sprintf("%v", this.Organization) + `,`,
 		`CommonName:` + fmt.Sprintf("%v", this.CommonName) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *SignatureIssuer) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&SignatureIssuer{`,
+	s := strings.Join([]string{
+		`&SignatureIssuer{`,
 		`SignatureGenericEntity:` + strings.Replace(strings.Replace(this.SignatureGenericEntity.String(), "SignatureGenericEntity", "SignatureGenericEntity", 1), `&`, ``, 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *SignatureSubject) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&SignatureSubject{`,
+	s := strings.Join([]string{
+		`&SignatureSubject{`,
 		`SignatureGenericEntity:` + strings.Replace(strings.Replace(this.SignatureGenericEntity.String(), "SignatureGenericEntity", "SignatureGenericEntity", 1), `&`, ``, 1) + `,`,
 		`PublicKeyID:` + fmt.Sprintf("%v", this.PublicKeyID) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *TagEvent) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&TagEvent{`,
+	s := strings.Join([]string{
+		`&TagEvent{`,
 		`Created:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.Created), "Time", "v1.Time", 1), `&`, ``, 1) + `,`,
 		`DockerImageReference:` + fmt.Sprintf("%v", this.DockerImageReference) + `,`,
 		`Image:` + fmt.Sprintf("%v", this.Image) + `,`,
@@ -4458,11 +4706,13 @@ func (this *TagEvent) String() string {
 	}, "")
 	return s
 }
+
 func (this *TagEventCondition) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&TagEventCondition{`,
+	s := strings.Join([]string{
+		`&TagEventCondition{`,
 		`Type:` + fmt.Sprintf("%v", this.Type) + `,`,
 		`Status:` + fmt.Sprintf("%v", this.Status) + `,`,
 		`LastTransitionTime:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.LastTransitionTime), "Time", "v1.Time", 1), `&`, ``, 1) + `,`,
@@ -4473,17 +4723,20 @@ func (this *TagEventCondition) String() string {
 	}, "")
 	return s
 }
+
 func (this *TagImportPolicy) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&TagImportPolicy{`,
+	s := strings.Join([]string{
+		`&TagImportPolicy{`,
 		`Insecure:` + fmt.Sprintf("%v", this.Insecure) + `,`,
 		`Scheduled:` + fmt.Sprintf("%v", this.Scheduled) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *TagReference) String() string {
 	if this == nil {
 		return "nil"
@@ -4498,7 +4751,8 @@ func (this *TagReference) String() string {
 		mapStringForAnnotations += fmt.Sprintf("%v: %v,", k, this.Annotations[k])
 	}
 	mapStringForAnnotations += "}"
-	s := strings.Join([]string{`&TagReference{`,
+	s := strings.Join([]string{
+		`&TagReference{`,
 		`Name:` + fmt.Sprintf("%v", this.Name) + `,`,
 		`Annotations:` + mapStringForAnnotations + `,`,
 		`From:` + strings.Replace(fmt.Sprintf("%v", this.From), "ObjectReference", "v11.ObjectReference", 1) + `,`,
@@ -4510,16 +4764,19 @@ func (this *TagReference) String() string {
 	}, "")
 	return s
 }
+
 func (this *TagReferencePolicy) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&TagReferencePolicy{`,
+	s := strings.Join([]string{
+		`&TagReferencePolicy{`,
 		`Type:` + fmt.Sprintf("%v", this.Type) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func valueToStringGenerated(v interface{}) string {
 	rv := reflect.ValueOf(v)
 	if rv.IsNil() {
@@ -4528,6 +4785,7 @@ func valueToStringGenerated(v interface{}) string {
 	pv := reflect.Indirect(rv).Interface()
 	return fmt.Sprintf("*%v", pv)
 }
+
 func (m *DockerImageReference) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -4741,6 +4999,7 @@ func (m *DockerImageReference) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *Image) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -5120,6 +5379,7 @@ func (m *Image) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ImageBlobReferences) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -5258,6 +5518,7 @@ func (m *ImageBlobReferences) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ImageImportSpec) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -5466,6 +5727,7 @@ func (m *ImageImportSpec) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ImageImportStatus) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -5620,6 +5882,7 @@ func (m *ImageImportStatus) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ImageLayer) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -5756,6 +6019,7 @@ func (m *ImageLayer) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ImageLayerData) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -5861,6 +6125,7 @@ func (m *ImageLayerData) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ImageList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -5981,6 +6246,7 @@ func (m *ImageList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ImageLookupPolicy) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -6054,6 +6320,7 @@ func (m *ImageLookupPolicy) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ImageSignature) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -6507,6 +6774,7 @@ func (m *ImageSignature) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ImageStream) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -6659,6 +6927,7 @@ func (m *ImageStream) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ImageStreamImage) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -6778,6 +7047,7 @@ func (m *ImageStreamImage) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ImageStreamImport) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -6930,6 +7200,7 @@ func (m *ImageStreamImport) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ImageStreamImportSpec) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -7073,6 +7344,7 @@ func (m *ImageStreamImportSpec) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ImageStreamImportStatus) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -7232,6 +7504,7 @@ func (m *ImageStreamImportStatus) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ImageStreamLayers) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -7576,6 +7849,7 @@ func (m *ImageStreamLayers) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ImageStreamList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -7696,6 +7970,7 @@ func (m *ImageStreamList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ImageStreamMapping) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -7847,6 +8122,7 @@ func (m *ImageStreamMapping) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ImageStreamSpec) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -7999,6 +8275,7 @@ func (m *ImageStreamSpec) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ImageStreamStatus) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -8150,6 +8427,7 @@ func (m *ImageStreamStatus) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ImageStreamTag) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -8391,6 +8669,7 @@ func (m *ImageStreamTag) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ImageStreamTagList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -8511,6 +8790,7 @@ func (m *ImageStreamTagList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ImageTag) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -8705,6 +8985,7 @@ func (m *ImageTag) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ImageTagList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -8825,6 +9106,7 @@ func (m *ImageTagList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *NamedTagEventList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -8978,6 +9260,7 @@ func (m *NamedTagEventList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *RepositoryImportSpec) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -9150,6 +9433,7 @@ func (m *RepositoryImportSpec) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *RepositoryImportStatus) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -9302,6 +9586,7 @@ func (m *RepositoryImportStatus) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *SignatureCondition) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -9549,6 +9834,7 @@ func (m *SignatureCondition) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *SignatureGenericEntity) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -9666,6 +9952,7 @@ func (m *SignatureGenericEntity) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *SignatureIssuer) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -9752,6 +10039,7 @@ func (m *SignatureIssuer) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *SignatureSubject) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -9870,6 +10158,7 @@ func (m *SignatureSubject) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *TagEvent) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -10039,6 +10328,7 @@ func (m *TagEvent) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *TagEventCondition) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -10272,6 +10562,7 @@ func (m *TagEventCondition) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *TagImportPolicy) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -10365,6 +10656,7 @@ func (m *TagImportPolicy) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *TagReference) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -10719,6 +11011,7 @@ func (m *TagReference) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *TagReferencePolicy) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -10804,6 +11097,7 @@ func (m *TagReferencePolicy) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func skipGenerated(dAtA []byte) (n int, err error) {
 	l := len(dAtA)
 	iNdEx := 0

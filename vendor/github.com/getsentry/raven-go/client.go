@@ -324,6 +324,7 @@ func (c *context) setTags(t map[string]string) {
 		c.tags[k] = v
 	}
 }
+
 func (c *context) clear() {
 	c.user = nil
 	c.http = nil
@@ -384,7 +385,6 @@ func newClient(tags map[string]string) *Client {
 		queue:      make(chan *outgoingPacket, MaxQueueBuffer),
 	}
 	err := client.SetDSN(os.Getenv("SENTRY_DSN"))
-
 	if err != nil {
 		debugLogger.Println("incorrect DSN", err)
 	}

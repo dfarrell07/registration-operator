@@ -23,8 +23,10 @@ import (
 	"github.com/golang/protobuf/ptypes"
 )
 
-type documentHandler func(version string, extensionName string, document string)
-type extensionHandler func(name string, yamlInput string) (bool, proto.Message, error)
+type (
+	documentHandler  func(version string, extensionName string, document string)
+	extensionHandler func(name string, yamlInput string) (bool, proto.Message, error)
+)
 
 func forInputYamlFromOpenapic(handler documentHandler) {
 	data, err := ioutil.ReadAll(os.Stdin)

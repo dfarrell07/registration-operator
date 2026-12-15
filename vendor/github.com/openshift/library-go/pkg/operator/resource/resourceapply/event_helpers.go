@@ -12,9 +12,7 @@ import (
 	"github.com/openshift/library-go/pkg/operator/resource/resourcehelper"
 )
 
-var (
-	openshiftScheme = runtime.NewScheme()
-)
+var openshiftScheme = runtime.NewScheme()
 
 func init() {
 	if err := openshiftapi.Install(openshiftScheme); err != nil {

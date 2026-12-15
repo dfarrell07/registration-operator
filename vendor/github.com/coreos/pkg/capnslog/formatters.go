@@ -137,8 +137,7 @@ func (lf *LogFormatter) Flush() {
 }
 
 // NilFormatter is a no-op log formatter that does nothing.
-type NilFormatter struct {
-}
+type NilFormatter struct{}
 
 // NewNilFormatter is a helper to produce a new LogFormatter struct. It logs no
 // messages so that you can cause part of your logging to be silent.

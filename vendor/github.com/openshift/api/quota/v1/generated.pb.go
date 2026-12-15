@@ -19,9 +19,11 @@ import (
 )
 
 // Reference imports to suppress errors if they are not otherwise used.
-var _ = proto.Marshal
-var _ = fmt.Errorf
-var _ = math.Inf
+var (
+	_ = proto.Marshal
+	_ = fmt.Errorf
+	_ = math.Inf
+)
 
 // This is a compile-time assertion to ensure that this generated file
 // is compatible with the proto package it is being compiled against.
@@ -34,9 +36,11 @@ func (*AppliedClusterResourceQuota) ProtoMessage() {}
 func (*AppliedClusterResourceQuota) Descriptor() ([]byte, []int) {
 	return fileDescriptor_f605e5b8440aecb8, []int{0}
 }
+
 func (m *AppliedClusterResourceQuota) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *AppliedClusterResourceQuota) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -45,12 +49,15 @@ func (m *AppliedClusterResourceQuota) XXX_Marshal(b []byte, deterministic bool) 
 	}
 	return b[:n], nil
 }
+
 func (m *AppliedClusterResourceQuota) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_AppliedClusterResourceQuota.Merge(m, src)
 }
+
 func (m *AppliedClusterResourceQuota) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *AppliedClusterResourceQuota) XXX_DiscardUnknown() {
 	xxx_messageInfo_AppliedClusterResourceQuota.DiscardUnknown(m)
 }
@@ -62,9 +69,11 @@ func (*AppliedClusterResourceQuotaList) ProtoMessage() {}
 func (*AppliedClusterResourceQuotaList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_f605e5b8440aecb8, []int{1}
 }
+
 func (m *AppliedClusterResourceQuotaList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *AppliedClusterResourceQuotaList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -73,12 +82,15 @@ func (m *AppliedClusterResourceQuotaList) XXX_Marshal(b []byte, deterministic bo
 	}
 	return b[:n], nil
 }
+
 func (m *AppliedClusterResourceQuotaList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_AppliedClusterResourceQuotaList.Merge(m, src)
 }
+
 func (m *AppliedClusterResourceQuotaList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *AppliedClusterResourceQuotaList) XXX_DiscardUnknown() {
 	xxx_messageInfo_AppliedClusterResourceQuotaList.DiscardUnknown(m)
 }
@@ -90,9 +102,11 @@ func (*ClusterResourceQuota) ProtoMessage() {}
 func (*ClusterResourceQuota) Descriptor() ([]byte, []int) {
 	return fileDescriptor_f605e5b8440aecb8, []int{2}
 }
+
 func (m *ClusterResourceQuota) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ClusterResourceQuota) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -101,12 +115,15 @@ func (m *ClusterResourceQuota) XXX_Marshal(b []byte, deterministic bool) ([]byte
 	}
 	return b[:n], nil
 }
+
 func (m *ClusterResourceQuota) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ClusterResourceQuota.Merge(m, src)
 }
+
 func (m *ClusterResourceQuota) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ClusterResourceQuota) XXX_DiscardUnknown() {
 	xxx_messageInfo_ClusterResourceQuota.DiscardUnknown(m)
 }
@@ -118,9 +135,11 @@ func (*ClusterResourceQuotaList) ProtoMessage() {}
 func (*ClusterResourceQuotaList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_f605e5b8440aecb8, []int{3}
 }
+
 func (m *ClusterResourceQuotaList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ClusterResourceQuotaList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -129,12 +148,15 @@ func (m *ClusterResourceQuotaList) XXX_Marshal(b []byte, deterministic bool) ([]
 	}
 	return b[:n], nil
 }
+
 func (m *ClusterResourceQuotaList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ClusterResourceQuotaList.Merge(m, src)
 }
+
 func (m *ClusterResourceQuotaList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ClusterResourceQuotaList) XXX_DiscardUnknown() {
 	xxx_messageInfo_ClusterResourceQuotaList.DiscardUnknown(m)
 }
@@ -146,9 +168,11 @@ func (*ClusterResourceQuotaSelector) ProtoMessage() {}
 func (*ClusterResourceQuotaSelector) Descriptor() ([]byte, []int) {
 	return fileDescriptor_f605e5b8440aecb8, []int{4}
 }
+
 func (m *ClusterResourceQuotaSelector) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ClusterResourceQuotaSelector) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -157,12 +181,15 @@ func (m *ClusterResourceQuotaSelector) XXX_Marshal(b []byte, deterministic bool)
 	}
 	return b[:n], nil
 }
+
 func (m *ClusterResourceQuotaSelector) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ClusterResourceQuotaSelector.Merge(m, src)
 }
+
 func (m *ClusterResourceQuotaSelector) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ClusterResourceQuotaSelector) XXX_DiscardUnknown() {
 	xxx_messageInfo_ClusterResourceQuotaSelector.DiscardUnknown(m)
 }
@@ -174,9 +201,11 @@ func (*ClusterResourceQuotaSpec) ProtoMessage() {}
 func (*ClusterResourceQuotaSpec) Descriptor() ([]byte, []int) {
 	return fileDescriptor_f605e5b8440aecb8, []int{5}
 }
+
 func (m *ClusterResourceQuotaSpec) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ClusterResourceQuotaSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -185,12 +214,15 @@ func (m *ClusterResourceQuotaSpec) XXX_Marshal(b []byte, deterministic bool) ([]
 	}
 	return b[:n], nil
 }
+
 func (m *ClusterResourceQuotaSpec) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ClusterResourceQuotaSpec.Merge(m, src)
 }
+
 func (m *ClusterResourceQuotaSpec) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ClusterResourceQuotaSpec) XXX_DiscardUnknown() {
 	xxx_messageInfo_ClusterResourceQuotaSpec.DiscardUnknown(m)
 }
@@ -202,9 +234,11 @@ func (*ClusterResourceQuotaStatus) ProtoMessage() {}
 func (*ClusterResourceQuotaStatus) Descriptor() ([]byte, []int) {
 	return fileDescriptor_f605e5b8440aecb8, []int{6}
 }
+
 func (m *ClusterResourceQuotaStatus) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ClusterResourceQuotaStatus) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -213,12 +247,15 @@ func (m *ClusterResourceQuotaStatus) XXX_Marshal(b []byte, deterministic bool) (
 	}
 	return b[:n], nil
 }
+
 func (m *ClusterResourceQuotaStatus) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ClusterResourceQuotaStatus.Merge(m, src)
 }
+
 func (m *ClusterResourceQuotaStatus) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ClusterResourceQuotaStatus) XXX_DiscardUnknown() {
 	xxx_messageInfo_ClusterResourceQuotaStatus.DiscardUnknown(m)
 }
@@ -230,9 +267,11 @@ func (*ResourceQuotaStatusByNamespace) ProtoMessage() {}
 func (*ResourceQuotaStatusByNamespace) Descriptor() ([]byte, []int) {
 	return fileDescriptor_f605e5b8440aecb8, []int{7}
 }
+
 func (m *ResourceQuotaStatusByNamespace) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ResourceQuotaStatusByNamespace) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -241,12 +280,15 @@ func (m *ResourceQuotaStatusByNamespace) XXX_Marshal(b []byte, deterministic boo
 	}
 	return b[:n], nil
 }
+
 func (m *ResourceQuotaStatusByNamespace) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ResourceQuotaStatusByNamespace.Merge(m, src)
 }
+
 func (m *ResourceQuotaStatusByNamespace) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ResourceQuotaStatusByNamespace) XXX_DiscardUnknown() {
 	xxx_messageInfo_ResourceQuotaStatusByNamespace.DiscardUnknown(m)
 }
@@ -716,6 +758,7 @@ func encodeVarintGenerated(dAtA []byte, offset int, v uint64) int {
 	dAtA[offset] = uint8(v)
 	return base
 }
+
 func (m *AppliedClusterResourceQuota) Size() (n int) {
 	if m == nil {
 		return 0
@@ -847,14 +890,17 @@ func (m *ResourceQuotaStatusByNamespace) Size() (n int) {
 func sovGenerated(x uint64) (n int) {
 	return (math_bits.Len64(x|1) + 6) / 7
 }
+
 func sozGenerated(x uint64) (n int) {
 	return sovGenerated(uint64((x << 1) ^ uint64((int64(x) >> 63))))
 }
+
 func (this *AppliedClusterResourceQuota) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&AppliedClusterResourceQuota{`,
+	s := strings.Join([]string{
+		`&AppliedClusterResourceQuota{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Spec:` + strings.Replace(strings.Replace(this.Spec.String(), "ClusterResourceQuotaSpec", "ClusterResourceQuotaSpec", 1), `&`, ``, 1) + `,`,
 		`Status:` + strings.Replace(strings.Replace(this.Status.String(), "ClusterResourceQuotaStatus", "ClusterResourceQuotaStatus", 1), `&`, ``, 1) + `,`,
@@ -862,6 +908,7 @@ func (this *AppliedClusterResourceQuota) String() string {
 	}, "")
 	return s
 }
+
 func (this *AppliedClusterResourceQuotaList) String() string {
 	if this == nil {
 		return "nil"
@@ -871,18 +918,21 @@ func (this *AppliedClusterResourceQuotaList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "AppliedClusterResourceQuota", "AppliedClusterResourceQuota", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&AppliedClusterResourceQuotaList{`,
+	s := strings.Join([]string{
+		`&AppliedClusterResourceQuotaList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *ClusterResourceQuota) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ClusterResourceQuota{`,
+	s := strings.Join([]string{
+		`&ClusterResourceQuota{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Spec:` + strings.Replace(strings.Replace(this.Spec.String(), "ClusterResourceQuotaSpec", "ClusterResourceQuotaSpec", 1), `&`, ``, 1) + `,`,
 		`Status:` + strings.Replace(strings.Replace(this.Status.String(), "ClusterResourceQuotaStatus", "ClusterResourceQuotaStatus", 1), `&`, ``, 1) + `,`,
@@ -890,6 +940,7 @@ func (this *ClusterResourceQuota) String() string {
 	}, "")
 	return s
 }
+
 func (this *ClusterResourceQuotaList) String() string {
 	if this == nil {
 		return "nil"
@@ -899,13 +950,15 @@ func (this *ClusterResourceQuotaList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "ClusterResourceQuota", "ClusterResourceQuota", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&ClusterResourceQuotaList{`,
+	s := strings.Join([]string{
+		`&ClusterResourceQuotaList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *ClusterResourceQuotaSelector) String() string {
 	if this == nil {
 		return "nil"
@@ -920,24 +973,28 @@ func (this *ClusterResourceQuotaSelector) String() string {
 		mapStringForAnnotationSelector += fmt.Sprintf("%v: %v,", k, this.AnnotationSelector[k])
 	}
 	mapStringForAnnotationSelector += "}"
-	s := strings.Join([]string{`&ClusterResourceQuotaSelector{`,
+	s := strings.Join([]string{
+		`&ClusterResourceQuotaSelector{`,
 		`LabelSelector:` + strings.Replace(fmt.Sprintf("%v", this.LabelSelector), "LabelSelector", "v1.LabelSelector", 1) + `,`,
 		`AnnotationSelector:` + mapStringForAnnotationSelector + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *ClusterResourceQuotaSpec) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ClusterResourceQuotaSpec{`,
+	s := strings.Join([]string{
+		`&ClusterResourceQuotaSpec{`,
 		`Selector:` + strings.Replace(strings.Replace(this.Selector.String(), "ClusterResourceQuotaSelector", "ClusterResourceQuotaSelector", 1), `&`, ``, 1) + `,`,
 		`Quota:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.Quota), "ResourceQuotaSpec", "v11.ResourceQuotaSpec", 1), `&`, ``, 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *ClusterResourceQuotaStatus) String() string {
 	if this == nil {
 		return "nil"
@@ -947,24 +1004,28 @@ func (this *ClusterResourceQuotaStatus) String() string {
 		repeatedStringForNamespaces += strings.Replace(strings.Replace(f.String(), "ResourceQuotaStatusByNamespace", "ResourceQuotaStatusByNamespace", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForNamespaces += "}"
-	s := strings.Join([]string{`&ClusterResourceQuotaStatus{`,
+	s := strings.Join([]string{
+		`&ClusterResourceQuotaStatus{`,
 		`Total:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.Total), "ResourceQuotaStatus", "v11.ResourceQuotaStatus", 1), `&`, ``, 1) + `,`,
 		`Namespaces:` + repeatedStringForNamespaces + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *ResourceQuotaStatusByNamespace) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ResourceQuotaStatusByNamespace{`,
+	s := strings.Join([]string{
+		`&ResourceQuotaStatusByNamespace{`,
 		`Namespace:` + fmt.Sprintf("%v", this.Namespace) + `,`,
 		`Status:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.Status), "ResourceQuotaStatus", "v11.ResourceQuotaStatus", 1), `&`, ``, 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func valueToStringGenerated(v interface{}) string {
 	rv := reflect.ValueOf(v)
 	if rv.IsNil() {
@@ -973,6 +1034,7 @@ func valueToStringGenerated(v interface{}) string {
 	pv := reflect.Indirect(rv).Interface()
 	return fmt.Sprintf("*%v", pv)
 }
+
 func (m *AppliedClusterResourceQuota) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1125,6 +1187,7 @@ func (m *AppliedClusterResourceQuota) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AppliedClusterResourceQuotaList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1245,6 +1308,7 @@ func (m *AppliedClusterResourceQuotaList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ClusterResourceQuota) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1397,6 +1461,7 @@ func (m *ClusterResourceQuota) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ClusterResourceQuotaList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1517,6 +1582,7 @@ func (m *ClusterResourceQuotaList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ClusterResourceQuotaSelector) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1733,6 +1799,7 @@ func (m *ClusterResourceQuotaSelector) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ClusterResourceQuotaSpec) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1852,6 +1919,7 @@ func (m *ClusterResourceQuotaSpec) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ClusterResourceQuotaStatus) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1972,6 +2040,7 @@ func (m *ClusterResourceQuotaStatus) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ResourceQuotaStatusByNamespace) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2090,6 +2159,7 @@ func (m *ResourceQuotaStatusByNamespace) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func skipGenerated(dAtA []byte) (n int, err error) {
 	l := len(dAtA)
 	iNdEx := 0

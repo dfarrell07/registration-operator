@@ -72,7 +72,6 @@ func MustLoadSwagger20Schema() *Schema {
 
 // Swagger20Schema loads the swagger 2.0 schema from the embedded assets
 func Swagger20Schema() (*Schema, error) {
-
 	b, err := Asset("v2/schema.json")
 	if err != nil {
 		return nil, err

@@ -51,6 +51,7 @@ func (i kubeInformersForNamespaces) Start(stopCh <-chan struct{}) {
 func (i kubeInformersForNamespaces) Namespaces() sets.String {
 	return sets.StringKeySet(i)
 }
+
 func (i kubeInformersForNamespaces) InformersFor(namespace string) informers.SharedInformerFactory {
 	return i[namespace]
 }

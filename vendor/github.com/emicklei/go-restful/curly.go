@@ -157,7 +157,7 @@ func (c CurlyRouter) computeWebserviceScore(requestTokens []string, tokens []str
 			if each != other {
 				return false, score
 			}
-			score += (len(tokens) - i) * 10 //fuzzy
+			score += (len(tokens) - i) * 10 // fuzzy
 		}
 	}
 	return true, score

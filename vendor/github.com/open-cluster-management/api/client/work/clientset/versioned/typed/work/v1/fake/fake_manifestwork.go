@@ -61,7 +61,6 @@ func (c *FakeManifestWorks) List(ctx context.Context, opts v1.ListOptions) (resu
 func (c *FakeManifestWorks) Watch(ctx context.Context, opts v1.ListOptions) (watch.Interface, error) {
 	return c.Fake.
 		InvokesWatch(testing.NewWatchAction(manifestworksResource, c.ns, opts))
-
 }
 
 // Create takes the representation of a manifestWork and creates it.  Returns the server's representation of the manifestWork, and an error, if there is any.

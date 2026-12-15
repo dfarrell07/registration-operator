@@ -137,11 +137,10 @@ func Start(options ...func(*Profile)) interface {
 
 	path, err := func() (string, error) {
 		if p := prof.path; p != "" {
-			return p, os.MkdirAll(p, 0777)
+			return p, os.MkdirAll(p, 0o777)
 		}
 		return ioutil.TempDir("", "profile")
 	}()
-
 	if err != nil {
 		log.Fatalf("profile: could not create initial output directory: %v", err)
 	}

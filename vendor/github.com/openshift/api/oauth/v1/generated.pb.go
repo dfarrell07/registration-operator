@@ -17,9 +17,11 @@ import (
 )
 
 // Reference imports to suppress errors if they are not otherwise used.
-var _ = proto.Marshal
-var _ = fmt.Errorf
-var _ = math.Inf
+var (
+	_ = proto.Marshal
+	_ = fmt.Errorf
+	_ = math.Inf
+)
 
 // This is a compile-time assertion to ensure that this generated file
 // is compatible with the proto package it is being compiled against.
@@ -32,9 +34,11 @@ func (*ClusterRoleScopeRestriction) ProtoMessage() {}
 func (*ClusterRoleScopeRestriction) Descriptor() ([]byte, []int) {
 	return fileDescriptor_bd688dca7ea39c8a, []int{0}
 }
+
 func (m *ClusterRoleScopeRestriction) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ClusterRoleScopeRestriction) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -43,12 +47,15 @@ func (m *ClusterRoleScopeRestriction) XXX_Marshal(b []byte, deterministic bool) 
 	}
 	return b[:n], nil
 }
+
 func (m *ClusterRoleScopeRestriction) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ClusterRoleScopeRestriction.Merge(m, src)
 }
+
 func (m *ClusterRoleScopeRestriction) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ClusterRoleScopeRestriction) XXX_DiscardUnknown() {
 	xxx_messageInfo_ClusterRoleScopeRestriction.DiscardUnknown(m)
 }
@@ -60,9 +67,11 @@ func (*OAuthAccessToken) ProtoMessage() {}
 func (*OAuthAccessToken) Descriptor() ([]byte, []int) {
 	return fileDescriptor_bd688dca7ea39c8a, []int{1}
 }
+
 func (m *OAuthAccessToken) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *OAuthAccessToken) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -71,12 +80,15 @@ func (m *OAuthAccessToken) XXX_Marshal(b []byte, deterministic bool) ([]byte, er
 	}
 	return b[:n], nil
 }
+
 func (m *OAuthAccessToken) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_OAuthAccessToken.Merge(m, src)
 }
+
 func (m *OAuthAccessToken) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *OAuthAccessToken) XXX_DiscardUnknown() {
 	xxx_messageInfo_OAuthAccessToken.DiscardUnknown(m)
 }
@@ -88,9 +100,11 @@ func (*OAuthAccessTokenList) ProtoMessage() {}
 func (*OAuthAccessTokenList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_bd688dca7ea39c8a, []int{2}
 }
+
 func (m *OAuthAccessTokenList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *OAuthAccessTokenList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -99,12 +113,15 @@ func (m *OAuthAccessTokenList) XXX_Marshal(b []byte, deterministic bool) ([]byte
 	}
 	return b[:n], nil
 }
+
 func (m *OAuthAccessTokenList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_OAuthAccessTokenList.Merge(m, src)
 }
+
 func (m *OAuthAccessTokenList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *OAuthAccessTokenList) XXX_DiscardUnknown() {
 	xxx_messageInfo_OAuthAccessTokenList.DiscardUnknown(m)
 }
@@ -116,9 +133,11 @@ func (*OAuthAuthorizeToken) ProtoMessage() {}
 func (*OAuthAuthorizeToken) Descriptor() ([]byte, []int) {
 	return fileDescriptor_bd688dca7ea39c8a, []int{3}
 }
+
 func (m *OAuthAuthorizeToken) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *OAuthAuthorizeToken) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -127,12 +146,15 @@ func (m *OAuthAuthorizeToken) XXX_Marshal(b []byte, deterministic bool) ([]byte,
 	}
 	return b[:n], nil
 }
+
 func (m *OAuthAuthorizeToken) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_OAuthAuthorizeToken.Merge(m, src)
 }
+
 func (m *OAuthAuthorizeToken) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *OAuthAuthorizeToken) XXX_DiscardUnknown() {
 	xxx_messageInfo_OAuthAuthorizeToken.DiscardUnknown(m)
 }
@@ -144,9 +166,11 @@ func (*OAuthAuthorizeTokenList) ProtoMessage() {}
 func (*OAuthAuthorizeTokenList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_bd688dca7ea39c8a, []int{4}
 }
+
 func (m *OAuthAuthorizeTokenList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *OAuthAuthorizeTokenList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -155,12 +179,15 @@ func (m *OAuthAuthorizeTokenList) XXX_Marshal(b []byte, deterministic bool) ([]b
 	}
 	return b[:n], nil
 }
+
 func (m *OAuthAuthorizeTokenList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_OAuthAuthorizeTokenList.Merge(m, src)
 }
+
 func (m *OAuthAuthorizeTokenList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *OAuthAuthorizeTokenList) XXX_DiscardUnknown() {
 	xxx_messageInfo_OAuthAuthorizeTokenList.DiscardUnknown(m)
 }
@@ -172,9 +199,11 @@ func (*OAuthClient) ProtoMessage() {}
 func (*OAuthClient) Descriptor() ([]byte, []int) {
 	return fileDescriptor_bd688dca7ea39c8a, []int{5}
 }
+
 func (m *OAuthClient) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *OAuthClient) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -183,12 +212,15 @@ func (m *OAuthClient) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) 
 	}
 	return b[:n], nil
 }
+
 func (m *OAuthClient) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_OAuthClient.Merge(m, src)
 }
+
 func (m *OAuthClient) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *OAuthClient) XXX_DiscardUnknown() {
 	xxx_messageInfo_OAuthClient.DiscardUnknown(m)
 }
@@ -200,9 +232,11 @@ func (*OAuthClientAuthorization) ProtoMessage() {}
 func (*OAuthClientAuthorization) Descriptor() ([]byte, []int) {
 	return fileDescriptor_bd688dca7ea39c8a, []int{6}
 }
+
 func (m *OAuthClientAuthorization) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *OAuthClientAuthorization) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -211,12 +245,15 @@ func (m *OAuthClientAuthorization) XXX_Marshal(b []byte, deterministic bool) ([]
 	}
 	return b[:n], nil
 }
+
 func (m *OAuthClientAuthorization) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_OAuthClientAuthorization.Merge(m, src)
 }
+
 func (m *OAuthClientAuthorization) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *OAuthClientAuthorization) XXX_DiscardUnknown() {
 	xxx_messageInfo_OAuthClientAuthorization.DiscardUnknown(m)
 }
@@ -228,9 +265,11 @@ func (*OAuthClientAuthorizationList) ProtoMessage() {}
 func (*OAuthClientAuthorizationList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_bd688dca7ea39c8a, []int{7}
 }
+
 func (m *OAuthClientAuthorizationList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *OAuthClientAuthorizationList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -239,12 +278,15 @@ func (m *OAuthClientAuthorizationList) XXX_Marshal(b []byte, deterministic bool)
 	}
 	return b[:n], nil
 }
+
 func (m *OAuthClientAuthorizationList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_OAuthClientAuthorizationList.Merge(m, src)
 }
+
 func (m *OAuthClientAuthorizationList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *OAuthClientAuthorizationList) XXX_DiscardUnknown() {
 	xxx_messageInfo_OAuthClientAuthorizationList.DiscardUnknown(m)
 }
@@ -256,9 +298,11 @@ func (*OAuthClientList) ProtoMessage() {}
 func (*OAuthClientList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_bd688dca7ea39c8a, []int{8}
 }
+
 func (m *OAuthClientList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *OAuthClientList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -267,12 +311,15 @@ func (m *OAuthClientList) XXX_Marshal(b []byte, deterministic bool) ([]byte, err
 	}
 	return b[:n], nil
 }
+
 func (m *OAuthClientList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_OAuthClientList.Merge(m, src)
 }
+
 func (m *OAuthClientList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *OAuthClientList) XXX_DiscardUnknown() {
 	xxx_messageInfo_OAuthClientList.DiscardUnknown(m)
 }
@@ -284,9 +331,11 @@ func (*OAuthRedirectReference) ProtoMessage() {}
 func (*OAuthRedirectReference) Descriptor() ([]byte, []int) {
 	return fileDescriptor_bd688dca7ea39c8a, []int{9}
 }
+
 func (m *OAuthRedirectReference) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *OAuthRedirectReference) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -295,12 +344,15 @@ func (m *OAuthRedirectReference) XXX_Marshal(b []byte, deterministic bool) ([]by
 	}
 	return b[:n], nil
 }
+
 func (m *OAuthRedirectReference) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_OAuthRedirectReference.Merge(m, src)
 }
+
 func (m *OAuthRedirectReference) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *OAuthRedirectReference) XXX_DiscardUnknown() {
 	xxx_messageInfo_OAuthRedirectReference.DiscardUnknown(m)
 }
@@ -312,9 +364,11 @@ func (*RedirectReference) ProtoMessage() {}
 func (*RedirectReference) Descriptor() ([]byte, []int) {
 	return fileDescriptor_bd688dca7ea39c8a, []int{10}
 }
+
 func (m *RedirectReference) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *RedirectReference) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -323,12 +377,15 @@ func (m *RedirectReference) XXX_Marshal(b []byte, deterministic bool) ([]byte, e
 	}
 	return b[:n], nil
 }
+
 func (m *RedirectReference) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_RedirectReference.Merge(m, src)
 }
+
 func (m *RedirectReference) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *RedirectReference) XXX_DiscardUnknown() {
 	xxx_messageInfo_RedirectReference.DiscardUnknown(m)
 }
@@ -340,9 +397,11 @@ func (*ScopeRestriction) ProtoMessage() {}
 func (*ScopeRestriction) Descriptor() ([]byte, []int) {
 	return fileDescriptor_bd688dca7ea39c8a, []int{11}
 }
+
 func (m *ScopeRestriction) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ScopeRestriction) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -351,12 +410,15 @@ func (m *ScopeRestriction) XXX_Marshal(b []byte, deterministic bool) ([]byte, er
 	}
 	return b[:n], nil
 }
+
 func (m *ScopeRestriction) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ScopeRestriction.Merge(m, src)
 }
+
 func (m *ScopeRestriction) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ScopeRestriction) XXX_DiscardUnknown() {
 	xxx_messageInfo_ScopeRestriction.DiscardUnknown(m)
 }
@@ -1144,6 +1206,7 @@ func encodeVarintGenerated(dAtA []byte, offset int, v uint64) int {
 	dAtA[offset] = uint8(v)
 	return base
 }
+
 func (m *ClusterRoleScopeRestriction) Size() (n int) {
 	if m == nil {
 		return 0
@@ -1410,14 +1473,17 @@ func (m *ScopeRestriction) Size() (n int) {
 func sovGenerated(x uint64) (n int) {
 	return (math_bits.Len64(x|1) + 6) / 7
 }
+
 func sozGenerated(x uint64) (n int) {
 	return sovGenerated(uint64((x << 1) ^ uint64((int64(x) >> 63))))
 }
+
 func (this *ClusterRoleScopeRestriction) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ClusterRoleScopeRestriction{`,
+	s := strings.Join([]string{
+		`&ClusterRoleScopeRestriction{`,
 		`RoleNames:` + fmt.Sprintf("%v", this.RoleNames) + `,`,
 		`Namespaces:` + fmt.Sprintf("%v", this.Namespaces) + `,`,
 		`AllowEscalation:` + fmt.Sprintf("%v", this.AllowEscalation) + `,`,
@@ -1425,11 +1491,13 @@ func (this *ClusterRoleScopeRestriction) String() string {
 	}, "")
 	return s
 }
+
 func (this *OAuthAccessToken) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&OAuthAccessToken{`,
+	s := strings.Join([]string{
+		`&OAuthAccessToken{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`ClientName:` + fmt.Sprintf("%v", this.ClientName) + `,`,
 		`ExpiresIn:` + fmt.Sprintf("%v", this.ExpiresIn) + `,`,
@@ -1444,6 +1512,7 @@ func (this *OAuthAccessToken) String() string {
 	}, "")
 	return s
 }
+
 func (this *OAuthAccessTokenList) String() string {
 	if this == nil {
 		return "nil"
@@ -1453,18 +1522,21 @@ func (this *OAuthAccessTokenList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "OAuthAccessToken", "OAuthAccessToken", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&OAuthAccessTokenList{`,
+	s := strings.Join([]string{
+		`&OAuthAccessTokenList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *OAuthAuthorizeToken) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&OAuthAuthorizeToken{`,
+	s := strings.Join([]string{
+		`&OAuthAuthorizeToken{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`ClientName:` + fmt.Sprintf("%v", this.ClientName) + `,`,
 		`ExpiresIn:` + fmt.Sprintf("%v", this.ExpiresIn) + `,`,
@@ -1479,6 +1551,7 @@ func (this *OAuthAuthorizeToken) String() string {
 	}, "")
 	return s
 }
+
 func (this *OAuthAuthorizeTokenList) String() string {
 	if this == nil {
 		return "nil"
@@ -1488,13 +1561,15 @@ func (this *OAuthAuthorizeTokenList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "OAuthAuthorizeToken", "OAuthAuthorizeToken", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&OAuthAuthorizeTokenList{`,
+	s := strings.Join([]string{
+		`&OAuthAuthorizeTokenList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *OAuthClient) String() string {
 	if this == nil {
 		return "nil"
@@ -1504,7 +1579,8 @@ func (this *OAuthClient) String() string {
 		repeatedStringForScopeRestrictions += strings.Replace(strings.Replace(f.String(), "ScopeRestriction", "ScopeRestriction", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForScopeRestrictions += "}"
-	s := strings.Join([]string{`&OAuthClient{`,
+	s := strings.Join([]string{
+		`&OAuthClient{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Secret:` + fmt.Sprintf("%v", this.Secret) + `,`,
 		`AdditionalSecrets:` + fmt.Sprintf("%v", this.AdditionalSecrets) + `,`,
@@ -1518,11 +1594,13 @@ func (this *OAuthClient) String() string {
 	}, "")
 	return s
 }
+
 func (this *OAuthClientAuthorization) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&OAuthClientAuthorization{`,
+	s := strings.Join([]string{
+		`&OAuthClientAuthorization{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`ClientName:` + fmt.Sprintf("%v", this.ClientName) + `,`,
 		`UserName:` + fmt.Sprintf("%v", this.UserName) + `,`,
@@ -1532,6 +1610,7 @@ func (this *OAuthClientAuthorization) String() string {
 	}, "")
 	return s
 }
+
 func (this *OAuthClientAuthorizationList) String() string {
 	if this == nil {
 		return "nil"
@@ -1541,13 +1620,15 @@ func (this *OAuthClientAuthorizationList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "OAuthClientAuthorization", "OAuthClientAuthorization", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&OAuthClientAuthorizationList{`,
+	s := strings.Join([]string{
+		`&OAuthClientAuthorizationList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *OAuthClientList) String() string {
 	if this == nil {
 		return "nil"
@@ -1557,29 +1638,34 @@ func (this *OAuthClientList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "OAuthClient", "OAuthClient", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&OAuthClientList{`,
+	s := strings.Join([]string{
+		`&OAuthClientList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *OAuthRedirectReference) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&OAuthRedirectReference{`,
+	s := strings.Join([]string{
+		`&OAuthRedirectReference{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Reference:` + strings.Replace(strings.Replace(this.Reference.String(), "RedirectReference", "RedirectReference", 1), `&`, ``, 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *RedirectReference) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&RedirectReference{`,
+	s := strings.Join([]string{
+		`&RedirectReference{`,
 		`Group:` + fmt.Sprintf("%v", this.Group) + `,`,
 		`Kind:` + fmt.Sprintf("%v", this.Kind) + `,`,
 		`Name:` + fmt.Sprintf("%v", this.Name) + `,`,
@@ -1587,17 +1673,20 @@ func (this *RedirectReference) String() string {
 	}, "")
 	return s
 }
+
 func (this *ScopeRestriction) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ScopeRestriction{`,
+	s := strings.Join([]string{
+		`&ScopeRestriction{`,
 		`ExactValues:` + fmt.Sprintf("%v", this.ExactValues) + `,`,
 		`ClusterRole:` + strings.Replace(this.ClusterRole.String(), "ClusterRoleScopeRestriction", "ClusterRoleScopeRestriction", 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func valueToStringGenerated(v interface{}) string {
 	rv := reflect.ValueOf(v)
 	if rv.IsNil() {
@@ -1606,6 +1695,7 @@ func valueToStringGenerated(v interface{}) string {
 	pv := reflect.Indirect(rv).Interface()
 	return fmt.Sprintf("*%v", pv)
 }
+
 func (m *ClusterRoleScopeRestriction) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1743,6 +1833,7 @@ func (m *ClusterRoleScopeRestriction) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *OAuthAccessToken) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2091,6 +2182,7 @@ func (m *OAuthAccessToken) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *OAuthAccessTokenList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2211,6 +2303,7 @@ func (m *OAuthAccessTokenList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *OAuthAuthorizeToken) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2572,6 +2665,7 @@ func (m *OAuthAuthorizeToken) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *OAuthAuthorizeTokenList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -2692,6 +2786,7 @@ func (m *OAuthAuthorizeTokenList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *OAuthClient) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -3000,6 +3095,7 @@ func (m *OAuthClient) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *OAuthClientAuthorization) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -3214,6 +3310,7 @@ func (m *OAuthClientAuthorization) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *OAuthClientAuthorizationList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -3334,6 +3431,7 @@ func (m *OAuthClientAuthorizationList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *OAuthClientList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -3454,6 +3552,7 @@ func (m *OAuthClientList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *OAuthRedirectReference) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -3573,6 +3672,7 @@ func (m *OAuthRedirectReference) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *RedirectReference) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -3722,6 +3822,7 @@ func (m *RedirectReference) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ScopeRestriction) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -3843,6 +3944,7 @@ func (m *ScopeRestriction) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func skipGenerated(dAtA []byte) (n int, err error) {
 	l := len(dAtA)
 	iNdEx := 0

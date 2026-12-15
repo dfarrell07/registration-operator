@@ -16,12 +16,10 @@ package compiler
 
 import (
 	"bytes"
+	"errors"
 	"fmt"
 	"os/exec"
-
 	"strings"
-
-	"errors"
 
 	"github.com/golang/protobuf/proto"
 	"github.com/golang/protobuf/ptypes/any"
@@ -76,7 +74,6 @@ func (extensionHandlers *ExtensionHandler) handle(in interface{}, extensionName 
 		cmd := exec.Command(extensionHandlers.Name)
 		cmd.Stdin = bytes.NewReader(requestBytes)
 		output, err := cmd.Output()
-
 		if err != nil {
 			fmt.Printf("Error: %+v\n", err)
 			return nil, err

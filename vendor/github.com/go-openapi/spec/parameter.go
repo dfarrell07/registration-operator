@@ -39,8 +39,10 @@ func PathParam(name string) *Parameter {
 
 // BodyParam creates a body parameter
 func BodyParam(name string, schema *Schema) *Parameter {
-	return &Parameter{ParamProps: ParamProps{Name: name, In: "body", Schema: schema},
-		SimpleSchema: SimpleSchema{Type: "object"}}
+	return &Parameter{
+		ParamProps:   ParamProps{Name: name, In: "body", Schema: schema},
+		SimpleSchema: SimpleSchema{Type: "object"},
+	}
 }
 
 // FormDataParam creates a body parameter
@@ -50,15 +52,21 @@ func FormDataParam(name string) *Parameter {
 
 // FileParam creates a body parameter
 func FileParam(name string) *Parameter {
-	return &Parameter{ParamProps: ParamProps{Name: name, In: "formData"},
-		SimpleSchema: SimpleSchema{Type: "file"}}
+	return &Parameter{
+		ParamProps:   ParamProps{Name: name, In: "formData"},
+		SimpleSchema: SimpleSchema{Type: "file"},
+	}
 }
 
 // SimpleArrayParam creates a param for a simple array (string, int, date etc)
 func SimpleArrayParam(name, tpe, fmt string) *Parameter {
-	return &Parameter{ParamProps: ParamProps{Name: name},
-		SimpleSchema: SimpleSchema{Type: jsonArray, CollectionFormat: "csv",
-			Items: &Items{SimpleSchema: SimpleSchema{Type: "string", Format: fmt}}}}
+	return &Parameter{
+		ParamProps: ParamProps{Name: name},
+		SimpleSchema: SimpleSchema{
+			Type: jsonArray, CollectionFormat: "csv",
+			Items: &Items{SimpleSchema: SimpleSchema{Type: "string", Format: fmt}},
+		},
+	}
 }
 
 // ParamRef creates a parameter that's a json reference

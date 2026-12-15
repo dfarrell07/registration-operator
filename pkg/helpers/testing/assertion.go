@@ -117,7 +117,6 @@ func AssertOnlyGenerationStatuses(t *testing.T, actual runtime.Object, expectedG
 			t.Errorf("wrong result for %v in %v", spew.Sdump(expectedGeneration), spew.Sdump(actualGeneration))
 		}
 	}
-
 }
 
 func AssertEqualNumber(t *testing.T, actual, expected int) {

@@ -71,8 +71,7 @@ type CustomFeatureGates struct {
 	Disabled []string `json:"disabled,omitempty"`
 }
 
-type FeatureGateStatus struct {
-}
+type FeatureGateStatus struct{}
 
 // +k8s:deepcopy-gen:interfaces=k8s.io/apimachinery/pkg/runtime.Object
 

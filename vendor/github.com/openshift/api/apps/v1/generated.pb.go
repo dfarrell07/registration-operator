@@ -23,9 +23,11 @@ import (
 )
 
 // Reference imports to suppress errors if they are not otherwise used.
-var _ = proto.Marshal
-var _ = fmt.Errorf
-var _ = math.Inf
+var (
+	_ = proto.Marshal
+	_ = fmt.Errorf
+	_ = math.Inf
+)
 
 // This is a compile-time assertion to ensure that this generated file
 // is compatible with the proto package it is being compiled against.
@@ -38,9 +40,11 @@ func (*CustomDeploymentStrategyParams) ProtoMessage() {}
 func (*CustomDeploymentStrategyParams) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8f1b1bee37da74c1, []int{0}
 }
+
 func (m *CustomDeploymentStrategyParams) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *CustomDeploymentStrategyParams) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -49,12 +53,15 @@ func (m *CustomDeploymentStrategyParams) XXX_Marshal(b []byte, deterministic boo
 	}
 	return b[:n], nil
 }
+
 func (m *CustomDeploymentStrategyParams) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_CustomDeploymentStrategyParams.Merge(m, src)
 }
+
 func (m *CustomDeploymentStrategyParams) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *CustomDeploymentStrategyParams) XXX_DiscardUnknown() {
 	xxx_messageInfo_CustomDeploymentStrategyParams.DiscardUnknown(m)
 }
@@ -66,9 +73,11 @@ func (*DeploymentCause) ProtoMessage() {}
 func (*DeploymentCause) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8f1b1bee37da74c1, []int{1}
 }
+
 func (m *DeploymentCause) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *DeploymentCause) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -77,12 +86,15 @@ func (m *DeploymentCause) XXX_Marshal(b []byte, deterministic bool) ([]byte, err
 	}
 	return b[:n], nil
 }
+
 func (m *DeploymentCause) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_DeploymentCause.Merge(m, src)
 }
+
 func (m *DeploymentCause) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *DeploymentCause) XXX_DiscardUnknown() {
 	xxx_messageInfo_DeploymentCause.DiscardUnknown(m)
 }
@@ -94,9 +106,11 @@ func (*DeploymentCauseImageTrigger) ProtoMessage() {}
 func (*DeploymentCauseImageTrigger) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8f1b1bee37da74c1, []int{2}
 }
+
 func (m *DeploymentCauseImageTrigger) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *DeploymentCauseImageTrigger) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -105,12 +119,15 @@ func (m *DeploymentCauseImageTrigger) XXX_Marshal(b []byte, deterministic bool) 
 	}
 	return b[:n], nil
 }
+
 func (m *DeploymentCauseImageTrigger) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_DeploymentCauseImageTrigger.Merge(m, src)
 }
+
 func (m *DeploymentCauseImageTrigger) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *DeploymentCauseImageTrigger) XXX_DiscardUnknown() {
 	xxx_messageInfo_DeploymentCauseImageTrigger.DiscardUnknown(m)
 }
@@ -122,9 +139,11 @@ func (*DeploymentCondition) ProtoMessage() {}
 func (*DeploymentCondition) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8f1b1bee37da74c1, []int{3}
 }
+
 func (m *DeploymentCondition) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *DeploymentCondition) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -133,12 +152,15 @@ func (m *DeploymentCondition) XXX_Marshal(b []byte, deterministic bool) ([]byte,
 	}
 	return b[:n], nil
 }
+
 func (m *DeploymentCondition) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_DeploymentCondition.Merge(m, src)
 }
+
 func (m *DeploymentCondition) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *DeploymentCondition) XXX_DiscardUnknown() {
 	xxx_messageInfo_DeploymentCondition.DiscardUnknown(m)
 }
@@ -150,9 +172,11 @@ func (*DeploymentConfig) ProtoMessage() {}
 func (*DeploymentConfig) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8f1b1bee37da74c1, []int{4}
 }
+
 func (m *DeploymentConfig) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *DeploymentConfig) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -161,12 +185,15 @@ func (m *DeploymentConfig) XXX_Marshal(b []byte, deterministic bool) ([]byte, er
 	}
 	return b[:n], nil
 }
+
 func (m *DeploymentConfig) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_DeploymentConfig.Merge(m, src)
 }
+
 func (m *DeploymentConfig) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *DeploymentConfig) XXX_DiscardUnknown() {
 	xxx_messageInfo_DeploymentConfig.DiscardUnknown(m)
 }
@@ -178,9 +205,11 @@ func (*DeploymentConfigList) ProtoMessage() {}
 func (*DeploymentConfigList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8f1b1bee37da74c1, []int{5}
 }
+
 func (m *DeploymentConfigList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *DeploymentConfigList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -189,12 +218,15 @@ func (m *DeploymentConfigList) XXX_Marshal(b []byte, deterministic bool) ([]byte
 	}
 	return b[:n], nil
 }
+
 func (m *DeploymentConfigList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_DeploymentConfigList.Merge(m, src)
 }
+
 func (m *DeploymentConfigList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *DeploymentConfigList) XXX_DiscardUnknown() {
 	xxx_messageInfo_DeploymentConfigList.DiscardUnknown(m)
 }
@@ -206,9 +238,11 @@ func (*DeploymentConfigRollback) ProtoMessage() {}
 func (*DeploymentConfigRollback) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8f1b1bee37da74c1, []int{6}
 }
+
 func (m *DeploymentConfigRollback) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *DeploymentConfigRollback) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -217,12 +251,15 @@ func (m *DeploymentConfigRollback) XXX_Marshal(b []byte, deterministic bool) ([]
 	}
 	return b[:n], nil
 }
+
 func (m *DeploymentConfigRollback) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_DeploymentConfigRollback.Merge(m, src)
 }
+
 func (m *DeploymentConfigRollback) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *DeploymentConfigRollback) XXX_DiscardUnknown() {
 	xxx_messageInfo_DeploymentConfigRollback.DiscardUnknown(m)
 }
@@ -234,9 +271,11 @@ func (*DeploymentConfigRollbackSpec) ProtoMessage() {}
 func (*DeploymentConfigRollbackSpec) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8f1b1bee37da74c1, []int{7}
 }
+
 func (m *DeploymentConfigRollbackSpec) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *DeploymentConfigRollbackSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -245,12 +284,15 @@ func (m *DeploymentConfigRollbackSpec) XXX_Marshal(b []byte, deterministic bool)
 	}
 	return b[:n], nil
 }
+
 func (m *DeploymentConfigRollbackSpec) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_DeploymentConfigRollbackSpec.Merge(m, src)
 }
+
 func (m *DeploymentConfigRollbackSpec) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *DeploymentConfigRollbackSpec) XXX_DiscardUnknown() {
 	xxx_messageInfo_DeploymentConfigRollbackSpec.DiscardUnknown(m)
 }
@@ -262,9 +304,11 @@ func (*DeploymentConfigSpec) ProtoMessage() {}
 func (*DeploymentConfigSpec) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8f1b1bee37da74c1, []int{8}
 }
+
 func (m *DeploymentConfigSpec) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *DeploymentConfigSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -273,12 +317,15 @@ func (m *DeploymentConfigSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte
 	}
 	return b[:n], nil
 }
+
 func (m *DeploymentConfigSpec) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_DeploymentConfigSpec.Merge(m, src)
 }
+
 func (m *DeploymentConfigSpec) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *DeploymentConfigSpec) XXX_DiscardUnknown() {
 	xxx_messageInfo_DeploymentConfigSpec.DiscardUnknown(m)
 }
@@ -290,9 +337,11 @@ func (*DeploymentConfigStatus) ProtoMessage() {}
 func (*DeploymentConfigStatus) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8f1b1bee37da74c1, []int{9}
 }
+
 func (m *DeploymentConfigStatus) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *DeploymentConfigStatus) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -301,12 +350,15 @@ func (m *DeploymentConfigStatus) XXX_Marshal(b []byte, deterministic bool) ([]by
 	}
 	return b[:n], nil
 }
+
 func (m *DeploymentConfigStatus) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_DeploymentConfigStatus.Merge(m, src)
 }
+
 func (m *DeploymentConfigStatus) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *DeploymentConfigStatus) XXX_DiscardUnknown() {
 	xxx_messageInfo_DeploymentConfigStatus.DiscardUnknown(m)
 }
@@ -318,9 +370,11 @@ func (*DeploymentDetails) ProtoMessage() {}
 func (*DeploymentDetails) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8f1b1bee37da74c1, []int{10}
 }
+
 func (m *DeploymentDetails) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *DeploymentDetails) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -329,12 +383,15 @@ func (m *DeploymentDetails) XXX_Marshal(b []byte, deterministic bool) ([]byte, e
 	}
 	return b[:n], nil
 }
+
 func (m *DeploymentDetails) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_DeploymentDetails.Merge(m, src)
 }
+
 func (m *DeploymentDetails) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *DeploymentDetails) XXX_DiscardUnknown() {
 	xxx_messageInfo_DeploymentDetails.DiscardUnknown(m)
 }
@@ -346,9 +403,11 @@ func (*DeploymentLog) ProtoMessage() {}
 func (*DeploymentLog) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8f1b1bee37da74c1, []int{11}
 }
+
 func (m *DeploymentLog) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *DeploymentLog) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -357,12 +416,15 @@ func (m *DeploymentLog) XXX_Marshal(b []byte, deterministic bool) ([]byte, error
 	}
 	return b[:n], nil
 }
+
 func (m *DeploymentLog) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_DeploymentLog.Merge(m, src)
 }
+
 func (m *DeploymentLog) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *DeploymentLog) XXX_DiscardUnknown() {
 	xxx_messageInfo_DeploymentLog.DiscardUnknown(m)
 }
@@ -374,9 +436,11 @@ func (*DeploymentLogOptions) ProtoMessage() {}
 func (*DeploymentLogOptions) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8f1b1bee37da74c1, []int{12}
 }
+
 func (m *DeploymentLogOptions) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *DeploymentLogOptions) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -385,12 +449,15 @@ func (m *DeploymentLogOptions) XXX_Marshal(b []byte, deterministic bool) ([]byte
 	}
 	return b[:n], nil
 }
+
 func (m *DeploymentLogOptions) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_DeploymentLogOptions.Merge(m, src)
 }
+
 func (m *DeploymentLogOptions) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *DeploymentLogOptions) XXX_DiscardUnknown() {
 	xxx_messageInfo_DeploymentLogOptions.DiscardUnknown(m)
 }
@@ -402,9 +469,11 @@ func (*DeploymentRequest) ProtoMessage() {}
 func (*DeploymentRequest) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8f1b1bee37da74c1, []int{13}
 }
+
 func (m *DeploymentRequest) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *DeploymentRequest) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -413,12 +482,15 @@ func (m *DeploymentRequest) XXX_Marshal(b []byte, deterministic bool) ([]byte, e
 	}
 	return b[:n], nil
 }
+
 func (m *DeploymentRequest) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_DeploymentRequest.Merge(m, src)
 }
+
 func (m *DeploymentRequest) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *DeploymentRequest) XXX_DiscardUnknown() {
 	xxx_messageInfo_DeploymentRequest.DiscardUnknown(m)
 }
@@ -430,9 +502,11 @@ func (*DeploymentStrategy) ProtoMessage() {}
 func (*DeploymentStrategy) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8f1b1bee37da74c1, []int{14}
 }
+
 func (m *DeploymentStrategy) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *DeploymentStrategy) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -441,12 +515,15 @@ func (m *DeploymentStrategy) XXX_Marshal(b []byte, deterministic bool) ([]byte, 
 	}
 	return b[:n], nil
 }
+
 func (m *DeploymentStrategy) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_DeploymentStrategy.Merge(m, src)
 }
+
 func (m *DeploymentStrategy) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *DeploymentStrategy) XXX_DiscardUnknown() {
 	xxx_messageInfo_DeploymentStrategy.DiscardUnknown(m)
 }
@@ -458,9 +535,11 @@ func (*DeploymentTriggerImageChangeParams) ProtoMessage() {}
 func (*DeploymentTriggerImageChangeParams) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8f1b1bee37da74c1, []int{15}
 }
+
 func (m *DeploymentTriggerImageChangeParams) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *DeploymentTriggerImageChangeParams) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -469,12 +548,15 @@ func (m *DeploymentTriggerImageChangeParams) XXX_Marshal(b []byte, deterministic
 	}
 	return b[:n], nil
 }
+
 func (m *DeploymentTriggerImageChangeParams) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_DeploymentTriggerImageChangeParams.Merge(m, src)
 }
+
 func (m *DeploymentTriggerImageChangeParams) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *DeploymentTriggerImageChangeParams) XXX_DiscardUnknown() {
 	xxx_messageInfo_DeploymentTriggerImageChangeParams.DiscardUnknown(m)
 }
@@ -486,9 +568,11 @@ func (*DeploymentTriggerPolicies) ProtoMessage() {}
 func (*DeploymentTriggerPolicies) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8f1b1bee37da74c1, []int{16}
 }
+
 func (m *DeploymentTriggerPolicies) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *DeploymentTriggerPolicies) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -497,12 +581,15 @@ func (m *DeploymentTriggerPolicies) XXX_Marshal(b []byte, deterministic bool) ([
 	}
 	return b[:n], nil
 }
+
 func (m *DeploymentTriggerPolicies) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_DeploymentTriggerPolicies.Merge(m, src)
 }
+
 func (m *DeploymentTriggerPolicies) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *DeploymentTriggerPolicies) XXX_DiscardUnknown() {
 	xxx_messageInfo_DeploymentTriggerPolicies.DiscardUnknown(m)
 }
@@ -514,9 +601,11 @@ func (*DeploymentTriggerPolicy) ProtoMessage() {}
 func (*DeploymentTriggerPolicy) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8f1b1bee37da74c1, []int{17}
 }
+
 func (m *DeploymentTriggerPolicy) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *DeploymentTriggerPolicy) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -525,12 +614,15 @@ func (m *DeploymentTriggerPolicy) XXX_Marshal(b []byte, deterministic bool) ([]b
 	}
 	return b[:n], nil
 }
+
 func (m *DeploymentTriggerPolicy) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_DeploymentTriggerPolicy.Merge(m, src)
 }
+
 func (m *DeploymentTriggerPolicy) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *DeploymentTriggerPolicy) XXX_DiscardUnknown() {
 	xxx_messageInfo_DeploymentTriggerPolicy.DiscardUnknown(m)
 }
@@ -542,9 +634,11 @@ func (*ExecNewPodHook) ProtoMessage() {}
 func (*ExecNewPodHook) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8f1b1bee37da74c1, []int{18}
 }
+
 func (m *ExecNewPodHook) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ExecNewPodHook) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -553,12 +647,15 @@ func (m *ExecNewPodHook) XXX_Marshal(b []byte, deterministic bool) ([]byte, erro
 	}
 	return b[:n], nil
 }
+
 func (m *ExecNewPodHook) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ExecNewPodHook.Merge(m, src)
 }
+
 func (m *ExecNewPodHook) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ExecNewPodHook) XXX_DiscardUnknown() {
 	xxx_messageInfo_ExecNewPodHook.DiscardUnknown(m)
 }
@@ -570,9 +667,11 @@ func (*LifecycleHook) ProtoMessage() {}
 func (*LifecycleHook) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8f1b1bee37da74c1, []int{19}
 }
+
 func (m *LifecycleHook) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *LifecycleHook) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -581,12 +680,15 @@ func (m *LifecycleHook) XXX_Marshal(b []byte, deterministic bool) ([]byte, error
 	}
 	return b[:n], nil
 }
+
 func (m *LifecycleHook) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_LifecycleHook.Merge(m, src)
 }
+
 func (m *LifecycleHook) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *LifecycleHook) XXX_DiscardUnknown() {
 	xxx_messageInfo_LifecycleHook.DiscardUnknown(m)
 }
@@ -598,9 +700,11 @@ func (*RecreateDeploymentStrategyParams) ProtoMessage() {}
 func (*RecreateDeploymentStrategyParams) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8f1b1bee37da74c1, []int{20}
 }
+
 func (m *RecreateDeploymentStrategyParams) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *RecreateDeploymentStrategyParams) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -609,12 +713,15 @@ func (m *RecreateDeploymentStrategyParams) XXX_Marshal(b []byte, deterministic b
 	}
 	return b[:n], nil
 }
+
 func (m *RecreateDeploymentStrategyParams) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_RecreateDeploymentStrategyParams.Merge(m, src)
 }
+
 func (m *RecreateDeploymentStrategyParams) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *RecreateDeploymentStrategyParams) XXX_DiscardUnknown() {
 	xxx_messageInfo_RecreateDeploymentStrategyParams.DiscardUnknown(m)
 }
@@ -626,9 +733,11 @@ func (*RollingDeploymentStrategyParams) ProtoMessage() {}
 func (*RollingDeploymentStrategyParams) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8f1b1bee37da74c1, []int{21}
 }
+
 func (m *RollingDeploymentStrategyParams) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *RollingDeploymentStrategyParams) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -637,12 +746,15 @@ func (m *RollingDeploymentStrategyParams) XXX_Marshal(b []byte, deterministic bo
 	}
 	return b[:n], nil
 }
+
 func (m *RollingDeploymentStrategyParams) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_RollingDeploymentStrategyParams.Merge(m, src)
 }
+
 func (m *RollingDeploymentStrategyParams) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *RollingDeploymentStrategyParams) XXX_DiscardUnknown() {
 	xxx_messageInfo_RollingDeploymentStrategyParams.DiscardUnknown(m)
 }
@@ -654,9 +766,11 @@ func (*TagImageHook) ProtoMessage() {}
 func (*TagImageHook) Descriptor() ([]byte, []int) {
 	return fileDescriptor_8f1b1bee37da74c1, []int{22}
 }
+
 func (m *TagImageHook) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *TagImageHook) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -665,12 +779,15 @@ func (m *TagImageHook) XXX_Marshal(b []byte, deterministic bool) ([]byte, error)
 	}
 	return b[:n], nil
 }
+
 func (m *TagImageHook) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_TagImageHook.Merge(m, src)
 }
+
 func (m *TagImageHook) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *TagImageHook) XXX_DiscardUnknown() {
 	xxx_messageInfo_TagImageHook.DiscardUnknown(m)
 }
@@ -2250,6 +2367,7 @@ func encodeVarintGenerated(dAtA []byte, offset int, v uint64) int {
 	dAtA[offset] = uint8(v)
 	return base
 }
+
 func (m *CustomDeploymentStrategyParams) Size() (n int) {
 	if m == nil {
 		return 0
@@ -2743,9 +2861,11 @@ func (m *TagImageHook) Size() (n int) {
 func sovGenerated(x uint64) (n int) {
 	return (math_bits.Len64(x|1) + 6) / 7
 }
+
 func sozGenerated(x uint64) (n int) {
 	return sovGenerated(uint64((x << 1) ^ uint64((int64(x) >> 63))))
 }
+
 func (this *CustomDeploymentStrategyParams) String() string {
 	if this == nil {
 		return "nil"
@@ -2755,7 +2875,8 @@ func (this *CustomDeploymentStrategyParams) String() string {
 		repeatedStringForEnvironment += fmt.Sprintf("%v", f) + ","
 	}
 	repeatedStringForEnvironment += "}"
-	s := strings.Join([]string{`&CustomDeploymentStrategyParams{`,
+	s := strings.Join([]string{
+		`&CustomDeploymentStrategyParams{`,
 		`Image:` + fmt.Sprintf("%v", this.Image) + `,`,
 		`Environment:` + repeatedStringForEnvironment + `,`,
 		`Command:` + fmt.Sprintf("%v", this.Command) + `,`,
@@ -2763,32 +2884,38 @@ func (this *CustomDeploymentStrategyParams) String() string {
 	}, "")
 	return s
 }
+
 func (this *DeploymentCause) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&DeploymentCause{`,
+	s := strings.Join([]string{
+		`&DeploymentCause{`,
 		`Type:` + fmt.Sprintf("%v", this.Type) + `,`,
 		`ImageTrigger:` + strings.Replace(this.ImageTrigger.String(), "DeploymentCauseImageTrigger", "DeploymentCauseImageTrigger", 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *DeploymentCauseImageTrigger) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&DeploymentCauseImageTrigger{`,
+	s := strings.Join([]string{
+		`&DeploymentCauseImageTrigger{`,
 		`From:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.From), "ObjectReference", "v1.ObjectReference", 1), `&`, ``, 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *DeploymentCondition) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&DeploymentCondition{`,
+	s := strings.Join([]string{
+		`&DeploymentCondition{`,
 		`Type:` + fmt.Sprintf("%v", this.Type) + `,`,
 		`Status:` + fmt.Sprintf("%v", this.Status) + `,`,
 		`LastTransitionTime:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.LastTransitionTime), "Time", "v11.Time", 1), `&`, ``, 1) + `,`,
@@ -2799,11 +2926,13 @@ func (this *DeploymentCondition) String() string {
 	}, "")
 	return s
 }
+
 func (this *DeploymentConfig) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&DeploymentConfig{`,
+	s := strings.Join([]string{
+		`&DeploymentConfig{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v11.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Spec:` + strings.Replace(strings.Replace(this.Spec.String(), "DeploymentConfigSpec", "DeploymentConfigSpec", 1), `&`, ``, 1) + `,`,
 		`Status:` + strings.Replace(strings.Replace(this.Status.String(), "DeploymentConfigStatus", "DeploymentConfigStatus", 1), `&`, ``, 1) + `,`,
@@ -2811,6 +2940,7 @@ func (this *DeploymentConfig) String() string {
 	}, "")
 	return s
 }
+
 func (this *DeploymentConfigList) String() string {
 	if this == nil {
 		return "nil"
@@ -2820,13 +2950,15 @@ func (this *DeploymentConfigList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "DeploymentConfig", "DeploymentConfig", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&DeploymentConfigList{`,
+	s := strings.Join([]string{
+		`&DeploymentConfigList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v11.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *DeploymentConfigRollback) String() string {
 	if this == nil {
 		return "nil"
@@ -2841,7 +2973,8 @@ func (this *DeploymentConfigRollback) String() string {
 		mapStringForUpdatedAnnotations += fmt.Sprintf("%v: %v,", k, this.UpdatedAnnotations[k])
 	}
 	mapStringForUpdatedAnnotations += "}"
-	s := strings.Join([]string{`&DeploymentConfigRollback{`,
+	s := strings.Join([]string{
+		`&DeploymentConfigRollback{`,
 		`Name:` + fmt.Sprintf("%v", this.Name) + `,`,
 		`UpdatedAnnotations:` + mapStringForUpdatedAnnotations + `,`,
 		`Spec:` + strings.Replace(strings.Replace(this.Spec.String(), "DeploymentConfigRollbackSpec", "DeploymentConfigRollbackSpec", 1), `&`, ``, 1) + `,`,
@@ -2849,11 +2982,13 @@ func (this *DeploymentConfigRollback) String() string {
 	}, "")
 	return s
 }
+
 func (this *DeploymentConfigRollbackSpec) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&DeploymentConfigRollbackSpec{`,
+	s := strings.Join([]string{
+		`&DeploymentConfigRollbackSpec{`,
 		`From:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.From), "ObjectReference", "v1.ObjectReference", 1), `&`, ``, 1) + `,`,
 		`Revision:` + fmt.Sprintf("%v", this.Revision) + `,`,
 		`IncludeTriggers:` + fmt.Sprintf("%v", this.IncludeTriggers) + `,`,
@@ -2864,6 +2999,7 @@ func (this *DeploymentConfigRollbackSpec) String() string {
 	}, "")
 	return s
 }
+
 func (this *DeploymentConfigSpec) String() string {
 	if this == nil {
 		return "nil"
@@ -2878,7 +3014,8 @@ func (this *DeploymentConfigSpec) String() string {
 		mapStringForSelector += fmt.Sprintf("%v: %v,", k, this.Selector[k])
 	}
 	mapStringForSelector += "}"
-	s := strings.Join([]string{`&DeploymentConfigSpec{`,
+	s := strings.Join([]string{
+		`&DeploymentConfigSpec{`,
 		`Strategy:` + strings.Replace(strings.Replace(this.Strategy.String(), "DeploymentStrategy", "DeploymentStrategy", 1), `&`, ``, 1) + `,`,
 		`Triggers:` + strings.Replace(fmt.Sprintf("%v", this.Triggers), "DeploymentTriggerPolicies", "DeploymentTriggerPolicies", 1) + `,`,
 		`Replicas:` + fmt.Sprintf("%v", this.Replicas) + `,`,
@@ -2892,6 +3029,7 @@ func (this *DeploymentConfigSpec) String() string {
 	}, "")
 	return s
 }
+
 func (this *DeploymentConfigStatus) String() string {
 	if this == nil {
 		return "nil"
@@ -2901,7 +3039,8 @@ func (this *DeploymentConfigStatus) String() string {
 		repeatedStringForConditions += strings.Replace(strings.Replace(f.String(), "DeploymentCondition", "DeploymentCondition", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForConditions += "}"
-	s := strings.Join([]string{`&DeploymentConfigStatus{`,
+	s := strings.Join([]string{
+		`&DeploymentConfigStatus{`,
 		`LatestVersion:` + fmt.Sprintf("%v", this.LatestVersion) + `,`,
 		`ObservedGeneration:` + fmt.Sprintf("%v", this.ObservedGeneration) + `,`,
 		`Replicas:` + fmt.Sprintf("%v", this.Replicas) + `,`,
@@ -2915,6 +3054,7 @@ func (this *DeploymentConfigStatus) String() string {
 	}, "")
 	return s
 }
+
 func (this *DeploymentDetails) String() string {
 	if this == nil {
 		return "nil"
@@ -2924,27 +3064,32 @@ func (this *DeploymentDetails) String() string {
 		repeatedStringForCauses += strings.Replace(strings.Replace(f.String(), "DeploymentCause", "DeploymentCause", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForCauses += "}"
-	s := strings.Join([]string{`&DeploymentDetails{`,
+	s := strings.Join([]string{
+		`&DeploymentDetails{`,
 		`Message:` + fmt.Sprintf("%v", this.Message) + `,`,
 		`Causes:` + repeatedStringForCauses + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *DeploymentLog) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&DeploymentLog{`,
+	s := strings.Join([]string{
+		`&DeploymentLog{`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *DeploymentLogOptions) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&DeploymentLogOptions{`,
+	s := strings.Join([]string{
+		`&DeploymentLogOptions{`,
 		`Container:` + fmt.Sprintf("%v", this.Container) + `,`,
 		`Follow:` + fmt.Sprintf("%v", this.Follow) + `,`,
 		`Previous:` + fmt.Sprintf("%v", this.Previous) + `,`,
@@ -2959,11 +3104,13 @@ func (this *DeploymentLogOptions) String() string {
 	}, "")
 	return s
 }
+
 func (this *DeploymentRequest) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&DeploymentRequest{`,
+	s := strings.Join([]string{
+		`&DeploymentRequest{`,
 		`Name:` + fmt.Sprintf("%v", this.Name) + `,`,
 		`Latest:` + fmt.Sprintf("%v", this.Latest) + `,`,
 		`Force:` + fmt.Sprintf("%v", this.Force) + `,`,
@@ -2972,6 +3119,7 @@ func (this *DeploymentRequest) String() string {
 	}, "")
 	return s
 }
+
 func (this *DeploymentStrategy) String() string {
 	if this == nil {
 		return "nil"
@@ -2996,7 +3144,8 @@ func (this *DeploymentStrategy) String() string {
 		mapStringForAnnotations += fmt.Sprintf("%v: %v,", k, this.Annotations[k])
 	}
 	mapStringForAnnotations += "}"
-	s := strings.Join([]string{`&DeploymentStrategy{`,
+	s := strings.Join([]string{
+		`&DeploymentStrategy{`,
 		`Type:` + fmt.Sprintf("%v", this.Type) + `,`,
 		`CustomParams:` + strings.Replace(this.CustomParams.String(), "CustomDeploymentStrategyParams", "CustomDeploymentStrategyParams", 1) + `,`,
 		`RecreateParams:` + strings.Replace(this.RecreateParams.String(), "RecreateDeploymentStrategyParams", "RecreateDeploymentStrategyParams", 1) + `,`,
@@ -3009,11 +3158,13 @@ func (this *DeploymentStrategy) String() string {
 	}, "")
 	return s
 }
+
 func (this *DeploymentTriggerImageChangeParams) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&DeploymentTriggerImageChangeParams{`,
+	s := strings.Join([]string{
+		`&DeploymentTriggerImageChangeParams{`,
 		`Automatic:` + fmt.Sprintf("%v", this.Automatic) + `,`,
 		`ContainerNames:` + fmt.Sprintf("%v", this.ContainerNames) + `,`,
 		`From:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.From), "ObjectReference", "v1.ObjectReference", 1), `&`, ``, 1) + `,`,
@@ -3022,17 +3173,20 @@ func (this *DeploymentTriggerImageChangeParams) String() string {
 	}, "")
 	return s
 }
+
 func (this *DeploymentTriggerPolicy) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&DeploymentTriggerPolicy{`,
+	s := strings.Join([]string{
+		`&DeploymentTriggerPolicy{`,
 		`Type:` + fmt.Sprintf("%v", this.Type) + `,`,
 		`ImageChangeParams:` + strings.Replace(this.ImageChangeParams.String(), "DeploymentTriggerImageChangeParams", "DeploymentTriggerImageChangeParams", 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *ExecNewPodHook) String() string {
 	if this == nil {
 		return "nil"
@@ -3042,7 +3196,8 @@ func (this *ExecNewPodHook) String() string {
 		repeatedStringForEnv += fmt.Sprintf("%v", f) + ","
 	}
 	repeatedStringForEnv += "}"
-	s := strings.Join([]string{`&ExecNewPodHook{`,
+	s := strings.Join([]string{
+		`&ExecNewPodHook{`,
 		`Command:` + fmt.Sprintf("%v", this.Command) + `,`,
 		`Env:` + repeatedStringForEnv + `,`,
 		`ContainerName:` + fmt.Sprintf("%v", this.ContainerName) + `,`,
@@ -3051,6 +3206,7 @@ func (this *ExecNewPodHook) String() string {
 	}, "")
 	return s
 }
+
 func (this *LifecycleHook) String() string {
 	if this == nil {
 		return "nil"
@@ -3060,7 +3216,8 @@ func (this *LifecycleHook) String() string {
 		repeatedStringForTagImages += strings.Replace(strings.Replace(f.String(), "TagImageHook", "TagImageHook", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForTagImages += "}"
-	s := strings.Join([]string{`&LifecycleHook{`,
+	s := strings.Join([]string{
+		`&LifecycleHook{`,
 		`FailurePolicy:` + fmt.Sprintf("%v", this.FailurePolicy) + `,`,
 		`ExecNewPod:` + strings.Replace(this.ExecNewPod.String(), "ExecNewPodHook", "ExecNewPodHook", 1) + `,`,
 		`TagImages:` + repeatedStringForTagImages + `,`,
@@ -3068,11 +3225,13 @@ func (this *LifecycleHook) String() string {
 	}, "")
 	return s
 }
+
 func (this *RecreateDeploymentStrategyParams) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&RecreateDeploymentStrategyParams{`,
+	s := strings.Join([]string{
+		`&RecreateDeploymentStrategyParams{`,
 		`TimeoutSeconds:` + valueToStringGenerated(this.TimeoutSeconds) + `,`,
 		`Pre:` + strings.Replace(this.Pre.String(), "LifecycleHook", "LifecycleHook", 1) + `,`,
 		`Mid:` + strings.Replace(this.Mid.String(), "LifecycleHook", "LifecycleHook", 1) + `,`,
@@ -3081,11 +3240,13 @@ func (this *RecreateDeploymentStrategyParams) String() string {
 	}, "")
 	return s
 }
+
 func (this *RollingDeploymentStrategyParams) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&RollingDeploymentStrategyParams{`,
+	s := strings.Join([]string{
+		`&RollingDeploymentStrategyParams{`,
 		`UpdatePeriodSeconds:` + valueToStringGenerated(this.UpdatePeriodSeconds) + `,`,
 		`IntervalSeconds:` + valueToStringGenerated(this.IntervalSeconds) + `,`,
 		`TimeoutSeconds:` + valueToStringGenerated(this.TimeoutSeconds) + `,`,
@@ -3097,17 +3258,20 @@ func (this *RollingDeploymentStrategyParams) String() string {
 	}, "")
 	return s
 }
+
 func (this *TagImageHook) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&TagImageHook{`,
+	s := strings.Join([]string{
+		`&TagImageHook{`,
 		`ContainerName:` + fmt.Sprintf("%v", this.ContainerName) + `,`,
 		`To:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.To), "ObjectReference", "v1.ObjectReference", 1), `&`, ``, 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func valueToStringGenerated(v interface{}) string {
 	rv := reflect.ValueOf(v)
 	if rv.IsNil() {
@@ -3116,6 +3280,7 @@ func valueToStringGenerated(v interface{}) string {
 	pv := reflect.Indirect(rv).Interface()
 	return fmt.Sprintf("*%v", pv)
 }
+
 func (m *CustomDeploymentStrategyParams) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -3267,6 +3432,7 @@ func (m *CustomDeploymentStrategyParams) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *DeploymentCause) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -3388,6 +3554,7 @@ func (m *DeploymentCause) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *DeploymentCauseImageTrigger) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -3474,6 +3641,7 @@ func (m *DeploymentCauseImageTrigger) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *DeploymentCondition) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -3721,6 +3889,7 @@ func (m *DeploymentCondition) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *DeploymentConfig) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -3873,6 +4042,7 @@ func (m *DeploymentConfig) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *DeploymentConfigList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -3993,6 +4163,7 @@ func (m *DeploymentConfigList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *DeploymentConfigRollback) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -4238,6 +4409,7 @@ func (m *DeploymentConfigRollback) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *DeploymentConfigRollbackSpec) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -4423,6 +4595,7 @@ func (m *DeploymentConfigRollbackSpec) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *DeploymentConfigSpec) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -4806,6 +4979,7 @@ func (m *DeploymentConfigSpec) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *DeploymentConfigStatus) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -5062,6 +5236,7 @@ func (m *DeploymentConfigStatus) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *DeploymentDetails) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -5181,6 +5356,7 @@ func (m *DeploymentDetails) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *DeploymentLog) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -5234,6 +5410,7 @@ func (m *DeploymentLog) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *DeploymentLogOptions) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -5515,6 +5692,7 @@ func (m *DeploymentLogOptions) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *DeploymentRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -5672,6 +5850,7 @@ func (m *DeploymentRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *DeploymentStrategy) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -6172,6 +6351,7 @@ func (m *DeploymentStrategy) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *DeploymentTriggerImageChangeParams) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -6342,6 +6522,7 @@ func (m *DeploymentTriggerImageChangeParams) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *DeploymentTriggerPolicies) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -6429,6 +6610,7 @@ func (m *DeploymentTriggerPolicies) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *DeploymentTriggerPolicy) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -6550,6 +6732,7 @@ func (m *DeploymentTriggerPolicy) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ExecNewPodHook) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -6733,6 +6916,7 @@ func (m *ExecNewPodHook) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *LifecycleHook) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -6888,6 +7072,7 @@ func (m *LifecycleHook) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *RecreateDeploymentStrategyParams) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -7069,6 +7254,7 @@ func (m *RecreateDeploymentStrategyParams) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *RollingDeploymentStrategyParams) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -7326,6 +7512,7 @@ func (m *RollingDeploymentStrategyParams) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *TagImageHook) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -7444,6 +7631,7 @@ func (m *TagImageHook) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func skipGenerated(dAtA []byte) (n int, err error) {
 	l := len(dAtA)
 	iNdEx := 0

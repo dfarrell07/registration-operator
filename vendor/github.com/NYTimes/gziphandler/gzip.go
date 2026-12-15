@@ -113,7 +113,6 @@ func (w *GzipResponseWriter) Write(b []byte) (int, error) {
 
 // startGzip initialize any GZIP specific informations.
 func (w *GzipResponseWriter) startGzip() error {
-
 	// Set the GZIP header.
 	w.Header().Set(contentEncoding, "gzip")
 

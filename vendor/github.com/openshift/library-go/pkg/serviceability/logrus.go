@@ -46,5 +46,4 @@ func InitLogrus(level string) {
 
 	logrus.SetFormatter(&logrus.TextFormatter{})
 	logrus.SetOutput(os.Stdout)
-
 }

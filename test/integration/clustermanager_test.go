@@ -34,7 +34,7 @@ func startHubOperator(ctx context.Context) {
 
 var _ = ginkgo.Describe("ClusterManager", func() {
 	var cancel context.CancelFunc
-	var hubRegistrationDeployment = fmt.Sprintf("%s-registration-controller", clusterManagerName)
+	hubRegistrationDeployment := fmt.Sprintf("%s-registration-controller", clusterManagerName)
 
 	ginkgo.BeforeEach(func() {
 		var ctx context.Context

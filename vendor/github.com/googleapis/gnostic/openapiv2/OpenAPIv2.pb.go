@@ -5,15 +5,18 @@ package openapi_v2
 
 import (
 	fmt "fmt"
+	math "math"
+
 	proto "github.com/golang/protobuf/proto"
 	any "github.com/golang/protobuf/ptypes/any"
-	math "math"
 )
 
 // Reference imports to suppress errors if they are not otherwise used.
-var _ = proto.Marshal
-var _ = fmt.Errorf
-var _ = math.Inf
+var (
+	_ = proto.Marshal
+	_ = fmt.Errorf
+	_ = math.Inf
+)
 
 // This is a compile-time assertion to ensure that this generated file
 // is compatible with the proto package it is being compiled against.
@@ -41,15 +44,19 @@ func (*AdditionalPropertiesItem) Descriptor() ([]byte, []int) {
 func (m *AdditionalPropertiesItem) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_AdditionalPropertiesItem.Unmarshal(m, b)
 }
+
 func (m *AdditionalPropertiesItem) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_AdditionalPropertiesItem.Marshal(b, m, deterministic)
 }
+
 func (m *AdditionalPropertiesItem) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_AdditionalPropertiesItem.Merge(m, src)
 }
+
 func (m *AdditionalPropertiesItem) XXX_Size() int {
 	return xxx_messageInfo_AdditionalPropertiesItem.Size(m)
 }
+
 func (m *AdditionalPropertiesItem) XXX_DiscardUnknown() {
 	xxx_messageInfo_AdditionalPropertiesItem.DiscardUnknown(m)
 }
@@ -119,15 +126,19 @@ func (*Any) Descriptor() ([]byte, []int) {
 func (m *Any) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_Any.Unmarshal(m, b)
 }
+
 func (m *Any) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_Any.Marshal(b, m, deterministic)
 }
+
 func (m *Any) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Any.Merge(m, src)
 }
+
 func (m *Any) XXX_Size() int {
 	return xxx_messageInfo_Any.Size(m)
 }
+
 func (m *Any) XXX_DiscardUnknown() {
 	xxx_messageInfo_Any.DiscardUnknown(m)
 }
@@ -169,15 +180,19 @@ func (*ApiKeySecurity) Descriptor() ([]byte, []int) {
 func (m *ApiKeySecurity) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_ApiKeySecurity.Unmarshal(m, b)
 }
+
 func (m *ApiKeySecurity) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_ApiKeySecurity.Marshal(b, m, deterministic)
 }
+
 func (m *ApiKeySecurity) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ApiKeySecurity.Merge(m, src)
 }
+
 func (m *ApiKeySecurity) XXX_Size() int {
 	return xxx_messageInfo_ApiKeySecurity.Size(m)
 }
+
 func (m *ApiKeySecurity) XXX_DiscardUnknown() {
 	xxx_messageInfo_ApiKeySecurity.DiscardUnknown(m)
 }
@@ -238,15 +253,19 @@ func (*BasicAuthenticationSecurity) Descriptor() ([]byte, []int) {
 func (m *BasicAuthenticationSecurity) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_BasicAuthenticationSecurity.Unmarshal(m, b)
 }
+
 func (m *BasicAuthenticationSecurity) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_BasicAuthenticationSecurity.Marshal(b, m, deterministic)
 }
+
 func (m *BasicAuthenticationSecurity) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_BasicAuthenticationSecurity.Merge(m, src)
 }
+
 func (m *BasicAuthenticationSecurity) XXX_Size() int {
 	return xxx_messageInfo_BasicAuthenticationSecurity.Size(m)
 }
+
 func (m *BasicAuthenticationSecurity) XXX_DiscardUnknown() {
 	xxx_messageInfo_BasicAuthenticationSecurity.DiscardUnknown(m)
 }
@@ -300,15 +319,19 @@ func (*BodyParameter) Descriptor() ([]byte, []int) {
 func (m *BodyParameter) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_BodyParameter.Unmarshal(m, b)
 }
+
 func (m *BodyParameter) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_BodyParameter.Marshal(b, m, deterministic)
 }
+
 func (m *BodyParameter) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_BodyParameter.Merge(m, src)
 }
+
 func (m *BodyParameter) XXX_Size() int {
 	return xxx_messageInfo_BodyParameter.Size(m)
 }
+
 func (m *BodyParameter) XXX_DiscardUnknown() {
 	xxx_messageInfo_BodyParameter.DiscardUnknown(m)
 }
@@ -381,15 +404,19 @@ func (*Contact) Descriptor() ([]byte, []int) {
 func (m *Contact) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_Contact.Unmarshal(m, b)
 }
+
 func (m *Contact) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_Contact.Marshal(b, m, deterministic)
 }
+
 func (m *Contact) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Contact.Merge(m, src)
 }
+
 func (m *Contact) XXX_Size() int {
 	return xxx_messageInfo_Contact.Size(m)
 }
+
 func (m *Contact) XXX_DiscardUnknown() {
 	xxx_messageInfo_Contact.DiscardUnknown(m)
 }
@@ -441,15 +468,19 @@ func (*Default) Descriptor() ([]byte, []int) {
 func (m *Default) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_Default.Unmarshal(m, b)
 }
+
 func (m *Default) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_Default.Marshal(b, m, deterministic)
 }
+
 func (m *Default) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Default.Merge(m, src)
 }
+
 func (m *Default) XXX_Size() int {
 	return xxx_messageInfo_Default.Size(m)
 }
+
 func (m *Default) XXX_DiscardUnknown() {
 	xxx_messageInfo_Default.DiscardUnknown(m)
 }
@@ -481,15 +512,19 @@ func (*Definitions) Descriptor() ([]byte, []int) {
 func (m *Definitions) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_Definitions.Unmarshal(m, b)
 }
+
 func (m *Definitions) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_Definitions.Marshal(b, m, deterministic)
 }
+
 func (m *Definitions) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Definitions.Merge(m, src)
 }
+
 func (m *Definitions) XXX_Size() int {
 	return xxx_messageInfo_Definitions.Size(m)
 }
+
 func (m *Definitions) XXX_DiscardUnknown() {
 	xxx_messageInfo_Definitions.DiscardUnknown(m)
 }
@@ -541,15 +576,19 @@ func (*Document) Descriptor() ([]byte, []int) {
 func (m *Document) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_Document.Unmarshal(m, b)
 }
+
 func (m *Document) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_Document.Marshal(b, m, deterministic)
 }
+
 func (m *Document) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Document.Merge(m, src)
 }
+
 func (m *Document) XXX_Size() int {
 	return xxx_messageInfo_Document.Size(m)
 }
+
 func (m *Document) XXX_DiscardUnknown() {
 	xxx_messageInfo_Document.DiscardUnknown(m)
 }
@@ -685,15 +724,19 @@ func (*Examples) Descriptor() ([]byte, []int) {
 func (m *Examples) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_Examples.Unmarshal(m, b)
 }
+
 func (m *Examples) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_Examples.Marshal(b, m, deterministic)
 }
+
 func (m *Examples) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Examples.Merge(m, src)
 }
+
 func (m *Examples) XXX_Size() int {
 	return xxx_messageInfo_Examples.Size(m)
 }
+
 func (m *Examples) XXX_DiscardUnknown() {
 	xxx_messageInfo_Examples.DiscardUnknown(m)
 }
@@ -727,15 +770,19 @@ func (*ExternalDocs) Descriptor() ([]byte, []int) {
 func (m *ExternalDocs) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_ExternalDocs.Unmarshal(m, b)
 }
+
 func (m *ExternalDocs) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_ExternalDocs.Marshal(b, m, deterministic)
 }
+
 func (m *ExternalDocs) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ExternalDocs.Merge(m, src)
 }
+
 func (m *ExternalDocs) XXX_Size() int {
 	return xxx_messageInfo_ExternalDocs.Size(m)
 }
+
 func (m *ExternalDocs) XXX_DiscardUnknown() {
 	xxx_messageInfo_ExternalDocs.DiscardUnknown(m)
 }
@@ -790,15 +837,19 @@ func (*FileSchema) Descriptor() ([]byte, []int) {
 func (m *FileSchema) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_FileSchema.Unmarshal(m, b)
 }
+
 func (m *FileSchema) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_FileSchema.Marshal(b, m, deterministic)
 }
+
 func (m *FileSchema) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_FileSchema.Merge(m, src)
 }
+
 func (m *FileSchema) XXX_Size() int {
 	return xxx_messageInfo_FileSchema.Size(m)
 }
+
 func (m *FileSchema) XXX_DiscardUnknown() {
 	xxx_messageInfo_FileSchema.DiscardUnknown(m)
 }
@@ -919,15 +970,19 @@ func (*FormDataParameterSubSchema) Descriptor() ([]byte, []int) {
 func (m *FormDataParameterSubSchema) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_FormDataParameterSubSchema.Unmarshal(m, b)
 }
+
 func (m *FormDataParameterSubSchema) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_FormDataParameterSubSchema.Marshal(b, m, deterministic)
 }
+
 func (m *FormDataParameterSubSchema) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_FormDataParameterSubSchema.Merge(m, src)
 }
+
 func (m *FormDataParameterSubSchema) XXX_Size() int {
 	return xxx_messageInfo_FormDataParameterSubSchema.Size(m)
 }
+
 func (m *FormDataParameterSubSchema) XXX_DiscardUnknown() {
 	xxx_messageInfo_FormDataParameterSubSchema.DiscardUnknown(m)
 }
@@ -1130,15 +1185,19 @@ func (*Header) Descriptor() ([]byte, []int) {
 func (m *Header) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_Header.Unmarshal(m, b)
 }
+
 func (m *Header) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_Header.Marshal(b, m, deterministic)
 }
+
 func (m *Header) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Header.Merge(m, src)
 }
+
 func (m *Header) XXX_Size() int {
 	return xxx_messageInfo_Header.Size(m)
 }
+
 func (m *Header) XXX_DiscardUnknown() {
 	xxx_messageInfo_Header.DiscardUnknown(m)
 }
@@ -1320,15 +1379,19 @@ func (*HeaderParameterSubSchema) Descriptor() ([]byte, []int) {
 func (m *HeaderParameterSubSchema) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_HeaderParameterSubSchema.Unmarshal(m, b)
 }
+
 func (m *HeaderParameterSubSchema) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_HeaderParameterSubSchema.Marshal(b, m, deterministic)
 }
+
 func (m *HeaderParameterSubSchema) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_HeaderParameterSubSchema.Merge(m, src)
 }
+
 func (m *HeaderParameterSubSchema) XXX_Size() int {
 	return xxx_messageInfo_HeaderParameterSubSchema.Size(m)
 }
+
 func (m *HeaderParameterSubSchema) XXX_DiscardUnknown() {
 	xxx_messageInfo_HeaderParameterSubSchema.DiscardUnknown(m)
 }
@@ -1506,15 +1569,19 @@ func (*Headers) Descriptor() ([]byte, []int) {
 func (m *Headers) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_Headers.Unmarshal(m, b)
 }
+
 func (m *Headers) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_Headers.Marshal(b, m, deterministic)
 }
+
 func (m *Headers) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Headers.Merge(m, src)
 }
+
 func (m *Headers) XXX_Size() int {
 	return xxx_messageInfo_Headers.Size(m)
 }
+
 func (m *Headers) XXX_DiscardUnknown() {
 	xxx_messageInfo_Headers.DiscardUnknown(m)
 }
@@ -1556,15 +1623,19 @@ func (*Info) Descriptor() ([]byte, []int) {
 func (m *Info) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_Info.Unmarshal(m, b)
 }
+
 func (m *Info) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_Info.Marshal(b, m, deterministic)
 }
+
 func (m *Info) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Info.Merge(m, src)
 }
+
 func (m *Info) XXX_Size() int {
 	return xxx_messageInfo_Info.Size(m)
 }
+
 func (m *Info) XXX_DiscardUnknown() {
 	xxx_messageInfo_Info.DiscardUnknown(m)
 }
@@ -1637,15 +1708,19 @@ func (*ItemsItem) Descriptor() ([]byte, []int) {
 func (m *ItemsItem) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_ItemsItem.Unmarshal(m, b)
 }
+
 func (m *ItemsItem) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_ItemsItem.Marshal(b, m, deterministic)
 }
+
 func (m *ItemsItem) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ItemsItem.Merge(m, src)
 }
+
 func (m *ItemsItem) XXX_Size() int {
 	return xxx_messageInfo_ItemsItem.Size(m)
 }
+
 func (m *ItemsItem) XXX_DiscardUnknown() {
 	xxx_messageInfo_ItemsItem.DiscardUnknown(m)
 }
@@ -1677,15 +1752,19 @@ func (*JsonReference) Descriptor() ([]byte, []int) {
 func (m *JsonReference) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_JsonReference.Unmarshal(m, b)
 }
+
 func (m *JsonReference) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_JsonReference.Marshal(b, m, deterministic)
 }
+
 func (m *JsonReference) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_JsonReference.Merge(m, src)
 }
+
 func (m *JsonReference) XXX_Size() int {
 	return xxx_messageInfo_JsonReference.Size(m)
 }
+
 func (m *JsonReference) XXX_DiscardUnknown() {
 	xxx_messageInfo_JsonReference.DiscardUnknown(m)
 }
@@ -1727,15 +1806,19 @@ func (*License) Descriptor() ([]byte, []int) {
 func (m *License) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_License.Unmarshal(m, b)
 }
+
 func (m *License) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_License.Marshal(b, m, deterministic)
 }
+
 func (m *License) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_License.Merge(m, src)
 }
+
 func (m *License) XXX_Size() int {
 	return xxx_messageInfo_License.Size(m)
 }
+
 func (m *License) XXX_DiscardUnknown() {
 	xxx_messageInfo_License.DiscardUnknown(m)
 }
@@ -1784,15 +1867,19 @@ func (*NamedAny) Descriptor() ([]byte, []int) {
 func (m *NamedAny) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_NamedAny.Unmarshal(m, b)
 }
+
 func (m *NamedAny) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_NamedAny.Marshal(b, m, deterministic)
 }
+
 func (m *NamedAny) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_NamedAny.Merge(m, src)
 }
+
 func (m *NamedAny) XXX_Size() int {
 	return xxx_messageInfo_NamedAny.Size(m)
 }
+
 func (m *NamedAny) XXX_DiscardUnknown() {
 	xxx_messageInfo_NamedAny.DiscardUnknown(m)
 }
@@ -1834,15 +1921,19 @@ func (*NamedHeader) Descriptor() ([]byte, []int) {
 func (m *NamedHeader) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_NamedHeader.Unmarshal(m, b)
 }
+
 func (m *NamedHeader) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_NamedHeader.Marshal(b, m, deterministic)
 }
+
 func (m *NamedHeader) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_NamedHeader.Merge(m, src)
 }
+
 func (m *NamedHeader) XXX_Size() int {
 	return xxx_messageInfo_NamedHeader.Size(m)
 }
+
 func (m *NamedHeader) XXX_DiscardUnknown() {
 	xxx_messageInfo_NamedHeader.DiscardUnknown(m)
 }
@@ -1884,15 +1975,19 @@ func (*NamedParameter) Descriptor() ([]byte, []int) {
 func (m *NamedParameter) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_NamedParameter.Unmarshal(m, b)
 }
+
 func (m *NamedParameter) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_NamedParameter.Marshal(b, m, deterministic)
 }
+
 func (m *NamedParameter) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_NamedParameter.Merge(m, src)
 }
+
 func (m *NamedParameter) XXX_Size() int {
 	return xxx_messageInfo_NamedParameter.Size(m)
 }
+
 func (m *NamedParameter) XXX_DiscardUnknown() {
 	xxx_messageInfo_NamedParameter.DiscardUnknown(m)
 }
@@ -1934,15 +2029,19 @@ func (*NamedPathItem) Descriptor() ([]byte, []int) {
 func (m *NamedPathItem) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_NamedPathItem.Unmarshal(m, b)
 }
+
 func (m *NamedPathItem) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_NamedPathItem.Marshal(b, m, deterministic)
 }
+
 func (m *NamedPathItem) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_NamedPathItem.Merge(m, src)
 }
+
 func (m *NamedPathItem) XXX_Size() int {
 	return xxx_messageInfo_NamedPathItem.Size(m)
 }
+
 func (m *NamedPathItem) XXX_DiscardUnknown() {
 	xxx_messageInfo_NamedPathItem.DiscardUnknown(m)
 }
@@ -1984,15 +2083,19 @@ func (*NamedResponse) Descriptor() ([]byte, []int) {
 func (m *NamedResponse) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_NamedResponse.Unmarshal(m, b)
 }
+
 func (m *NamedResponse) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_NamedResponse.Marshal(b, m, deterministic)
 }
+
 func (m *NamedResponse) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_NamedResponse.Merge(m, src)
 }
+
 func (m *NamedResponse) XXX_Size() int {
 	return xxx_messageInfo_NamedResponse.Size(m)
 }
+
 func (m *NamedResponse) XXX_DiscardUnknown() {
 	xxx_messageInfo_NamedResponse.DiscardUnknown(m)
 }
@@ -2034,15 +2137,19 @@ func (*NamedResponseValue) Descriptor() ([]byte, []int) {
 func (m *NamedResponseValue) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_NamedResponseValue.Unmarshal(m, b)
 }
+
 func (m *NamedResponseValue) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_NamedResponseValue.Marshal(b, m, deterministic)
 }
+
 func (m *NamedResponseValue) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_NamedResponseValue.Merge(m, src)
 }
+
 func (m *NamedResponseValue) XXX_Size() int {
 	return xxx_messageInfo_NamedResponseValue.Size(m)
 }
+
 func (m *NamedResponseValue) XXX_DiscardUnknown() {
 	xxx_messageInfo_NamedResponseValue.DiscardUnknown(m)
 }
@@ -2084,15 +2191,19 @@ func (*NamedSchema) Descriptor() ([]byte, []int) {
 func (m *NamedSchema) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_NamedSchema.Unmarshal(m, b)
 }
+
 func (m *NamedSchema) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_NamedSchema.Marshal(b, m, deterministic)
 }
+
 func (m *NamedSchema) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_NamedSchema.Merge(m, src)
 }
+
 func (m *NamedSchema) XXX_Size() int {
 	return xxx_messageInfo_NamedSchema.Size(m)
 }
+
 func (m *NamedSchema) XXX_DiscardUnknown() {
 	xxx_messageInfo_NamedSchema.DiscardUnknown(m)
 }
@@ -2134,15 +2245,19 @@ func (*NamedSecurityDefinitionsItem) Descriptor() ([]byte, []int) {
 func (m *NamedSecurityDefinitionsItem) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_NamedSecurityDefinitionsItem.Unmarshal(m, b)
 }
+
 func (m *NamedSecurityDefinitionsItem) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_NamedSecurityDefinitionsItem.Marshal(b, m, deterministic)
 }
+
 func (m *NamedSecurityDefinitionsItem) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_NamedSecurityDefinitionsItem.Merge(m, src)
 }
+
 func (m *NamedSecurityDefinitionsItem) XXX_Size() int {
 	return xxx_messageInfo_NamedSecurityDefinitionsItem.Size(m)
 }
+
 func (m *NamedSecurityDefinitionsItem) XXX_DiscardUnknown() {
 	xxx_messageInfo_NamedSecurityDefinitionsItem.DiscardUnknown(m)
 }
@@ -2184,15 +2299,19 @@ func (*NamedString) Descriptor() ([]byte, []int) {
 func (m *NamedString) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_NamedString.Unmarshal(m, b)
 }
+
 func (m *NamedString) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_NamedString.Marshal(b, m, deterministic)
 }
+
 func (m *NamedString) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_NamedString.Merge(m, src)
 }
+
 func (m *NamedString) XXX_Size() int {
 	return xxx_messageInfo_NamedString.Size(m)
 }
+
 func (m *NamedString) XXX_DiscardUnknown() {
 	xxx_messageInfo_NamedString.DiscardUnknown(m)
 }
@@ -2234,15 +2353,19 @@ func (*NamedStringArray) Descriptor() ([]byte, []int) {
 func (m *NamedStringArray) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_NamedStringArray.Unmarshal(m, b)
 }
+
 func (m *NamedStringArray) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_NamedStringArray.Marshal(b, m, deterministic)
 }
+
 func (m *NamedStringArray) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_NamedStringArray.Merge(m, src)
 }
+
 func (m *NamedStringArray) XXX_Size() int {
 	return xxx_messageInfo_NamedStringArray.Size(m)
 }
+
 func (m *NamedStringArray) XXX_DiscardUnknown() {
 	xxx_messageInfo_NamedStringArray.DiscardUnknown(m)
 }
@@ -2285,15 +2408,19 @@ func (*NonBodyParameter) Descriptor() ([]byte, []int) {
 func (m *NonBodyParameter) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_NonBodyParameter.Unmarshal(m, b)
 }
+
 func (m *NonBodyParameter) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_NonBodyParameter.Marshal(b, m, deterministic)
 }
+
 func (m *NonBodyParameter) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_NonBodyParameter.Merge(m, src)
 }
+
 func (m *NonBodyParameter) XXX_Size() int {
 	return xxx_messageInfo_NonBodyParameter.Size(m)
 }
+
 func (m *NonBodyParameter) XXX_DiscardUnknown() {
 	xxx_messageInfo_NonBodyParameter.DiscardUnknown(m)
 }
@@ -2396,15 +2523,19 @@ func (*Oauth2AccessCodeSecurity) Descriptor() ([]byte, []int) {
 func (m *Oauth2AccessCodeSecurity) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_Oauth2AccessCodeSecurity.Unmarshal(m, b)
 }
+
 func (m *Oauth2AccessCodeSecurity) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_Oauth2AccessCodeSecurity.Marshal(b, m, deterministic)
 }
+
 func (m *Oauth2AccessCodeSecurity) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Oauth2AccessCodeSecurity.Merge(m, src)
 }
+
 func (m *Oauth2AccessCodeSecurity) XXX_Size() int {
 	return xxx_messageInfo_Oauth2AccessCodeSecurity.Size(m)
 }
+
 func (m *Oauth2AccessCodeSecurity) XXX_DiscardUnknown() {
 	xxx_messageInfo_Oauth2AccessCodeSecurity.DiscardUnknown(m)
 }
@@ -2482,15 +2613,19 @@ func (*Oauth2ApplicationSecurity) Descriptor() ([]byte, []int) {
 func (m *Oauth2ApplicationSecurity) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_Oauth2ApplicationSecurity.Unmarshal(m, b)
 }
+
 func (m *Oauth2ApplicationSecurity) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_Oauth2ApplicationSecurity.Marshal(b, m, deterministic)
 }
+
 func (m *Oauth2ApplicationSecurity) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Oauth2ApplicationSecurity.Merge(m, src)
 }
+
 func (m *Oauth2ApplicationSecurity) XXX_Size() int {
 	return xxx_messageInfo_Oauth2ApplicationSecurity.Size(m)
 }
+
 func (m *Oauth2ApplicationSecurity) XXX_DiscardUnknown() {
 	xxx_messageInfo_Oauth2ApplicationSecurity.DiscardUnknown(m)
 }
@@ -2561,15 +2696,19 @@ func (*Oauth2ImplicitSecurity) Descriptor() ([]byte, []int) {
 func (m *Oauth2ImplicitSecurity) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_Oauth2ImplicitSecurity.Unmarshal(m, b)
 }
+
 func (m *Oauth2ImplicitSecurity) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_Oauth2ImplicitSecurity.Marshal(b, m, deterministic)
 }
+
 func (m *Oauth2ImplicitSecurity) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Oauth2ImplicitSecurity.Merge(m, src)
 }
+
 func (m *Oauth2ImplicitSecurity) XXX_Size() int {
 	return xxx_messageInfo_Oauth2ImplicitSecurity.Size(m)
 }
+
 func (m *Oauth2ImplicitSecurity) XXX_DiscardUnknown() {
 	xxx_messageInfo_Oauth2ImplicitSecurity.DiscardUnknown(m)
 }
@@ -2640,15 +2779,19 @@ func (*Oauth2PasswordSecurity) Descriptor() ([]byte, []int) {
 func (m *Oauth2PasswordSecurity) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_Oauth2PasswordSecurity.Unmarshal(m, b)
 }
+
 func (m *Oauth2PasswordSecurity) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_Oauth2PasswordSecurity.Marshal(b, m, deterministic)
 }
+
 func (m *Oauth2PasswordSecurity) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Oauth2PasswordSecurity.Merge(m, src)
 }
+
 func (m *Oauth2PasswordSecurity) XXX_Size() int {
 	return xxx_messageInfo_Oauth2PasswordSecurity.Size(m)
 }
+
 func (m *Oauth2PasswordSecurity) XXX_DiscardUnknown() {
 	xxx_messageInfo_Oauth2PasswordSecurity.DiscardUnknown(m)
 }
@@ -2714,15 +2857,19 @@ func (*Oauth2Scopes) Descriptor() ([]byte, []int) {
 func (m *Oauth2Scopes) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_Oauth2Scopes.Unmarshal(m, b)
 }
+
 func (m *Oauth2Scopes) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_Oauth2Scopes.Marshal(b, m, deterministic)
 }
+
 func (m *Oauth2Scopes) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Oauth2Scopes.Merge(m, src)
 }
+
 func (m *Oauth2Scopes) XXX_Size() int {
 	return xxx_messageInfo_Oauth2Scopes.Size(m)
 }
+
 func (m *Oauth2Scopes) XXX_DiscardUnknown() {
 	xxx_messageInfo_Oauth2Scopes.DiscardUnknown(m)
 }
@@ -2772,15 +2919,19 @@ func (*Operation) Descriptor() ([]byte, []int) {
 func (m *Operation) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_Operation.Unmarshal(m, b)
 }
+
 func (m *Operation) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_Operation.Marshal(b, m, deterministic)
 }
+
 func (m *Operation) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Operation.Merge(m, src)
 }
+
 func (m *Operation) XXX_Size() int {
 	return xxx_messageInfo_Operation.Size(m)
 }
+
 func (m *Operation) XXX_DiscardUnknown() {
 	xxx_messageInfo_Operation.DiscardUnknown(m)
 }
@@ -2898,15 +3049,19 @@ func (*Parameter) Descriptor() ([]byte, []int) {
 func (m *Parameter) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_Parameter.Unmarshal(m, b)
 }
+
 func (m *Parameter) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_Parameter.Marshal(b, m, deterministic)
 }
+
 func (m *Parameter) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Parameter.Merge(m, src)
 }
+
 func (m *Parameter) XXX_Size() int {
 	return xxx_messageInfo_Parameter.Size(m)
 }
+
 func (m *Parameter) XXX_DiscardUnknown() {
 	xxx_messageInfo_Parameter.DiscardUnknown(m)
 }
@@ -2976,15 +3131,19 @@ func (*ParameterDefinitions) Descriptor() ([]byte, []int) {
 func (m *ParameterDefinitions) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_ParameterDefinitions.Unmarshal(m, b)
 }
+
 func (m *ParameterDefinitions) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_ParameterDefinitions.Marshal(b, m, deterministic)
 }
+
 func (m *ParameterDefinitions) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ParameterDefinitions.Merge(m, src)
 }
+
 func (m *ParameterDefinitions) XXX_Size() int {
 	return xxx_messageInfo_ParameterDefinitions.Size(m)
 }
+
 func (m *ParameterDefinitions) XXX_DiscardUnknown() {
 	xxx_messageInfo_ParameterDefinitions.DiscardUnknown(m)
 }
@@ -3018,15 +3177,19 @@ func (*ParametersItem) Descriptor() ([]byte, []int) {
 func (m *ParametersItem) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_ParametersItem.Unmarshal(m, b)
 }
+
 func (m *ParametersItem) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_ParametersItem.Marshal(b, m, deterministic)
 }
+
 func (m *ParametersItem) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ParametersItem.Merge(m, src)
 }
+
 func (m *ParametersItem) XXX_Size() int {
 	return xxx_messageInfo_ParametersItem.Size(m)
 }
+
 func (m *ParametersItem) XXX_DiscardUnknown() {
 	xxx_messageInfo_ParametersItem.DiscardUnknown(m)
 }
@@ -3105,15 +3268,19 @@ func (*PathItem) Descriptor() ([]byte, []int) {
 func (m *PathItem) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_PathItem.Unmarshal(m, b)
 }
+
 func (m *PathItem) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_PathItem.Marshal(b, m, deterministic)
 }
+
 func (m *PathItem) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_PathItem.Merge(m, src)
 }
+
 func (m *PathItem) XXX_Size() int {
 	return xxx_messageInfo_PathItem.Size(m)
 }
+
 func (m *PathItem) XXX_DiscardUnknown() {
 	xxx_messageInfo_PathItem.DiscardUnknown(m)
 }
@@ -3232,15 +3399,19 @@ func (*PathParameterSubSchema) Descriptor() ([]byte, []int) {
 func (m *PathParameterSubSchema) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_PathParameterSubSchema.Unmarshal(m, b)
 }
+
 func (m *PathParameterSubSchema) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_PathParameterSubSchema.Marshal(b, m, deterministic)
 }
+
 func (m *PathParameterSubSchema) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_PathParameterSubSchema.Merge(m, src)
 }
+
 func (m *PathParameterSubSchema) XXX_Size() int {
 	return xxx_messageInfo_PathParameterSubSchema.Size(m)
 }
+
 func (m *PathParameterSubSchema) XXX_DiscardUnknown() {
 	xxx_messageInfo_PathParameterSubSchema.DiscardUnknown(m)
 }
@@ -3420,15 +3591,19 @@ func (*Paths) Descriptor() ([]byte, []int) {
 func (m *Paths) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_Paths.Unmarshal(m, b)
 }
+
 func (m *Paths) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_Paths.Marshal(b, m, deterministic)
 }
+
 func (m *Paths) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Paths.Merge(m, src)
 }
+
 func (m *Paths) XXX_Size() int {
 	return xxx_messageInfo_Paths.Size(m)
 }
+
 func (m *Paths) XXX_DiscardUnknown() {
 	xxx_messageInfo_Paths.DiscardUnknown(m)
 }
@@ -3483,15 +3658,19 @@ func (*PrimitivesItems) Descriptor() ([]byte, []int) {
 func (m *PrimitivesItems) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_PrimitivesItems.Unmarshal(m, b)
 }
+
 func (m *PrimitivesItems) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_PrimitivesItems.Marshal(b, m, deterministic)
 }
+
 func (m *PrimitivesItems) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_PrimitivesItems.Merge(m, src)
 }
+
 func (m *PrimitivesItems) XXX_Size() int {
 	return xxx_messageInfo_PrimitivesItems.Size(m)
 }
+
 func (m *PrimitivesItems) XXX_DiscardUnknown() {
 	xxx_messageInfo_PrimitivesItems.DiscardUnknown(m)
 }
@@ -3641,15 +3820,19 @@ func (*Properties) Descriptor() ([]byte, []int) {
 func (m *Properties) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_Properties.Unmarshal(m, b)
 }
+
 func (m *Properties) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_Properties.Marshal(b, m, deterministic)
 }
+
 func (m *Properties) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Properties.Merge(m, src)
 }
+
 func (m *Properties) XXX_Size() int {
 	return xxx_messageInfo_Properties.Size(m)
 }
+
 func (m *Properties) XXX_DiscardUnknown() {
 	xxx_messageInfo_Properties.DiscardUnknown(m)
 }
@@ -3707,15 +3890,19 @@ func (*QueryParameterSubSchema) Descriptor() ([]byte, []int) {
 func (m *QueryParameterSubSchema) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_QueryParameterSubSchema.Unmarshal(m, b)
 }
+
 func (m *QueryParameterSubSchema) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_QueryParameterSubSchema.Marshal(b, m, deterministic)
 }
+
 func (m *QueryParameterSubSchema) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_QueryParameterSubSchema.Merge(m, src)
 }
+
 func (m *QueryParameterSubSchema) XXX_Size() int {
 	return xxx_messageInfo_QueryParameterSubSchema.Size(m)
 }
+
 func (m *QueryParameterSubSchema) XXX_DiscardUnknown() {
 	xxx_messageInfo_QueryParameterSubSchema.DiscardUnknown(m)
 }
@@ -3904,15 +4091,19 @@ func (*Response) Descriptor() ([]byte, []int) {
 func (m *Response) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_Response.Unmarshal(m, b)
 }
+
 func (m *Response) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_Response.Marshal(b, m, deterministic)
 }
+
 func (m *Response) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Response.Merge(m, src)
 }
+
 func (m *Response) XXX_Size() int {
 	return xxx_messageInfo_Response.Size(m)
 }
+
 func (m *Response) XXX_DiscardUnknown() {
 	xxx_messageInfo_Response.DiscardUnknown(m)
 }
@@ -3972,15 +4163,19 @@ func (*ResponseDefinitions) Descriptor() ([]byte, []int) {
 func (m *ResponseDefinitions) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_ResponseDefinitions.Unmarshal(m, b)
 }
+
 func (m *ResponseDefinitions) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_ResponseDefinitions.Marshal(b, m, deterministic)
 }
+
 func (m *ResponseDefinitions) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ResponseDefinitions.Merge(m, src)
 }
+
 func (m *ResponseDefinitions) XXX_Size() int {
 	return xxx_messageInfo_ResponseDefinitions.Size(m)
 }
+
 func (m *ResponseDefinitions) XXX_DiscardUnknown() {
 	xxx_messageInfo_ResponseDefinitions.DiscardUnknown(m)
 }
@@ -4014,15 +4209,19 @@ func (*ResponseValue) Descriptor() ([]byte, []int) {
 func (m *ResponseValue) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_ResponseValue.Unmarshal(m, b)
 }
+
 func (m *ResponseValue) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_ResponseValue.Marshal(b, m, deterministic)
 }
+
 func (m *ResponseValue) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ResponseValue.Merge(m, src)
 }
+
 func (m *ResponseValue) XXX_Size() int {
 	return xxx_messageInfo_ResponseValue.Size(m)
 }
+
 func (m *ResponseValue) XXX_DiscardUnknown() {
 	xxx_messageInfo_ResponseValue.DiscardUnknown(m)
 }
@@ -4093,15 +4292,19 @@ func (*Responses) Descriptor() ([]byte, []int) {
 func (m *Responses) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_Responses.Unmarshal(m, b)
 }
+
 func (m *Responses) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_Responses.Marshal(b, m, deterministic)
 }
+
 func (m *Responses) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Responses.Merge(m, src)
 }
+
 func (m *Responses) XXX_Size() int {
 	return xxx_messageInfo_Responses.Size(m)
 }
+
 func (m *Responses) XXX_DiscardUnknown() {
 	xxx_messageInfo_Responses.DiscardUnknown(m)
 }
@@ -4170,15 +4373,19 @@ func (*Schema) Descriptor() ([]byte, []int) {
 func (m *Schema) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_Schema.Unmarshal(m, b)
 }
+
 func (m *Schema) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_Schema.Marshal(b, m, deterministic)
 }
+
 func (m *Schema) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Schema.Merge(m, src)
 }
+
 func (m *Schema) XXX_Size() int {
 	return xxx_messageInfo_Schema.Size(m)
 }
+
 func (m *Schema) XXX_DiscardUnknown() {
 	xxx_messageInfo_Schema.DiscardUnknown(m)
 }
@@ -4422,15 +4629,19 @@ func (*SchemaItem) Descriptor() ([]byte, []int) {
 func (m *SchemaItem) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_SchemaItem.Unmarshal(m, b)
 }
+
 func (m *SchemaItem) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_SchemaItem.Marshal(b, m, deterministic)
 }
+
 func (m *SchemaItem) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_SchemaItem.Merge(m, src)
 }
+
 func (m *SchemaItem) XXX_Size() int {
 	return xxx_messageInfo_SchemaItem.Size(m)
 }
+
 func (m *SchemaItem) XXX_DiscardUnknown() {
 	xxx_messageInfo_SchemaItem.DiscardUnknown(m)
 }
@@ -4499,15 +4710,19 @@ func (*SecurityDefinitions) Descriptor() ([]byte, []int) {
 func (m *SecurityDefinitions) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_SecurityDefinitions.Unmarshal(m, b)
 }
+
 func (m *SecurityDefinitions) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_SecurityDefinitions.Marshal(b, m, deterministic)
 }
+
 func (m *SecurityDefinitions) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_SecurityDefinitions.Merge(m, src)
 }
+
 func (m *SecurityDefinitions) XXX_Size() int {
 	return xxx_messageInfo_SecurityDefinitions.Size(m)
 }
+
 func (m *SecurityDefinitions) XXX_DiscardUnknown() {
 	xxx_messageInfo_SecurityDefinitions.DiscardUnknown(m)
 }
@@ -4545,15 +4760,19 @@ func (*SecurityDefinitionsItem) Descriptor() ([]byte, []int) {
 func (m *SecurityDefinitionsItem) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_SecurityDefinitionsItem.Unmarshal(m, b)
 }
+
 func (m *SecurityDefinitionsItem) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_SecurityDefinitionsItem.Marshal(b, m, deterministic)
 }
+
 func (m *SecurityDefinitionsItem) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_SecurityDefinitionsItem.Merge(m, src)
 }
+
 func (m *SecurityDefinitionsItem) XXX_Size() int {
 	return xxx_messageInfo_SecurityDefinitionsItem.Size(m)
 }
+
 func (m *SecurityDefinitionsItem) XXX_DiscardUnknown() {
 	xxx_messageInfo_SecurityDefinitionsItem.DiscardUnknown(m)
 }
@@ -4678,15 +4897,19 @@ func (*SecurityRequirement) Descriptor() ([]byte, []int) {
 func (m *SecurityRequirement) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_SecurityRequirement.Unmarshal(m, b)
 }
+
 func (m *SecurityRequirement) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_SecurityRequirement.Marshal(b, m, deterministic)
 }
+
 func (m *SecurityRequirement) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_SecurityRequirement.Merge(m, src)
 }
+
 func (m *SecurityRequirement) XXX_Size() int {
 	return xxx_messageInfo_SecurityRequirement.Size(m)
 }
+
 func (m *SecurityRequirement) XXX_DiscardUnknown() {
 	xxx_messageInfo_SecurityRequirement.DiscardUnknown(m)
 }
@@ -4717,15 +4940,19 @@ func (*StringArray) Descriptor() ([]byte, []int) {
 func (m *StringArray) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_StringArray.Unmarshal(m, b)
 }
+
 func (m *StringArray) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_StringArray.Marshal(b, m, deterministic)
 }
+
 func (m *StringArray) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_StringArray.Merge(m, src)
 }
+
 func (m *StringArray) XXX_Size() int {
 	return xxx_messageInfo_StringArray.Size(m)
 }
+
 func (m *StringArray) XXX_DiscardUnknown() {
 	xxx_messageInfo_StringArray.DiscardUnknown(m)
 }
@@ -4759,15 +4986,19 @@ func (*Tag) Descriptor() ([]byte, []int) {
 func (m *Tag) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_Tag.Unmarshal(m, b)
 }
+
 func (m *Tag) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_Tag.Marshal(b, m, deterministic)
 }
+
 func (m *Tag) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Tag.Merge(m, src)
 }
+
 func (m *Tag) XXX_Size() int {
 	return xxx_messageInfo_Tag.Size(m)
 }
+
 func (m *Tag) XXX_DiscardUnknown() {
 	xxx_messageInfo_Tag.DiscardUnknown(m)
 }
@@ -4819,15 +5050,19 @@ func (*TypeItem) Descriptor() ([]byte, []int) {
 func (m *TypeItem) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_TypeItem.Unmarshal(m, b)
 }
+
 func (m *TypeItem) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_TypeItem.Marshal(b, m, deterministic)
 }
+
 func (m *TypeItem) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_TypeItem.Merge(m, src)
 }
+
 func (m *TypeItem) XXX_Size() int {
 	return xxx_messageInfo_TypeItem.Size(m)
 }
+
 func (m *TypeItem) XXX_DiscardUnknown() {
 	xxx_messageInfo_TypeItem.DiscardUnknown(m)
 }
@@ -4859,15 +5094,19 @@ func (*VendorExtension) Descriptor() ([]byte, []int) {
 func (m *VendorExtension) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_VendorExtension.Unmarshal(m, b)
 }
+
 func (m *VendorExtension) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_VendorExtension.Marshal(b, m, deterministic)
 }
+
 func (m *VendorExtension) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_VendorExtension.Merge(m, src)
 }
+
 func (m *VendorExtension) XXX_Size() int {
 	return xxx_messageInfo_VendorExtension.Size(m)
 }
+
 func (m *VendorExtension) XXX_DiscardUnknown() {
 	xxx_messageInfo_VendorExtension.DiscardUnknown(m)
 }
@@ -4903,15 +5142,19 @@ func (*Xml) Descriptor() ([]byte, []int) {
 func (m *Xml) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_Xml.Unmarshal(m, b)
 }
+
 func (m *Xml) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_Xml.Marshal(b, m, deterministic)
 }
+
 func (m *Xml) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Xml.Merge(m, src)
 }
+
 func (m *Xml) XXX_Size() int {
 	return xxx_messageInfo_Xml.Size(m)
 }
+
 func (m *Xml) XXX_DiscardUnknown() {
 	xxx_messageInfo_Xml.DiscardUnknown(m)
 }

@@ -2,9 +2,10 @@ package client
 
 import (
 	"io/ioutil"
+	"net/http"
+
 	"k8s.io/client-go/rest"
 	"k8s.io/client-go/tools/clientcmd"
-	"net/http"
 
 	configv1 "github.com/openshift/api/config/v1"
 	"github.com/openshift/library-go/pkg/network"
@@ -109,7 +110,6 @@ func (c ClientTransportOverrides) DefaultClientTransport(rt http.RoundTripper) h
 
 	if c.WrapTransport == nil {
 		return transport
-
 	}
 	return c.WrapTransport(transport)
 }

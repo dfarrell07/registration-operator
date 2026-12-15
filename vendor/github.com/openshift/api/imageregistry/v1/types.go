@@ -148,8 +148,7 @@ type ImageRegistryConfigStorageS3CloudFront struct {
 
 // ImageRegistryConfigStorageEmptyDir is an place holder to be used when
 // when registry is leveraging ephemeral storage.
-type ImageRegistryConfigStorageEmptyDir struct {
-}
+type ImageRegistryConfigStorageEmptyDir struct{}
 
 // ImageRegistryConfigStorageS3 holds the information to configure
 // the registry to use the AWS S3 service for backend storage

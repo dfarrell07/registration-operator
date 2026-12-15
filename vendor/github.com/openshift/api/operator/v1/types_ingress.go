@@ -346,27 +346,22 @@ const (
 
 // AWSClassicLoadBalancerParameters holds configuration parameters for an
 // AWS Classic load balancer.
-type AWSClassicLoadBalancerParameters struct {
-}
+type AWSClassicLoadBalancerParameters struct{}
 
 // AWSNetworkLoadBalancerParameters holds configuration parameters for an
 // AWS Network load balancer.
-type AWSNetworkLoadBalancerParameters struct {
-}
+type AWSNetworkLoadBalancerParameters struct{}
 
 // HostNetworkStrategy holds parameters for the HostNetwork endpoint publishing
 // strategy.
-type HostNetworkStrategy struct {
-}
+type HostNetworkStrategy struct{}
 
 // PrivateStrategy holds parameters for the Private endpoint publishing
 // strategy.
-type PrivateStrategy struct {
-}
+type PrivateStrategy struct{}
 
 // NodePortStrategy holds parameters for the NodePortService endpoint publishing strategy.
-type NodePortStrategy struct {
-}
+type NodePortStrategy struct{}
 
 // EndpointPublishingStrategy is a way to publish the endpoints of an
 // IngressController, and represents the type and any additional configuration
@@ -558,8 +553,7 @@ type SyslogLoggingDestinationParameters struct {
 
 // ContainerLoggingDestinationParameters describes parameters for the Container
 // logging destination type.
-type ContainerLoggingDestinationParameters struct {
-}
+type ContainerLoggingDestinationParameters struct{}
 
 // LoggingDestination describes a destination for log messages.
 // +union

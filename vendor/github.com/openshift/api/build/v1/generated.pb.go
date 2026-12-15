@@ -22,10 +22,12 @@ import (
 )
 
 // Reference imports to suppress errors if they are not otherwise used.
-var _ = proto.Marshal
-var _ = fmt.Errorf
-var _ = math.Inf
-var _ = time.Kitchen
+var (
+	_ = proto.Marshal
+	_ = fmt.Errorf
+	_ = math.Inf
+	_ = time.Kitchen
+)
 
 // This is a compile-time assertion to ensure that this generated file
 // is compatible with the proto package it is being compiled against.
@@ -38,9 +40,11 @@ func (*BinaryBuildRequestOptions) ProtoMessage() {}
 func (*BinaryBuildRequestOptions) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{0}
 }
+
 func (m *BinaryBuildRequestOptions) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *BinaryBuildRequestOptions) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -49,12 +53,15 @@ func (m *BinaryBuildRequestOptions) XXX_Marshal(b []byte, deterministic bool) ([
 	}
 	return b[:n], nil
 }
+
 func (m *BinaryBuildRequestOptions) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_BinaryBuildRequestOptions.Merge(m, src)
 }
+
 func (m *BinaryBuildRequestOptions) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *BinaryBuildRequestOptions) XXX_DiscardUnknown() {
 	xxx_messageInfo_BinaryBuildRequestOptions.DiscardUnknown(m)
 }
@@ -66,9 +73,11 @@ func (*BinaryBuildSource) ProtoMessage() {}
 func (*BinaryBuildSource) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{1}
 }
+
 func (m *BinaryBuildSource) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *BinaryBuildSource) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -77,12 +86,15 @@ func (m *BinaryBuildSource) XXX_Marshal(b []byte, deterministic bool) ([]byte, e
 	}
 	return b[:n], nil
 }
+
 func (m *BinaryBuildSource) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_BinaryBuildSource.Merge(m, src)
 }
+
 func (m *BinaryBuildSource) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *BinaryBuildSource) XXX_DiscardUnknown() {
 	xxx_messageInfo_BinaryBuildSource.DiscardUnknown(m)
 }
@@ -94,9 +106,11 @@ func (*BitbucketWebHookCause) ProtoMessage() {}
 func (*BitbucketWebHookCause) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{2}
 }
+
 func (m *BitbucketWebHookCause) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *BitbucketWebHookCause) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -105,12 +119,15 @@ func (m *BitbucketWebHookCause) XXX_Marshal(b []byte, deterministic bool) ([]byt
 	}
 	return b[:n], nil
 }
+
 func (m *BitbucketWebHookCause) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_BitbucketWebHookCause.Merge(m, src)
 }
+
 func (m *BitbucketWebHookCause) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *BitbucketWebHookCause) XXX_DiscardUnknown() {
 	xxx_messageInfo_BitbucketWebHookCause.DiscardUnknown(m)
 }
@@ -122,9 +139,11 @@ func (*Build) ProtoMessage() {}
 func (*Build) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{3}
 }
+
 func (m *Build) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *Build) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -133,12 +152,15 @@ func (m *Build) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *Build) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Build.Merge(m, src)
 }
+
 func (m *Build) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *Build) XXX_DiscardUnknown() {
 	xxx_messageInfo_Build.DiscardUnknown(m)
 }
@@ -150,9 +172,11 @@ func (*BuildCondition) ProtoMessage() {}
 func (*BuildCondition) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{4}
 }
+
 func (m *BuildCondition) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *BuildCondition) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -161,12 +185,15 @@ func (m *BuildCondition) XXX_Marshal(b []byte, deterministic bool) ([]byte, erro
 	}
 	return b[:n], nil
 }
+
 func (m *BuildCondition) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_BuildCondition.Merge(m, src)
 }
+
 func (m *BuildCondition) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *BuildCondition) XXX_DiscardUnknown() {
 	xxx_messageInfo_BuildCondition.DiscardUnknown(m)
 }
@@ -178,9 +205,11 @@ func (*BuildConfig) ProtoMessage() {}
 func (*BuildConfig) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{5}
 }
+
 func (m *BuildConfig) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *BuildConfig) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -189,12 +218,15 @@ func (m *BuildConfig) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) 
 	}
 	return b[:n], nil
 }
+
 func (m *BuildConfig) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_BuildConfig.Merge(m, src)
 }
+
 func (m *BuildConfig) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *BuildConfig) XXX_DiscardUnknown() {
 	xxx_messageInfo_BuildConfig.DiscardUnknown(m)
 }
@@ -206,9 +238,11 @@ func (*BuildConfigList) ProtoMessage() {}
 func (*BuildConfigList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{6}
 }
+
 func (m *BuildConfigList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *BuildConfigList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -217,12 +251,15 @@ func (m *BuildConfigList) XXX_Marshal(b []byte, deterministic bool) ([]byte, err
 	}
 	return b[:n], nil
 }
+
 func (m *BuildConfigList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_BuildConfigList.Merge(m, src)
 }
+
 func (m *BuildConfigList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *BuildConfigList) XXX_DiscardUnknown() {
 	xxx_messageInfo_BuildConfigList.DiscardUnknown(m)
 }
@@ -234,9 +271,11 @@ func (*BuildConfigSpec) ProtoMessage() {}
 func (*BuildConfigSpec) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{7}
 }
+
 func (m *BuildConfigSpec) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *BuildConfigSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -245,12 +284,15 @@ func (m *BuildConfigSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, err
 	}
 	return b[:n], nil
 }
+
 func (m *BuildConfigSpec) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_BuildConfigSpec.Merge(m, src)
 }
+
 func (m *BuildConfigSpec) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *BuildConfigSpec) XXX_DiscardUnknown() {
 	xxx_messageInfo_BuildConfigSpec.DiscardUnknown(m)
 }
@@ -262,9 +304,11 @@ func (*BuildConfigStatus) ProtoMessage() {}
 func (*BuildConfigStatus) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{8}
 }
+
 func (m *BuildConfigStatus) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *BuildConfigStatus) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -273,12 +317,15 @@ func (m *BuildConfigStatus) XXX_Marshal(b []byte, deterministic bool) ([]byte, e
 	}
 	return b[:n], nil
 }
+
 func (m *BuildConfigStatus) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_BuildConfigStatus.Merge(m, src)
 }
+
 func (m *BuildConfigStatus) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *BuildConfigStatus) XXX_DiscardUnknown() {
 	xxx_messageInfo_BuildConfigStatus.DiscardUnknown(m)
 }
@@ -290,9 +337,11 @@ func (*BuildList) ProtoMessage() {}
 func (*BuildList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{9}
 }
+
 func (m *BuildList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *BuildList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -301,12 +350,15 @@ func (m *BuildList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *BuildList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_BuildList.Merge(m, src)
 }
+
 func (m *BuildList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *BuildList) XXX_DiscardUnknown() {
 	xxx_messageInfo_BuildList.DiscardUnknown(m)
 }
@@ -318,9 +370,11 @@ func (*BuildLog) ProtoMessage() {}
 func (*BuildLog) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{10}
 }
+
 func (m *BuildLog) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *BuildLog) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -329,12 +383,15 @@ func (m *BuildLog) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *BuildLog) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_BuildLog.Merge(m, src)
 }
+
 func (m *BuildLog) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *BuildLog) XXX_DiscardUnknown() {
 	xxx_messageInfo_BuildLog.DiscardUnknown(m)
 }
@@ -346,9 +403,11 @@ func (*BuildLogOptions) ProtoMessage() {}
 func (*BuildLogOptions) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{11}
 }
+
 func (m *BuildLogOptions) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *BuildLogOptions) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -357,12 +416,15 @@ func (m *BuildLogOptions) XXX_Marshal(b []byte, deterministic bool) ([]byte, err
 	}
 	return b[:n], nil
 }
+
 func (m *BuildLogOptions) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_BuildLogOptions.Merge(m, src)
 }
+
 func (m *BuildLogOptions) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *BuildLogOptions) XXX_DiscardUnknown() {
 	xxx_messageInfo_BuildLogOptions.DiscardUnknown(m)
 }
@@ -374,9 +436,11 @@ func (*BuildOutput) ProtoMessage() {}
 func (*BuildOutput) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{12}
 }
+
 func (m *BuildOutput) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *BuildOutput) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -385,12 +449,15 @@ func (m *BuildOutput) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) 
 	}
 	return b[:n], nil
 }
+
 func (m *BuildOutput) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_BuildOutput.Merge(m, src)
 }
+
 func (m *BuildOutput) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *BuildOutput) XXX_DiscardUnknown() {
 	xxx_messageInfo_BuildOutput.DiscardUnknown(m)
 }
@@ -402,9 +469,11 @@ func (*BuildPostCommitSpec) ProtoMessage() {}
 func (*BuildPostCommitSpec) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{13}
 }
+
 func (m *BuildPostCommitSpec) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *BuildPostCommitSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -413,12 +482,15 @@ func (m *BuildPostCommitSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte,
 	}
 	return b[:n], nil
 }
+
 func (m *BuildPostCommitSpec) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_BuildPostCommitSpec.Merge(m, src)
 }
+
 func (m *BuildPostCommitSpec) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *BuildPostCommitSpec) XXX_DiscardUnknown() {
 	xxx_messageInfo_BuildPostCommitSpec.DiscardUnknown(m)
 }
@@ -430,9 +502,11 @@ func (*BuildRequest) ProtoMessage() {}
 func (*BuildRequest) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{14}
 }
+
 func (m *BuildRequest) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *BuildRequest) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -441,12 +515,15 @@ func (m *BuildRequest) XXX_Marshal(b []byte, deterministic bool) ([]byte, error)
 	}
 	return b[:n], nil
 }
+
 func (m *BuildRequest) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_BuildRequest.Merge(m, src)
 }
+
 func (m *BuildRequest) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *BuildRequest) XXX_DiscardUnknown() {
 	xxx_messageInfo_BuildRequest.DiscardUnknown(m)
 }
@@ -458,9 +535,11 @@ func (*BuildSource) ProtoMessage() {}
 func (*BuildSource) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{15}
 }
+
 func (m *BuildSource) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *BuildSource) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -469,12 +548,15 @@ func (m *BuildSource) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) 
 	}
 	return b[:n], nil
 }
+
 func (m *BuildSource) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_BuildSource.Merge(m, src)
 }
+
 func (m *BuildSource) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *BuildSource) XXX_DiscardUnknown() {
 	xxx_messageInfo_BuildSource.DiscardUnknown(m)
 }
@@ -486,9 +568,11 @@ func (*BuildSpec) ProtoMessage() {}
 func (*BuildSpec) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{16}
 }
+
 func (m *BuildSpec) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *BuildSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -497,12 +581,15 @@ func (m *BuildSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *BuildSpec) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_BuildSpec.Merge(m, src)
 }
+
 func (m *BuildSpec) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *BuildSpec) XXX_DiscardUnknown() {
 	xxx_messageInfo_BuildSpec.DiscardUnknown(m)
 }
@@ -514,9 +601,11 @@ func (*BuildStatus) ProtoMessage() {}
 func (*BuildStatus) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{17}
 }
+
 func (m *BuildStatus) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *BuildStatus) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -525,12 +614,15 @@ func (m *BuildStatus) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) 
 	}
 	return b[:n], nil
 }
+
 func (m *BuildStatus) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_BuildStatus.Merge(m, src)
 }
+
 func (m *BuildStatus) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *BuildStatus) XXX_DiscardUnknown() {
 	xxx_messageInfo_BuildStatus.DiscardUnknown(m)
 }
@@ -542,9 +634,11 @@ func (*BuildStatusOutput) ProtoMessage() {}
 func (*BuildStatusOutput) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{18}
 }
+
 func (m *BuildStatusOutput) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *BuildStatusOutput) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -553,12 +647,15 @@ func (m *BuildStatusOutput) XXX_Marshal(b []byte, deterministic bool) ([]byte, e
 	}
 	return b[:n], nil
 }
+
 func (m *BuildStatusOutput) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_BuildStatusOutput.Merge(m, src)
 }
+
 func (m *BuildStatusOutput) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *BuildStatusOutput) XXX_DiscardUnknown() {
 	xxx_messageInfo_BuildStatusOutput.DiscardUnknown(m)
 }
@@ -570,9 +667,11 @@ func (*BuildStatusOutputTo) ProtoMessage() {}
 func (*BuildStatusOutputTo) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{19}
 }
+
 func (m *BuildStatusOutputTo) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *BuildStatusOutputTo) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -581,12 +680,15 @@ func (m *BuildStatusOutputTo) XXX_Marshal(b []byte, deterministic bool) ([]byte,
 	}
 	return b[:n], nil
 }
+
 func (m *BuildStatusOutputTo) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_BuildStatusOutputTo.Merge(m, src)
 }
+
 func (m *BuildStatusOutputTo) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *BuildStatusOutputTo) XXX_DiscardUnknown() {
 	xxx_messageInfo_BuildStatusOutputTo.DiscardUnknown(m)
 }
@@ -598,9 +700,11 @@ func (*BuildStrategy) ProtoMessage() {}
 func (*BuildStrategy) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{20}
 }
+
 func (m *BuildStrategy) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *BuildStrategy) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -609,12 +713,15 @@ func (m *BuildStrategy) XXX_Marshal(b []byte, deterministic bool) ([]byte, error
 	}
 	return b[:n], nil
 }
+
 func (m *BuildStrategy) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_BuildStrategy.Merge(m, src)
 }
+
 func (m *BuildStrategy) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *BuildStrategy) XXX_DiscardUnknown() {
 	xxx_messageInfo_BuildStrategy.DiscardUnknown(m)
 }
@@ -626,9 +733,11 @@ func (*BuildTriggerCause) ProtoMessage() {}
 func (*BuildTriggerCause) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{21}
 }
+
 func (m *BuildTriggerCause) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *BuildTriggerCause) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -637,12 +746,15 @@ func (m *BuildTriggerCause) XXX_Marshal(b []byte, deterministic bool) ([]byte, e
 	}
 	return b[:n], nil
 }
+
 func (m *BuildTriggerCause) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_BuildTriggerCause.Merge(m, src)
 }
+
 func (m *BuildTriggerCause) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *BuildTriggerCause) XXX_DiscardUnknown() {
 	xxx_messageInfo_BuildTriggerCause.DiscardUnknown(m)
 }
@@ -654,9 +766,11 @@ func (*BuildTriggerPolicy) ProtoMessage() {}
 func (*BuildTriggerPolicy) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{22}
 }
+
 func (m *BuildTriggerPolicy) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *BuildTriggerPolicy) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -665,12 +779,15 @@ func (m *BuildTriggerPolicy) XXX_Marshal(b []byte, deterministic bool) ([]byte, 
 	}
 	return b[:n], nil
 }
+
 func (m *BuildTriggerPolicy) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_BuildTriggerPolicy.Merge(m, src)
 }
+
 func (m *BuildTriggerPolicy) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *BuildTriggerPolicy) XXX_DiscardUnknown() {
 	xxx_messageInfo_BuildTriggerPolicy.DiscardUnknown(m)
 }
@@ -682,9 +799,11 @@ func (*CommonSpec) ProtoMessage() {}
 func (*CommonSpec) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{23}
 }
+
 func (m *CommonSpec) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *CommonSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -693,12 +812,15 @@ func (m *CommonSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *CommonSpec) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_CommonSpec.Merge(m, src)
 }
+
 func (m *CommonSpec) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *CommonSpec) XXX_DiscardUnknown() {
 	xxx_messageInfo_CommonSpec.DiscardUnknown(m)
 }
@@ -710,9 +832,11 @@ func (*CommonWebHookCause) ProtoMessage() {}
 func (*CommonWebHookCause) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{24}
 }
+
 func (m *CommonWebHookCause) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *CommonWebHookCause) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -721,12 +845,15 @@ func (m *CommonWebHookCause) XXX_Marshal(b []byte, deterministic bool) ([]byte, 
 	}
 	return b[:n], nil
 }
+
 func (m *CommonWebHookCause) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_CommonWebHookCause.Merge(m, src)
 }
+
 func (m *CommonWebHookCause) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *CommonWebHookCause) XXX_DiscardUnknown() {
 	xxx_messageInfo_CommonWebHookCause.DiscardUnknown(m)
 }
@@ -738,9 +865,11 @@ func (*ConfigMapBuildSource) ProtoMessage() {}
 func (*ConfigMapBuildSource) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{25}
 }
+
 func (m *ConfigMapBuildSource) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ConfigMapBuildSource) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -749,12 +878,15 @@ func (m *ConfigMapBuildSource) XXX_Marshal(b []byte, deterministic bool) ([]byte
 	}
 	return b[:n], nil
 }
+
 func (m *ConfigMapBuildSource) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ConfigMapBuildSource.Merge(m, src)
 }
+
 func (m *ConfigMapBuildSource) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ConfigMapBuildSource) XXX_DiscardUnknown() {
 	xxx_messageInfo_ConfigMapBuildSource.DiscardUnknown(m)
 }
@@ -766,9 +898,11 @@ func (*CustomBuildStrategy) ProtoMessage() {}
 func (*CustomBuildStrategy) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{26}
 }
+
 func (m *CustomBuildStrategy) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *CustomBuildStrategy) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -777,12 +911,15 @@ func (m *CustomBuildStrategy) XXX_Marshal(b []byte, deterministic bool) ([]byte,
 	}
 	return b[:n], nil
 }
+
 func (m *CustomBuildStrategy) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_CustomBuildStrategy.Merge(m, src)
 }
+
 func (m *CustomBuildStrategy) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *CustomBuildStrategy) XXX_DiscardUnknown() {
 	xxx_messageInfo_CustomBuildStrategy.DiscardUnknown(m)
 }
@@ -794,9 +931,11 @@ func (*DockerBuildStrategy) ProtoMessage() {}
 func (*DockerBuildStrategy) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{27}
 }
+
 func (m *DockerBuildStrategy) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *DockerBuildStrategy) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -805,12 +944,15 @@ func (m *DockerBuildStrategy) XXX_Marshal(b []byte, deterministic bool) ([]byte,
 	}
 	return b[:n], nil
 }
+
 func (m *DockerBuildStrategy) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_DockerBuildStrategy.Merge(m, src)
 }
+
 func (m *DockerBuildStrategy) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *DockerBuildStrategy) XXX_DiscardUnknown() {
 	xxx_messageInfo_DockerBuildStrategy.DiscardUnknown(m)
 }
@@ -822,9 +964,11 @@ func (*DockerStrategyOptions) ProtoMessage() {}
 func (*DockerStrategyOptions) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{28}
 }
+
 func (m *DockerStrategyOptions) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *DockerStrategyOptions) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -833,12 +977,15 @@ func (m *DockerStrategyOptions) XXX_Marshal(b []byte, deterministic bool) ([]byt
 	}
 	return b[:n], nil
 }
+
 func (m *DockerStrategyOptions) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_DockerStrategyOptions.Merge(m, src)
 }
+
 func (m *DockerStrategyOptions) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *DockerStrategyOptions) XXX_DiscardUnknown() {
 	xxx_messageInfo_DockerStrategyOptions.DiscardUnknown(m)
 }
@@ -850,9 +997,11 @@ func (*GenericWebHookCause) ProtoMessage() {}
 func (*GenericWebHookCause) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{29}
 }
+
 func (m *GenericWebHookCause) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *GenericWebHookCause) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -861,12 +1010,15 @@ func (m *GenericWebHookCause) XXX_Marshal(b []byte, deterministic bool) ([]byte,
 	}
 	return b[:n], nil
 }
+
 func (m *GenericWebHookCause) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_GenericWebHookCause.Merge(m, src)
 }
+
 func (m *GenericWebHookCause) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *GenericWebHookCause) XXX_DiscardUnknown() {
 	xxx_messageInfo_GenericWebHookCause.DiscardUnknown(m)
 }
@@ -878,9 +1030,11 @@ func (*GenericWebHookEvent) ProtoMessage() {}
 func (*GenericWebHookEvent) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{30}
 }
+
 func (m *GenericWebHookEvent) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *GenericWebHookEvent) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -889,12 +1043,15 @@ func (m *GenericWebHookEvent) XXX_Marshal(b []byte, deterministic bool) ([]byte,
 	}
 	return b[:n], nil
 }
+
 func (m *GenericWebHookEvent) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_GenericWebHookEvent.Merge(m, src)
 }
+
 func (m *GenericWebHookEvent) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *GenericWebHookEvent) XXX_DiscardUnknown() {
 	xxx_messageInfo_GenericWebHookEvent.DiscardUnknown(m)
 }
@@ -906,9 +1063,11 @@ func (*GitBuildSource) ProtoMessage() {}
 func (*GitBuildSource) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{31}
 }
+
 func (m *GitBuildSource) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *GitBuildSource) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -917,12 +1076,15 @@ func (m *GitBuildSource) XXX_Marshal(b []byte, deterministic bool) ([]byte, erro
 	}
 	return b[:n], nil
 }
+
 func (m *GitBuildSource) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_GitBuildSource.Merge(m, src)
 }
+
 func (m *GitBuildSource) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *GitBuildSource) XXX_DiscardUnknown() {
 	xxx_messageInfo_GitBuildSource.DiscardUnknown(m)
 }
@@ -934,9 +1096,11 @@ func (*GitHubWebHookCause) ProtoMessage() {}
 func (*GitHubWebHookCause) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{32}
 }
+
 func (m *GitHubWebHookCause) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *GitHubWebHookCause) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -945,12 +1109,15 @@ func (m *GitHubWebHookCause) XXX_Marshal(b []byte, deterministic bool) ([]byte, 
 	}
 	return b[:n], nil
 }
+
 func (m *GitHubWebHookCause) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_GitHubWebHookCause.Merge(m, src)
 }
+
 func (m *GitHubWebHookCause) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *GitHubWebHookCause) XXX_DiscardUnknown() {
 	xxx_messageInfo_GitHubWebHookCause.DiscardUnknown(m)
 }
@@ -962,9 +1129,11 @@ func (*GitInfo) ProtoMessage() {}
 func (*GitInfo) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{33}
 }
+
 func (m *GitInfo) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *GitInfo) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -973,12 +1142,15 @@ func (m *GitInfo) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *GitInfo) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_GitInfo.Merge(m, src)
 }
+
 func (m *GitInfo) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *GitInfo) XXX_DiscardUnknown() {
 	xxx_messageInfo_GitInfo.DiscardUnknown(m)
 }
@@ -990,9 +1162,11 @@ func (*GitLabWebHookCause) ProtoMessage() {}
 func (*GitLabWebHookCause) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{34}
 }
+
 func (m *GitLabWebHookCause) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *GitLabWebHookCause) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -1001,12 +1175,15 @@ func (m *GitLabWebHookCause) XXX_Marshal(b []byte, deterministic bool) ([]byte, 
 	}
 	return b[:n], nil
 }
+
 func (m *GitLabWebHookCause) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_GitLabWebHookCause.Merge(m, src)
 }
+
 func (m *GitLabWebHookCause) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *GitLabWebHookCause) XXX_DiscardUnknown() {
 	xxx_messageInfo_GitLabWebHookCause.DiscardUnknown(m)
 }
@@ -1018,9 +1195,11 @@ func (*GitRefInfo) ProtoMessage() {}
 func (*GitRefInfo) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{35}
 }
+
 func (m *GitRefInfo) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *GitRefInfo) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -1029,12 +1208,15 @@ func (m *GitRefInfo) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *GitRefInfo) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_GitRefInfo.Merge(m, src)
 }
+
 func (m *GitRefInfo) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *GitRefInfo) XXX_DiscardUnknown() {
 	xxx_messageInfo_GitRefInfo.DiscardUnknown(m)
 }
@@ -1046,9 +1228,11 @@ func (*GitSourceRevision) ProtoMessage() {}
 func (*GitSourceRevision) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{36}
 }
+
 func (m *GitSourceRevision) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *GitSourceRevision) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -1057,12 +1241,15 @@ func (m *GitSourceRevision) XXX_Marshal(b []byte, deterministic bool) ([]byte, e
 	}
 	return b[:n], nil
 }
+
 func (m *GitSourceRevision) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_GitSourceRevision.Merge(m, src)
 }
+
 func (m *GitSourceRevision) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *GitSourceRevision) XXX_DiscardUnknown() {
 	xxx_messageInfo_GitSourceRevision.DiscardUnknown(m)
 }
@@ -1074,9 +1261,11 @@ func (*ImageChangeCause) ProtoMessage() {}
 func (*ImageChangeCause) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{37}
 }
+
 func (m *ImageChangeCause) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ImageChangeCause) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -1085,12 +1274,15 @@ func (m *ImageChangeCause) XXX_Marshal(b []byte, deterministic bool) ([]byte, er
 	}
 	return b[:n], nil
 }
+
 func (m *ImageChangeCause) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ImageChangeCause.Merge(m, src)
 }
+
 func (m *ImageChangeCause) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ImageChangeCause) XXX_DiscardUnknown() {
 	xxx_messageInfo_ImageChangeCause.DiscardUnknown(m)
 }
@@ -1102,9 +1294,11 @@ func (*ImageChangeTrigger) ProtoMessage() {}
 func (*ImageChangeTrigger) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{38}
 }
+
 func (m *ImageChangeTrigger) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ImageChangeTrigger) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -1113,12 +1307,15 @@ func (m *ImageChangeTrigger) XXX_Marshal(b []byte, deterministic bool) ([]byte, 
 	}
 	return b[:n], nil
 }
+
 func (m *ImageChangeTrigger) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ImageChangeTrigger.Merge(m, src)
 }
+
 func (m *ImageChangeTrigger) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ImageChangeTrigger) XXX_DiscardUnknown() {
 	xxx_messageInfo_ImageChangeTrigger.DiscardUnknown(m)
 }
@@ -1130,9 +1327,11 @@ func (*ImageLabel) ProtoMessage() {}
 func (*ImageLabel) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{39}
 }
+
 func (m *ImageLabel) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ImageLabel) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -1141,12 +1340,15 @@ func (m *ImageLabel) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *ImageLabel) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ImageLabel.Merge(m, src)
 }
+
 func (m *ImageLabel) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ImageLabel) XXX_DiscardUnknown() {
 	xxx_messageInfo_ImageLabel.DiscardUnknown(m)
 }
@@ -1158,9 +1360,11 @@ func (*ImageSource) ProtoMessage() {}
 func (*ImageSource) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{40}
 }
+
 func (m *ImageSource) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ImageSource) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -1169,12 +1373,15 @@ func (m *ImageSource) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) 
 	}
 	return b[:n], nil
 }
+
 func (m *ImageSource) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ImageSource.Merge(m, src)
 }
+
 func (m *ImageSource) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ImageSource) XXX_DiscardUnknown() {
 	xxx_messageInfo_ImageSource.DiscardUnknown(m)
 }
@@ -1186,9 +1393,11 @@ func (*ImageSourcePath) ProtoMessage() {}
 func (*ImageSourcePath) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{41}
 }
+
 func (m *ImageSourcePath) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ImageSourcePath) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -1197,12 +1406,15 @@ func (m *ImageSourcePath) XXX_Marshal(b []byte, deterministic bool) ([]byte, err
 	}
 	return b[:n], nil
 }
+
 func (m *ImageSourcePath) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ImageSourcePath.Merge(m, src)
 }
+
 func (m *ImageSourcePath) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ImageSourcePath) XXX_DiscardUnknown() {
 	xxx_messageInfo_ImageSourcePath.DiscardUnknown(m)
 }
@@ -1214,9 +1426,11 @@ func (*JenkinsPipelineBuildStrategy) ProtoMessage() {}
 func (*JenkinsPipelineBuildStrategy) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{42}
 }
+
 func (m *JenkinsPipelineBuildStrategy) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *JenkinsPipelineBuildStrategy) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -1225,12 +1439,15 @@ func (m *JenkinsPipelineBuildStrategy) XXX_Marshal(b []byte, deterministic bool)
 	}
 	return b[:n], nil
 }
+
 func (m *JenkinsPipelineBuildStrategy) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_JenkinsPipelineBuildStrategy.Merge(m, src)
 }
+
 func (m *JenkinsPipelineBuildStrategy) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *JenkinsPipelineBuildStrategy) XXX_DiscardUnknown() {
 	xxx_messageInfo_JenkinsPipelineBuildStrategy.DiscardUnknown(m)
 }
@@ -1242,9 +1459,11 @@ func (*OptionalNodeSelector) ProtoMessage() {}
 func (*OptionalNodeSelector) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{43}
 }
+
 func (m *OptionalNodeSelector) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *OptionalNodeSelector) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -1253,12 +1472,15 @@ func (m *OptionalNodeSelector) XXX_Marshal(b []byte, deterministic bool) ([]byte
 	}
 	return b[:n], nil
 }
+
 func (m *OptionalNodeSelector) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_OptionalNodeSelector.Merge(m, src)
 }
+
 func (m *OptionalNodeSelector) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *OptionalNodeSelector) XXX_DiscardUnknown() {
 	xxx_messageInfo_OptionalNodeSelector.DiscardUnknown(m)
 }
@@ -1270,9 +1492,11 @@ func (*ProxyConfig) ProtoMessage() {}
 func (*ProxyConfig) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{44}
 }
+
 func (m *ProxyConfig) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ProxyConfig) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -1281,12 +1505,15 @@ func (m *ProxyConfig) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) 
 	}
 	return b[:n], nil
 }
+
 func (m *ProxyConfig) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ProxyConfig.Merge(m, src)
 }
+
 func (m *ProxyConfig) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ProxyConfig) XXX_DiscardUnknown() {
 	xxx_messageInfo_ProxyConfig.DiscardUnknown(m)
 }
@@ -1298,9 +1525,11 @@ func (*SecretBuildSource) ProtoMessage() {}
 func (*SecretBuildSource) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{45}
 }
+
 func (m *SecretBuildSource) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *SecretBuildSource) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -1309,12 +1538,15 @@ func (m *SecretBuildSource) XXX_Marshal(b []byte, deterministic bool) ([]byte, e
 	}
 	return b[:n], nil
 }
+
 func (m *SecretBuildSource) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_SecretBuildSource.Merge(m, src)
 }
+
 func (m *SecretBuildSource) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *SecretBuildSource) XXX_DiscardUnknown() {
 	xxx_messageInfo_SecretBuildSource.DiscardUnknown(m)
 }
@@ -1326,9 +1558,11 @@ func (*SecretLocalReference) ProtoMessage() {}
 func (*SecretLocalReference) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{46}
 }
+
 func (m *SecretLocalReference) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *SecretLocalReference) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -1337,12 +1571,15 @@ func (m *SecretLocalReference) XXX_Marshal(b []byte, deterministic bool) ([]byte
 	}
 	return b[:n], nil
 }
+
 func (m *SecretLocalReference) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_SecretLocalReference.Merge(m, src)
 }
+
 func (m *SecretLocalReference) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *SecretLocalReference) XXX_DiscardUnknown() {
 	xxx_messageInfo_SecretLocalReference.DiscardUnknown(m)
 }
@@ -1354,9 +1591,11 @@ func (*SecretSpec) ProtoMessage() {}
 func (*SecretSpec) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{47}
 }
+
 func (m *SecretSpec) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *SecretSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -1365,12 +1604,15 @@ func (m *SecretSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *SecretSpec) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_SecretSpec.Merge(m, src)
 }
+
 func (m *SecretSpec) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *SecretSpec) XXX_DiscardUnknown() {
 	xxx_messageInfo_SecretSpec.DiscardUnknown(m)
 }
@@ -1382,9 +1624,11 @@ func (*SourceBuildStrategy) ProtoMessage() {}
 func (*SourceBuildStrategy) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{48}
 }
+
 func (m *SourceBuildStrategy) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *SourceBuildStrategy) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -1393,12 +1637,15 @@ func (m *SourceBuildStrategy) XXX_Marshal(b []byte, deterministic bool) ([]byte,
 	}
 	return b[:n], nil
 }
+
 func (m *SourceBuildStrategy) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_SourceBuildStrategy.Merge(m, src)
 }
+
 func (m *SourceBuildStrategy) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *SourceBuildStrategy) XXX_DiscardUnknown() {
 	xxx_messageInfo_SourceBuildStrategy.DiscardUnknown(m)
 }
@@ -1410,9 +1657,11 @@ func (*SourceControlUser) ProtoMessage() {}
 func (*SourceControlUser) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{49}
 }
+
 func (m *SourceControlUser) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *SourceControlUser) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -1421,12 +1670,15 @@ func (m *SourceControlUser) XXX_Marshal(b []byte, deterministic bool) ([]byte, e
 	}
 	return b[:n], nil
 }
+
 func (m *SourceControlUser) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_SourceControlUser.Merge(m, src)
 }
+
 func (m *SourceControlUser) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *SourceControlUser) XXX_DiscardUnknown() {
 	xxx_messageInfo_SourceControlUser.DiscardUnknown(m)
 }
@@ -1438,9 +1690,11 @@ func (*SourceRevision) ProtoMessage() {}
 func (*SourceRevision) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{50}
 }
+
 func (m *SourceRevision) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *SourceRevision) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -1449,12 +1703,15 @@ func (m *SourceRevision) XXX_Marshal(b []byte, deterministic bool) ([]byte, erro
 	}
 	return b[:n], nil
 }
+
 func (m *SourceRevision) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_SourceRevision.Merge(m, src)
 }
+
 func (m *SourceRevision) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *SourceRevision) XXX_DiscardUnknown() {
 	xxx_messageInfo_SourceRevision.DiscardUnknown(m)
 }
@@ -1466,9 +1723,11 @@ func (*SourceStrategyOptions) ProtoMessage() {}
 func (*SourceStrategyOptions) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{51}
 }
+
 func (m *SourceStrategyOptions) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *SourceStrategyOptions) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -1477,12 +1736,15 @@ func (m *SourceStrategyOptions) XXX_Marshal(b []byte, deterministic bool) ([]byt
 	}
 	return b[:n], nil
 }
+
 func (m *SourceStrategyOptions) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_SourceStrategyOptions.Merge(m, src)
 }
+
 func (m *SourceStrategyOptions) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *SourceStrategyOptions) XXX_DiscardUnknown() {
 	xxx_messageInfo_SourceStrategyOptions.DiscardUnknown(m)
 }
@@ -1494,9 +1756,11 @@ func (*StageInfo) ProtoMessage() {}
 func (*StageInfo) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{52}
 }
+
 func (m *StageInfo) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *StageInfo) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -1505,12 +1769,15 @@ func (m *StageInfo) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *StageInfo) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_StageInfo.Merge(m, src)
 }
+
 func (m *StageInfo) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *StageInfo) XXX_DiscardUnknown() {
 	xxx_messageInfo_StageInfo.DiscardUnknown(m)
 }
@@ -1522,9 +1789,11 @@ func (*StepInfo) ProtoMessage() {}
 func (*StepInfo) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{53}
 }
+
 func (m *StepInfo) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *StepInfo) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -1533,12 +1802,15 @@ func (m *StepInfo) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *StepInfo) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_StepInfo.Merge(m, src)
 }
+
 func (m *StepInfo) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *StepInfo) XXX_DiscardUnknown() {
 	xxx_messageInfo_StepInfo.DiscardUnknown(m)
 }
@@ -1550,9 +1822,11 @@ func (*WebHookTrigger) ProtoMessage() {}
 func (*WebHookTrigger) Descriptor() ([]byte, []int) {
 	return fileDescriptor_2ba579f6f004cb75, []int{54}
 }
+
 func (m *WebHookTrigger) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *WebHookTrigger) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -1561,12 +1835,15 @@ func (m *WebHookTrigger) XXX_Marshal(b []byte, deterministic bool) ([]byte, erro
 	}
 	return b[:n], nil
 }
+
 func (m *WebHookTrigger) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_WebHookTrigger.Merge(m, src)
 }
+
 func (m *WebHookTrigger) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *WebHookTrigger) XXX_DiscardUnknown() {
 	xxx_messageInfo_WebHookTrigger.DiscardUnknown(m)
 }
@@ -4968,6 +5245,7 @@ func encodeVarintGenerated(dAtA []byte, offset int, v uint64) int {
 	dAtA[offset] = uint8(v)
 	return base
 }
+
 func (m *BinaryBuildRequestOptions) Size() (n int) {
 	if m == nil {
 		return 0
@@ -6070,14 +6348,17 @@ func (m *WebHookTrigger) Size() (n int) {
 func sovGenerated(x uint64) (n int) {
 	return (math_bits.Len64(x|1) + 6) / 7
 }
+
 func sozGenerated(x uint64) (n int) {
 	return sovGenerated(uint64((x << 1) ^ uint64((int64(x) >> 63))))
 }
+
 func (this *BinaryBuildRequestOptions) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&BinaryBuildRequestOptions{`,
+	s := strings.Join([]string{
+		`&BinaryBuildRequestOptions{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`AsFile:` + fmt.Sprintf("%v", this.AsFile) + `,`,
 		`Commit:` + fmt.Sprintf("%v", this.Commit) + `,`,
@@ -6090,31 +6371,37 @@ func (this *BinaryBuildRequestOptions) String() string {
 	}, "")
 	return s
 }
+
 func (this *BinaryBuildSource) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&BinaryBuildSource{`,
+	s := strings.Join([]string{
+		`&BinaryBuildSource{`,
 		`AsFile:` + fmt.Sprintf("%v", this.AsFile) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *BitbucketWebHookCause) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&BitbucketWebHookCause{`,
+	s := strings.Join([]string{
+		`&BitbucketWebHookCause{`,
 		`CommonWebHookCause:` + strings.Replace(strings.Replace(this.CommonWebHookCause.String(), "CommonWebHookCause", "CommonWebHookCause", 1), `&`, ``, 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *Build) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&Build{`,
+	s := strings.Join([]string{
+		`&Build{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Spec:` + strings.Replace(strings.Replace(this.Spec.String(), "BuildSpec", "BuildSpec", 1), `&`, ``, 1) + `,`,
 		`Status:` + strings.Replace(strings.Replace(this.Status.String(), "BuildStatus", "BuildStatus", 1), `&`, ``, 1) + `,`,
@@ -6122,11 +6409,13 @@ func (this *Build) String() string {
 	}, "")
 	return s
 }
+
 func (this *BuildCondition) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&BuildCondition{`,
+	s := strings.Join([]string{
+		`&BuildCondition{`,
 		`Type:` + fmt.Sprintf("%v", this.Type) + `,`,
 		`Status:` + fmt.Sprintf("%v", this.Status) + `,`,
 		`LastTransitionTime:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.LastTransitionTime), "Time", "v1.Time", 1), `&`, ``, 1) + `,`,
@@ -6137,11 +6426,13 @@ func (this *BuildCondition) String() string {
 	}, "")
 	return s
 }
+
 func (this *BuildConfig) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&BuildConfig{`,
+	s := strings.Join([]string{
+		`&BuildConfig{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Spec:` + strings.Replace(strings.Replace(this.Spec.String(), "BuildConfigSpec", "BuildConfigSpec", 1), `&`, ``, 1) + `,`,
 		`Status:` + strings.Replace(strings.Replace(this.Status.String(), "BuildConfigStatus", "BuildConfigStatus", 1), `&`, ``, 1) + `,`,
@@ -6149,6 +6440,7 @@ func (this *BuildConfig) String() string {
 	}, "")
 	return s
 }
+
 func (this *BuildConfigList) String() string {
 	if this == nil {
 		return "nil"
@@ -6158,13 +6450,15 @@ func (this *BuildConfigList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "BuildConfig", "BuildConfig", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&BuildConfigList{`,
+	s := strings.Join([]string{
+		`&BuildConfigList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *BuildConfigSpec) String() string {
 	if this == nil {
 		return "nil"
@@ -6174,7 +6468,8 @@ func (this *BuildConfigSpec) String() string {
 		repeatedStringForTriggers += strings.Replace(strings.Replace(f.String(), "BuildTriggerPolicy", "BuildTriggerPolicy", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForTriggers += "}"
-	s := strings.Join([]string{`&BuildConfigSpec{`,
+	s := strings.Join([]string{
+		`&BuildConfigSpec{`,
 		`Triggers:` + repeatedStringForTriggers + `,`,
 		`RunPolicy:` + fmt.Sprintf("%v", this.RunPolicy) + `,`,
 		`CommonSpec:` + strings.Replace(strings.Replace(this.CommonSpec.String(), "CommonSpec", "CommonSpec", 1), `&`, ``, 1) + `,`,
@@ -6184,16 +6479,19 @@ func (this *BuildConfigSpec) String() string {
 	}, "")
 	return s
 }
+
 func (this *BuildConfigStatus) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&BuildConfigStatus{`,
+	s := strings.Join([]string{
+		`&BuildConfigStatus{`,
 		`LastVersion:` + fmt.Sprintf("%v", this.LastVersion) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *BuildList) String() string {
 	if this == nil {
 		return "nil"
@@ -6203,27 +6501,32 @@ func (this *BuildList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "Build", "Build", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&BuildList{`,
+	s := strings.Join([]string{
+		`&BuildList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *BuildLog) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&BuildLog{`,
+	s := strings.Join([]string{
+		`&BuildLog{`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *BuildLogOptions) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&BuildLogOptions{`,
+	s := strings.Join([]string{
+		`&BuildLogOptions{`,
 		`Container:` + fmt.Sprintf("%v", this.Container) + `,`,
 		`Follow:` + fmt.Sprintf("%v", this.Follow) + `,`,
 		`Previous:` + fmt.Sprintf("%v", this.Previous) + `,`,
@@ -6239,6 +6542,7 @@ func (this *BuildLogOptions) String() string {
 	}, "")
 	return s
 }
+
 func (this *BuildOutput) String() string {
 	if this == nil {
 		return "nil"
@@ -6248,7 +6552,8 @@ func (this *BuildOutput) String() string {
 		repeatedStringForImageLabels += strings.Replace(strings.Replace(f.String(), "ImageLabel", "ImageLabel", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForImageLabels += "}"
-	s := strings.Join([]string{`&BuildOutput{`,
+	s := strings.Join([]string{
+		`&BuildOutput{`,
 		`To:` + strings.Replace(fmt.Sprintf("%v", this.To), "ObjectReference", "v11.ObjectReference", 1) + `,`,
 		`PushSecret:` + strings.Replace(fmt.Sprintf("%v", this.PushSecret), "LocalObjectReference", "v11.LocalObjectReference", 1) + `,`,
 		`ImageLabels:` + repeatedStringForImageLabels + `,`,
@@ -6256,11 +6561,13 @@ func (this *BuildOutput) String() string {
 	}, "")
 	return s
 }
+
 func (this *BuildPostCommitSpec) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&BuildPostCommitSpec{`,
+	s := strings.Join([]string{
+		`&BuildPostCommitSpec{`,
 		`Command:` + fmt.Sprintf("%v", this.Command) + `,`,
 		`Args:` + fmt.Sprintf("%v", this.Args) + `,`,
 		`Script:` + fmt.Sprintf("%v", this.Script) + `,`,
@@ -6268,6 +6575,7 @@ func (this *BuildPostCommitSpec) String() string {
 	}, "")
 	return s
 }
+
 func (this *BuildRequest) String() string {
 	if this == nil {
 		return "nil"
@@ -6282,7 +6590,8 @@ func (this *BuildRequest) String() string {
 		repeatedStringForTriggeredBy += strings.Replace(strings.Replace(f.String(), "BuildTriggerCause", "BuildTriggerCause", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForTriggeredBy += "}"
-	s := strings.Join([]string{`&BuildRequest{`,
+	s := strings.Join([]string{
+		`&BuildRequest{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Revision:` + strings.Replace(this.Revision.String(), "SourceRevision", "SourceRevision", 1) + `,`,
 		`TriggeredByImage:` + strings.Replace(fmt.Sprintf("%v", this.TriggeredByImage), "ObjectReference", "v11.ObjectReference", 1) + `,`,
@@ -6297,6 +6606,7 @@ func (this *BuildRequest) String() string {
 	}, "")
 	return s
 }
+
 func (this *BuildSource) String() string {
 	if this == nil {
 		return "nil"
@@ -6316,7 +6626,8 @@ func (this *BuildSource) String() string {
 		repeatedStringForConfigMaps += strings.Replace(strings.Replace(f.String(), "ConfigMapBuildSource", "ConfigMapBuildSource", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForConfigMaps += "}"
-	s := strings.Join([]string{`&BuildSource{`,
+	s := strings.Join([]string{
+		`&BuildSource{`,
 		`Type:` + fmt.Sprintf("%v", this.Type) + `,`,
 		`Binary:` + strings.Replace(this.Binary.String(), "BinaryBuildSource", "BinaryBuildSource", 1) + `,`,
 		`Dockerfile:` + valueToStringGenerated(this.Dockerfile) + `,`,
@@ -6330,6 +6641,7 @@ func (this *BuildSource) String() string {
 	}, "")
 	return s
 }
+
 func (this *BuildSpec) String() string {
 	if this == nil {
 		return "nil"
@@ -6339,13 +6651,15 @@ func (this *BuildSpec) String() string {
 		repeatedStringForTriggeredBy += strings.Replace(strings.Replace(f.String(), "BuildTriggerCause", "BuildTriggerCause", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForTriggeredBy += "}"
-	s := strings.Join([]string{`&BuildSpec{`,
+	s := strings.Join([]string{
+		`&BuildSpec{`,
 		`CommonSpec:` + strings.Replace(strings.Replace(this.CommonSpec.String(), "CommonSpec", "CommonSpec", 1), `&`, ``, 1) + `,`,
 		`TriggeredBy:` + repeatedStringForTriggeredBy + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *BuildStatus) String() string {
 	if this == nil {
 		return "nil"
@@ -6360,7 +6674,8 @@ func (this *BuildStatus) String() string {
 		repeatedStringForConditions += strings.Replace(strings.Replace(f.String(), "BuildCondition", "BuildCondition", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForConditions += "}"
-	s := strings.Join([]string{`&BuildStatus{`,
+	s := strings.Join([]string{
+		`&BuildStatus{`,
 		`Phase:` + fmt.Sprintf("%v", this.Phase) + `,`,
 		`Cancelled:` + fmt.Sprintf("%v", this.Cancelled) + `,`,
 		`Reason:` + fmt.Sprintf("%v", this.Reason) + `,`,
@@ -6378,31 +6693,37 @@ func (this *BuildStatus) String() string {
 	}, "")
 	return s
 }
+
 func (this *BuildStatusOutput) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&BuildStatusOutput{`,
+	s := strings.Join([]string{
+		`&BuildStatusOutput{`,
 		`To:` + strings.Replace(this.To.String(), "BuildStatusOutputTo", "BuildStatusOutputTo", 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *BuildStatusOutputTo) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&BuildStatusOutputTo{`,
+	s := strings.Join([]string{
+		`&BuildStatusOutputTo{`,
 		`ImageDigest:` + fmt.Sprintf("%v", this.ImageDigest) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *BuildStrategy) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&BuildStrategy{`,
+	s := strings.Join([]string{
+		`&BuildStrategy{`,
 		`Type:` + fmt.Sprintf("%v", this.Type) + `,`,
 		`DockerStrategy:` + strings.Replace(this.DockerStrategy.String(), "DockerBuildStrategy", "DockerBuildStrategy", 1) + `,`,
 		`SourceStrategy:` + strings.Replace(this.SourceStrategy.String(), "SourceBuildStrategy", "SourceBuildStrategy", 1) + `,`,
@@ -6412,11 +6733,13 @@ func (this *BuildStrategy) String() string {
 	}, "")
 	return s
 }
+
 func (this *BuildTriggerCause) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&BuildTriggerCause{`,
+	s := strings.Join([]string{
+		`&BuildTriggerCause{`,
 		`Message:` + fmt.Sprintf("%v", this.Message) + `,`,
 		`GenericWebHook:` + strings.Replace(this.GenericWebHook.String(), "GenericWebHookCause", "GenericWebHookCause", 1) + `,`,
 		`GitHubWebHook:` + strings.Replace(this.GitHubWebHook.String(), "GitHubWebHookCause", "GitHubWebHookCause", 1) + `,`,
@@ -6427,11 +6750,13 @@ func (this *BuildTriggerCause) String() string {
 	}, "")
 	return s
 }
+
 func (this *BuildTriggerPolicy) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&BuildTriggerPolicy{`,
+	s := strings.Join([]string{
+		`&BuildTriggerPolicy{`,
 		`Type:` + fmt.Sprintf("%v", this.Type) + `,`,
 		`GitHubWebHook:` + strings.Replace(this.GitHubWebHook.String(), "WebHookTrigger", "WebHookTrigger", 1) + `,`,
 		`GenericWebHook:` + strings.Replace(this.GenericWebHook.String(), "WebHookTrigger", "WebHookTrigger", 1) + `,`,
@@ -6442,11 +6767,13 @@ func (this *BuildTriggerPolicy) String() string {
 	}, "")
 	return s
 }
+
 func (this *CommonSpec) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&CommonSpec{`,
+	s := strings.Join([]string{
+		`&CommonSpec{`,
 		`ServiceAccount:` + fmt.Sprintf("%v", this.ServiceAccount) + `,`,
 		`Source:` + strings.Replace(strings.Replace(this.Source.String(), "BuildSource", "BuildSource", 1), `&`, ``, 1) + `,`,
 		`Revision:` + strings.Replace(this.Revision.String(), "SourceRevision", "SourceRevision", 1) + `,`,
@@ -6460,28 +6787,33 @@ func (this *CommonSpec) String() string {
 	}, "")
 	return s
 }
+
 func (this *CommonWebHookCause) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&CommonWebHookCause{`,
+	s := strings.Join([]string{
+		`&CommonWebHookCause{`,
 		`Revision:` + strings.Replace(this.Revision.String(), "SourceRevision", "SourceRevision", 1) + `,`,
 		`Secret:` + fmt.Sprintf("%v", this.Secret) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *ConfigMapBuildSource) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ConfigMapBuildSource{`,
+	s := strings.Join([]string{
+		`&ConfigMapBuildSource{`,
 		`ConfigMap:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ConfigMap), "LocalObjectReference", "v11.LocalObjectReference", 1), `&`, ``, 1) + `,`,
 		`DestinationDir:` + fmt.Sprintf("%v", this.DestinationDir) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *CustomBuildStrategy) String() string {
 	if this == nil {
 		return "nil"
@@ -6496,7 +6828,8 @@ func (this *CustomBuildStrategy) String() string {
 		repeatedStringForSecrets += strings.Replace(strings.Replace(f.String(), "SecretSpec", "SecretSpec", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForSecrets += "}"
-	s := strings.Join([]string{`&CustomBuildStrategy{`,
+	s := strings.Join([]string{
+		`&CustomBuildStrategy{`,
 		`From:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.From), "ObjectReference", "v11.ObjectReference", 1), `&`, ``, 1) + `,`,
 		`PullSecret:` + strings.Replace(fmt.Sprintf("%v", this.PullSecret), "LocalObjectReference", "v11.LocalObjectReference", 1) + `,`,
 		`Env:` + repeatedStringForEnv + `,`,
@@ -6508,6 +6841,7 @@ func (this *CustomBuildStrategy) String() string {
 	}, "")
 	return s
 }
+
 func (this *DockerBuildStrategy) String() string {
 	if this == nil {
 		return "nil"
@@ -6522,7 +6856,8 @@ func (this *DockerBuildStrategy) String() string {
 		repeatedStringForBuildArgs += fmt.Sprintf("%v", f) + ","
 	}
 	repeatedStringForBuildArgs += "}"
-	s := strings.Join([]string{`&DockerBuildStrategy{`,
+	s := strings.Join([]string{
+		`&DockerBuildStrategy{`,
 		`From:` + strings.Replace(fmt.Sprintf("%v", this.From), "ObjectReference", "v11.ObjectReference", 1) + `,`,
 		`PullSecret:` + strings.Replace(fmt.Sprintf("%v", this.PullSecret), "LocalObjectReference", "v11.LocalObjectReference", 1) + `,`,
 		`NoCache:` + fmt.Sprintf("%v", this.NoCache) + `,`,
@@ -6535,6 +6870,7 @@ func (this *DockerBuildStrategy) String() string {
 	}, "")
 	return s
 }
+
 func (this *DockerStrategyOptions) String() string {
 	if this == nil {
 		return "nil"
@@ -6544,24 +6880,28 @@ func (this *DockerStrategyOptions) String() string {
 		repeatedStringForBuildArgs += fmt.Sprintf("%v", f) + ","
 	}
 	repeatedStringForBuildArgs += "}"
-	s := strings.Join([]string{`&DockerStrategyOptions{`,
+	s := strings.Join([]string{
+		`&DockerStrategyOptions{`,
 		`BuildArgs:` + repeatedStringForBuildArgs + `,`,
 		`NoCache:` + valueToStringGenerated(this.NoCache) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *GenericWebHookCause) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&GenericWebHookCause{`,
+	s := strings.Join([]string{
+		`&GenericWebHookCause{`,
 		`Revision:` + strings.Replace(this.Revision.String(), "SourceRevision", "SourceRevision", 1) + `,`,
 		`Secret:` + fmt.Sprintf("%v", this.Secret) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *GenericWebHookEvent) String() string {
 	if this == nil {
 		return "nil"
@@ -6571,7 +6911,8 @@ func (this *GenericWebHookEvent) String() string {
 		repeatedStringForEnv += fmt.Sprintf("%v", f) + ","
 	}
 	repeatedStringForEnv += "}"
-	s := strings.Join([]string{`&GenericWebHookEvent{`,
+	s := strings.Join([]string{
+		`&GenericWebHookEvent{`,
 		`Type:` + fmt.Sprintf("%v", this.Type) + `,`,
 		`Git:` + strings.Replace(this.Git.String(), "GitInfo", "GitInfo", 1) + `,`,
 		`Env:` + repeatedStringForEnv + `,`,
@@ -6580,11 +6921,13 @@ func (this *GenericWebHookEvent) String() string {
 	}, "")
 	return s
 }
+
 func (this *GitBuildSource) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&GitBuildSource{`,
+	s := strings.Join([]string{
+		`&GitBuildSource{`,
 		`URI:` + fmt.Sprintf("%v", this.URI) + `,`,
 		`Ref:` + fmt.Sprintf("%v", this.Ref) + `,`,
 		`ProxyConfig:` + strings.Replace(strings.Replace(this.ProxyConfig.String(), "ProxyConfig", "ProxyConfig", 1), `&`, ``, 1) + `,`,
@@ -6592,17 +6935,20 @@ func (this *GitBuildSource) String() string {
 	}, "")
 	return s
 }
+
 func (this *GitHubWebHookCause) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&GitHubWebHookCause{`,
+	s := strings.Join([]string{
+		`&GitHubWebHookCause{`,
 		`Revision:` + strings.Replace(this.Revision.String(), "SourceRevision", "SourceRevision", 1) + `,`,
 		`Secret:` + fmt.Sprintf("%v", this.Secret) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *GitInfo) String() string {
 	if this == nil {
 		return "nil"
@@ -6612,7 +6958,8 @@ func (this *GitInfo) String() string {
 		repeatedStringForRefs += strings.Replace(strings.Replace(f.String(), "GitRefInfo", "GitRefInfo", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForRefs += "}"
-	s := strings.Join([]string{`&GitInfo{`,
+	s := strings.Join([]string{
+		`&GitInfo{`,
 		`GitBuildSource:` + strings.Replace(strings.Replace(this.GitBuildSource.String(), "GitBuildSource", "GitBuildSource", 1), `&`, ``, 1) + `,`,
 		`GitSourceRevision:` + strings.Replace(strings.Replace(this.GitSourceRevision.String(), "GitSourceRevision", "GitSourceRevision", 1), `&`, ``, 1) + `,`,
 		`Refs:` + repeatedStringForRefs + `,`,
@@ -6620,32 +6967,38 @@ func (this *GitInfo) String() string {
 	}, "")
 	return s
 }
+
 func (this *GitLabWebHookCause) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&GitLabWebHookCause{`,
+	s := strings.Join([]string{
+		`&GitLabWebHookCause{`,
 		`CommonWebHookCause:` + strings.Replace(strings.Replace(this.CommonWebHookCause.String(), "CommonWebHookCause", "CommonWebHookCause", 1), `&`, ``, 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *GitRefInfo) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&GitRefInfo{`,
+	s := strings.Join([]string{
+		`&GitRefInfo{`,
 		`GitBuildSource:` + strings.Replace(strings.Replace(this.GitBuildSource.String(), "GitBuildSource", "GitBuildSource", 1), `&`, ``, 1) + `,`,
 		`GitSourceRevision:` + strings.Replace(strings.Replace(this.GitSourceRevision.String(), "GitSourceRevision", "GitSourceRevision", 1), `&`, ``, 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *GitSourceRevision) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&GitSourceRevision{`,
+	s := strings.Join([]string{
+		`&GitSourceRevision{`,
 		`Commit:` + fmt.Sprintf("%v", this.Commit) + `,`,
 		`Author:` + strings.Replace(strings.Replace(this.Author.String(), "SourceControlUser", "SourceControlUser", 1), `&`, ``, 1) + `,`,
 		`Committer:` + strings.Replace(strings.Replace(this.Committer.String(), "SourceControlUser", "SourceControlUser", 1), `&`, ``, 1) + `,`,
@@ -6654,22 +7007,26 @@ func (this *GitSourceRevision) String() string {
 	}, "")
 	return s
 }
+
 func (this *ImageChangeCause) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ImageChangeCause{`,
+	s := strings.Join([]string{
+		`&ImageChangeCause{`,
 		`ImageID:` + fmt.Sprintf("%v", this.ImageID) + `,`,
 		`FromRef:` + strings.Replace(fmt.Sprintf("%v", this.FromRef), "ObjectReference", "v11.ObjectReference", 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *ImageChangeTrigger) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ImageChangeTrigger{`,
+	s := strings.Join([]string{
+		`&ImageChangeTrigger{`,
 		`LastTriggeredImageID:` + fmt.Sprintf("%v", this.LastTriggeredImageID) + `,`,
 		`From:` + strings.Replace(fmt.Sprintf("%v", this.From), "ObjectReference", "v11.ObjectReference", 1) + `,`,
 		`Paused:` + fmt.Sprintf("%v", this.Paused) + `,`,
@@ -6677,17 +7034,20 @@ func (this *ImageChangeTrigger) String() string {
 	}, "")
 	return s
 }
+
 func (this *ImageLabel) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ImageLabel{`,
+	s := strings.Join([]string{
+		`&ImageLabel{`,
 		`Name:` + fmt.Sprintf("%v", this.Name) + `,`,
 		`Value:` + fmt.Sprintf("%v", this.Value) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *ImageSource) String() string {
 	if this == nil {
 		return "nil"
@@ -6697,7 +7057,8 @@ func (this *ImageSource) String() string {
 		repeatedStringForPaths += strings.Replace(strings.Replace(f.String(), "ImageSourcePath", "ImageSourcePath", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForPaths += "}"
-	s := strings.Join([]string{`&ImageSource{`,
+	s := strings.Join([]string{
+		`&ImageSource{`,
 		`From:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.From), "ObjectReference", "v11.ObjectReference", 1), `&`, ``, 1) + `,`,
 		`Paths:` + repeatedStringForPaths + `,`,
 		`PullSecret:` + strings.Replace(fmt.Sprintf("%v", this.PullSecret), "LocalObjectReference", "v11.LocalObjectReference", 1) + `,`,
@@ -6706,17 +7067,20 @@ func (this *ImageSource) String() string {
 	}, "")
 	return s
 }
+
 func (this *ImageSourcePath) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ImageSourcePath{`,
+	s := strings.Join([]string{
+		`&ImageSourcePath{`,
 		`SourcePath:` + fmt.Sprintf("%v", this.SourcePath) + `,`,
 		`DestinationDir:` + fmt.Sprintf("%v", this.DestinationDir) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *JenkinsPipelineBuildStrategy) String() string {
 	if this == nil {
 		return "nil"
@@ -6726,7 +7090,8 @@ func (this *JenkinsPipelineBuildStrategy) String() string {
 		repeatedStringForEnv += fmt.Sprintf("%v", f) + ","
 	}
 	repeatedStringForEnv += "}"
-	s := strings.Join([]string{`&JenkinsPipelineBuildStrategy{`,
+	s := strings.Join([]string{
+		`&JenkinsPipelineBuildStrategy{`,
 		`JenkinsfilePath:` + fmt.Sprintf("%v", this.JenkinsfilePath) + `,`,
 		`Jenkinsfile:` + fmt.Sprintf("%v", this.Jenkinsfile) + `,`,
 		`Env:` + repeatedStringForEnv + `,`,
@@ -6734,11 +7099,13 @@ func (this *JenkinsPipelineBuildStrategy) String() string {
 	}, "")
 	return s
 }
+
 func (this *ProxyConfig) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ProxyConfig{`,
+	s := strings.Join([]string{
+		`&ProxyConfig{`,
 		`HTTPProxy:` + valueToStringGenerated(this.HTTPProxy) + `,`,
 		`HTTPSProxy:` + valueToStringGenerated(this.HTTPSProxy) + `,`,
 		`NoProxy:` + valueToStringGenerated(this.NoProxy) + `,`,
@@ -6746,38 +7113,45 @@ func (this *ProxyConfig) String() string {
 	}, "")
 	return s
 }
+
 func (this *SecretBuildSource) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&SecretBuildSource{`,
+	s := strings.Join([]string{
+		`&SecretBuildSource{`,
 		`Secret:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.Secret), "LocalObjectReference", "v11.LocalObjectReference", 1), `&`, ``, 1) + `,`,
 		`DestinationDir:` + fmt.Sprintf("%v", this.DestinationDir) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *SecretLocalReference) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&SecretLocalReference{`,
+	s := strings.Join([]string{
+		`&SecretLocalReference{`,
 		`Name:` + fmt.Sprintf("%v", this.Name) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *SecretSpec) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&SecretSpec{`,
+	s := strings.Join([]string{
+		`&SecretSpec{`,
 		`SecretSource:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.SecretSource), "LocalObjectReference", "v11.LocalObjectReference", 1), `&`, ``, 1) + `,`,
 		`MountPath:` + fmt.Sprintf("%v", this.MountPath) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *SourceBuildStrategy) String() string {
 	if this == nil {
 		return "nil"
@@ -6787,7 +7161,8 @@ func (this *SourceBuildStrategy) String() string {
 		repeatedStringForEnv += fmt.Sprintf("%v", f) + ","
 	}
 	repeatedStringForEnv += "}"
-	s := strings.Join([]string{`&SourceBuildStrategy{`,
+	s := strings.Join([]string{
+		`&SourceBuildStrategy{`,
 		`From:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.From), "ObjectReference", "v11.ObjectReference", 1), `&`, ``, 1) + `,`,
 		`PullSecret:` + strings.Replace(fmt.Sprintf("%v", this.PullSecret), "LocalObjectReference", "v11.LocalObjectReference", 1) + `,`,
 		`Env:` + repeatedStringForEnv + `,`,
@@ -6798,38 +7173,45 @@ func (this *SourceBuildStrategy) String() string {
 	}, "")
 	return s
 }
+
 func (this *SourceControlUser) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&SourceControlUser{`,
+	s := strings.Join([]string{
+		`&SourceControlUser{`,
 		`Name:` + fmt.Sprintf("%v", this.Name) + `,`,
 		`Email:` + fmt.Sprintf("%v", this.Email) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *SourceRevision) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&SourceRevision{`,
+	s := strings.Join([]string{
+		`&SourceRevision{`,
 		`Type:` + fmt.Sprintf("%v", this.Type) + `,`,
 		`Git:` + strings.Replace(this.Git.String(), "GitSourceRevision", "GitSourceRevision", 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *SourceStrategyOptions) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&SourceStrategyOptions{`,
+	s := strings.Join([]string{
+		`&SourceStrategyOptions{`,
 		`Incremental:` + valueToStringGenerated(this.Incremental) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *StageInfo) String() string {
 	if this == nil {
 		return "nil"
@@ -6839,7 +7221,8 @@ func (this *StageInfo) String() string {
 		repeatedStringForSteps += strings.Replace(strings.Replace(f.String(), "StepInfo", "StepInfo", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForSteps += "}"
-	s := strings.Join([]string{`&StageInfo{`,
+	s := strings.Join([]string{
+		`&StageInfo{`,
 		`Name:` + fmt.Sprintf("%v", this.Name) + `,`,
 		`StartTime:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.StartTime), "Time", "v1.Time", 1), `&`, ``, 1) + `,`,
 		`DurationMilliseconds:` + fmt.Sprintf("%v", this.DurationMilliseconds) + `,`,
@@ -6848,11 +7231,13 @@ func (this *StageInfo) String() string {
 	}, "")
 	return s
 }
+
 func (this *StepInfo) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&StepInfo{`,
+	s := strings.Join([]string{
+		`&StepInfo{`,
 		`Name:` + fmt.Sprintf("%v", this.Name) + `,`,
 		`StartTime:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.StartTime), "Time", "v1.Time", 1), `&`, ``, 1) + `,`,
 		`DurationMilliseconds:` + fmt.Sprintf("%v", this.DurationMilliseconds) + `,`,
@@ -6860,11 +7245,13 @@ func (this *StepInfo) String() string {
 	}, "")
 	return s
 }
+
 func (this *WebHookTrigger) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&WebHookTrigger{`,
+	s := strings.Join([]string{
+		`&WebHookTrigger{`,
 		`Secret:` + fmt.Sprintf("%v", this.Secret) + `,`,
 		`AllowEnv:` + fmt.Sprintf("%v", this.AllowEnv) + `,`,
 		`SecretReference:` + strings.Replace(this.SecretReference.String(), "SecretLocalReference", "SecretLocalReference", 1) + `,`,
@@ -6872,6 +7259,7 @@ func (this *WebHookTrigger) String() string {
 	}, "")
 	return s
 }
+
 func valueToStringGenerated(v interface{}) string {
 	rv := reflect.ValueOf(v)
 	if rv.IsNil() {
@@ -6880,6 +7268,7 @@ func valueToStringGenerated(v interface{}) string {
 	pv := reflect.Indirect(rv).Interface()
 	return fmt.Sprintf("*%v", pv)
 }
+
 func (m *BinaryBuildRequestOptions) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -7190,6 +7579,7 @@ func (m *BinaryBuildRequestOptions) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *BinaryBuildSource) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -7275,6 +7665,7 @@ func (m *BinaryBuildSource) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *BitbucketWebHookCause) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -7361,6 +7752,7 @@ func (m *BitbucketWebHookCause) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *Build) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -7513,6 +7905,7 @@ func (m *Build) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *BuildCondition) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -7760,6 +8153,7 @@ func (m *BuildCondition) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *BuildConfig) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -7912,6 +8306,7 @@ func (m *BuildConfig) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *BuildConfigList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -8032,6 +8427,7 @@ func (m *BuildConfigList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *BuildConfigSpec) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -8224,6 +8620,7 @@ func (m *BuildConfigSpec) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *BuildConfigStatus) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -8296,6 +8693,7 @@ func (m *BuildConfigStatus) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *BuildList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -8416,6 +8814,7 @@ func (m *BuildList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *BuildLog) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -8469,6 +8868,7 @@ func (m *BuildLog) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *BuildLogOptions) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -8770,6 +9170,7 @@ func (m *BuildLogOptions) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *BuildOutput) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -8929,6 +9330,7 @@ func (m *BuildOutput) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *BuildPostCommitSpec) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -9078,6 +9480,7 @@ func (m *BuildPostCommitSpec) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *BuildRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -9468,6 +9871,7 @@ func (m *BuildRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *BuildSource) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -9828,6 +10232,7 @@ func (m *BuildSource) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *BuildSpec) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -9948,6 +10353,7 @@ func (m *BuildSpec) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *BuildStatus) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -10409,6 +10815,7 @@ func (m *BuildStatus) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *BuildStatusOutput) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -10498,6 +10905,7 @@ func (m *BuildStatusOutput) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *BuildStatusOutputTo) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -10583,6 +10991,7 @@ func (m *BuildStatusOutputTo) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *BuildStrategy) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -10812,6 +11221,7 @@ func (m *BuildStrategy) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *BuildTriggerCause) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -11077,6 +11487,7 @@ func (m *BuildTriggerCause) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *BuildTriggerPolicy) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -11342,6 +11753,7 @@ func (m *BuildTriggerPolicy) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *CommonSpec) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -11684,6 +12096,7 @@ func (m *CommonSpec) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *CommonWebHookCause) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -11805,6 +12218,7 @@ func (m *CommonWebHookCause) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ConfigMapBuildSource) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -11923,6 +12337,7 @@ func (m *ConfigMapBuildSource) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *CustomBuildStrategy) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -12185,6 +12600,7 @@ func (m *CustomBuildStrategy) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *DockerBuildStrategy) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -12483,6 +12899,7 @@ func (m *DockerBuildStrategy) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *DockerStrategyOptions) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -12591,6 +13008,7 @@ func (m *DockerStrategyOptions) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *GenericWebHookCause) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -12712,6 +13130,7 @@ func (m *GenericWebHookCause) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *GenericWebHookEvent) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -12903,6 +13322,7 @@ func (m *GenericWebHookEvent) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *GitBuildSource) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -13053,6 +13473,7 @@ func (m *GitBuildSource) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *GitHubWebHookCause) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -13174,6 +13595,7 @@ func (m *GitHubWebHookCause) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *GitInfo) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -13327,6 +13749,7 @@ func (m *GitInfo) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *GitLabWebHookCause) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -13413,6 +13836,7 @@ func (m *GitLabWebHookCause) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *GitRefInfo) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -13532,6 +13956,7 @@ func (m *GitRefInfo) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *GitSourceRevision) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -13715,6 +14140,7 @@ func (m *GitSourceRevision) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ImageChangeCause) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -13836,6 +14262,7 @@ func (m *ImageChangeCause) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ImageChangeTrigger) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -13977,6 +14404,7 @@ func (m *ImageChangeTrigger) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ImageLabel) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -14094,6 +14522,7 @@ func (m *ImageLabel) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ImageSource) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -14282,6 +14711,7 @@ func (m *ImageSource) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ImageSourcePath) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -14399,6 +14829,7 @@ func (m *ImageSourcePath) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *JenkinsPipelineBuildStrategy) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -14550,6 +14981,7 @@ func (m *JenkinsPipelineBuildStrategy) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *OptionalNodeSelector) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -14730,6 +15162,7 @@ func (m *OptionalNodeSelector) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ProxyConfig) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -14882,6 +15315,7 @@ func (m *ProxyConfig) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *SecretBuildSource) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -15000,6 +15434,7 @@ func (m *SecretBuildSource) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *SecretLocalReference) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -15085,6 +15520,7 @@ func (m *SecretLocalReference) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *SecretSpec) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -15203,6 +15639,7 @@ func (m *SecretSpec) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *SourceBuildStrategy) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -15432,6 +15869,7 @@ func (m *SourceBuildStrategy) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *SourceControlUser) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -15549,6 +15987,7 @@ func (m *SourceControlUser) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *SourceRevision) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -15670,6 +16109,7 @@ func (m *SourceRevision) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *SourceStrategyOptions) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -15744,6 +16184,7 @@ func (m *SourceStrategyOptions) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *StageInfo) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -15915,6 +16356,7 @@ func (m *StageInfo) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *StepInfo) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -16052,6 +16494,7 @@ func (m *StepInfo) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *WebHookTrigger) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -16193,6 +16636,7 @@ func (m *WebHookTrigger) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func skipGenerated(dAtA []byte) (n int, err error) {
 	l := len(dAtA)
 	iNdEx := 0

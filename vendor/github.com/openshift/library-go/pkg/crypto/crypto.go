@@ -76,6 +76,7 @@ func TLSVersion(versionName string) (uint16, error) {
 	}
 	return 0, fmt.Errorf("unknown tls version %q", versionName)
 }
+
 func TLSVersionOrDie(versionName string) uint16 {
 	version, err := TLSVersion(versionName)
 	if err != nil {
@@ -103,6 +104,7 @@ func ValidTLSVersions() []string {
 	sort.Strings(validVersions)
 	return validVersions
 }
+
 func DefaultTLSVersion() uint16 {
 	// Can't use SSLv3 because of POODLE and BEAST
 	// Can't use TLSv1.0 because of POODLE and BEAST using CBC cipher
@@ -244,6 +246,7 @@ func CipherSuitesOrDie(cipherNames []string) []uint16 {
 	}
 	return cipherValues
 }
+
 func ValidCipherSuites() []string {
 	validCipherSuites := []string{}
 	for k := range ciphers {
@@ -252,6 +255,7 @@ func ValidCipherSuites() []string {
 	sort.Strings(validCipherSuites)
 	return validCipherSuites
 }
+
 func DefaultCiphers() []uint16 {
 	// HTTP/2 mandates TLS 1.2 or higher with an AEAD cipher
 	// suite (GCM, Poly1305) and ephemeral key exchange (ECDHE, DHE) for
@@ -324,17 +328,17 @@ type TLSCARoots struct {
 
 func (c *TLSCertificateConfig) WriteCertConfigFile(certFile, keyFile string) error {
 	// ensure parent dir
-	if err := os.MkdirAll(filepath.Dir(certFile), os.FileMode(0755)); err != nil {
+	if err := os.MkdirAll(filepath.Dir(certFile), os.FileMode(0o755)); err != nil {
 		return err
 	}
-	certFileWriter, err := os.OpenFile(certFile, os.O_WRONLY|os.O_CREATE|os.O_TRUNC, 0644)
+	certFileWriter, err := os.OpenFile(certFile, os.O_WRONLY|os.O_CREATE|os.O_TRUNC, 0o644)
 	if err != nil {
 		return err
 	}
-	if err := os.MkdirAll(filepath.Dir(keyFile), os.FileMode(0755)); err != nil {
+	if err := os.MkdirAll(filepath.Dir(keyFile), os.FileMode(0o755)); err != nil {
 		return err
 	}
-	keyFileWriter, err := os.OpenFile(keyFile, os.O_WRONLY|os.O_CREATE|os.O_TRUNC, 0600)
+	keyFileWriter, err := os.OpenFile(keyFile, os.O_WRONLY|os.O_CREATE|os.O_TRUNC, 0o600)
 	if err != nil {
 		return err
 	}
@@ -509,7 +513,7 @@ func (s *SerialFileGenerator) Next(template *x509.Certificate) (int64, error) {
 	// always add a newline at the end to have a valid file
 	serialText += "\n"
 
-	if err := ioutil.WriteFile(s.SerialFile, []byte(serialText), os.FileMode(0640)); err != nil {
+	if err := ioutil.WriteFile(s.SerialFile, []byte(serialText), os.FileMode(0o640)); err != nil {
 		return 0, err
 	}
 	return next, nil
@@ -535,8 +539,7 @@ func fileToSerial(serialFile string) (int64, error) {
 }
 
 // RandomSerialGenerator returns a serial based on time.Now and the subject
-type RandomSerialGenerator struct {
-}
+type RandomSerialGenerator struct{}
 
 func (s *RandomSerialGenerator) Next(template *x509.Certificate) (int64, error) {
 	return randomSerialNumber(), nil
@@ -611,7 +614,7 @@ func MakeSelfSignedCA(certFile, keyFile, serialFile, name string, expireDays int
 	var serialGenerator SerialGenerator
 	if len(serialFile) > 0 {
 		// create / overwrite the serial file with a zero padded hex value (ending in a newline to have a valid file)
-		if err := ioutil.WriteFile(serialFile, []byte("00\n"), 0644); err != nil {
+		if err := ioutil.WriteFile(serialFile, []byte("00\n"), 0o644); err != nil {
 			return nil, err
 		}
 		serialGenerator, err = NewSerialFileGenerator(serialFile)
@@ -634,7 +637,7 @@ func MakeSelfSignedCAConfig(name string, expireDays int) (*TLSCertificateConfig,
 }
 
 func MakeSelfSignedCAConfigForSubject(subject pkix.Name, expireDays int) (*TLSCertificateConfig, error) {
-	var caLifetimeInDays = DefaultCACertificateLifetimeInDays
+	caLifetimeInDays := DefaultCACertificateLifetimeInDays
 	if expireDays > 0 {
 		caLifetimeInDays = expireDays
 	}
@@ -793,10 +796,10 @@ func (ca *CA) EnsureClientCertificate(certFile, keyFile string, u user.Info, exp
 func (ca *CA) MakeClientCertificate(certFile, keyFile string, u user.Info, expireDays int) (*TLSCertificateConfig, error) {
 	klog.V(4).Infof("Generating client cert in %s and key in %s", certFile, keyFile)
 	// ensure parent dirs
-	if err := os.MkdirAll(filepath.Dir(certFile), os.FileMode(0755)); err != nil {
+	if err := os.MkdirAll(filepath.Dir(certFile), os.FileMode(0o755)); err != nil {
 		return nil, err
 	}
-	if err := os.MkdirAll(filepath.Dir(keyFile), os.FileMode(0755)); err != nil {
+	if err := os.MkdirAll(filepath.Dir(keyFile), os.FileMode(0o755)); err != nil {
 		return nil, err
 	}
 
@@ -816,10 +819,10 @@ func (ca *CA) MakeClientCertificate(certFile, keyFile string, u user.Info, expir
 		return nil, err
 	}
 
-	if err = ioutil.WriteFile(certFile, certData, os.FileMode(0644)); err != nil {
+	if err = ioutil.WriteFile(certFile, certData, os.FileMode(0o644)); err != nil {
 		return nil, err
 	}
-	if err = ioutil.WriteFile(keyFile, keyData, os.FileMode(0600)); err != nil {
+	if err = ioutil.WriteFile(keyFile, keyData, os.FileMode(0o600)); err != nil {
 		return nil, err
 	}
 
@@ -851,9 +854,11 @@ type sortedForDER []string
 func (s sortedForDER) Len() int {
 	return len(s)
 }
+
 func (s sortedForDER) Swap(i, j int) {
 	s[i], s[j] = s[j], s[i]
 }
+
 func (s sortedForDER) Less(i, j int) bool {
 	l1 := len(s[i])
 	l2 := len(s[j])
@@ -948,7 +953,7 @@ func newSigningCertificateTemplateForDuration(subject pkix.Name, caLifetime time
 
 // Can be used for ListenAndServeTLS
 func newServerCertificateTemplate(subject pkix.Name, hosts []string, expireDays int, currentTime func() time.Time, authorityKeyId, subjectKeyId []byte) *x509.Certificate {
-	var lifetimeInDays = DefaultCertificateLifetimeInDays
+	lifetimeInDays := DefaultCertificateLifetimeInDays
 	if expireDays > 0 {
 		lifetimeInDays = expireDays
 	}
@@ -1037,7 +1042,7 @@ func CertsFromPEM(pemCerts []byte) ([]*x509.Certificate, error) {
 
 // Can be used as a certificate in http.Transport TLSClientConfig
 func newClientCertificateTemplate(subject pkix.Name, expireDays int, currentTime func() time.Time) *x509.Certificate {
-	var lifetimeInDays = DefaultCertificateLifetimeInDays
+	lifetimeInDays := DefaultCertificateLifetimeInDays
 	if expireDays > 0 {
 		lifetimeInDays = expireDays
 	}
@@ -1098,6 +1103,7 @@ func EncodeCertificates(certs ...*x509.Certificate) ([]byte, error) {
 	}
 	return b.Bytes(), nil
 }
+
 func encodeKey(key crypto.PrivateKey) ([]byte, error) {
 	b := bytes.Buffer{}
 	switch key := key.(type) {
@@ -1131,6 +1137,7 @@ func writeCertificates(f io.Writer, certs ...*x509.Certificate) error {
 
 	return nil
 }
+
 func writeKeyFile(f io.Writer, key crypto.PrivateKey) error {
 	bytes, err := encodeKey(key)
 	if err != nil {

@@ -19,9 +19,11 @@ import (
 )
 
 // Reference imports to suppress errors if they are not otherwise used.
-var _ = proto.Marshal
-var _ = fmt.Errorf
-var _ = math.Inf
+var (
+	_ = proto.Marshal
+	_ = fmt.Errorf
+	_ = math.Inf
+)
 
 // This is a compile-time assertion to ensure that this generated file
 // is compatible with the proto package it is being compiled against.
@@ -34,9 +36,11 @@ func (*Project) ProtoMessage() {}
 func (*Project) Descriptor() ([]byte, []int) {
 	return fileDescriptor_fbf46eaac05029bf, []int{0}
 }
+
 func (m *Project) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *Project) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -45,12 +49,15 @@ func (m *Project) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *Project) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Project.Merge(m, src)
 }
+
 func (m *Project) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *Project) XXX_DiscardUnknown() {
 	xxx_messageInfo_Project.DiscardUnknown(m)
 }
@@ -62,9 +69,11 @@ func (*ProjectList) ProtoMessage() {}
 func (*ProjectList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_fbf46eaac05029bf, []int{1}
 }
+
 func (m *ProjectList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ProjectList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -73,12 +82,15 @@ func (m *ProjectList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) 
 	}
 	return b[:n], nil
 }
+
 func (m *ProjectList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ProjectList.Merge(m, src)
 }
+
 func (m *ProjectList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ProjectList) XXX_DiscardUnknown() {
 	xxx_messageInfo_ProjectList.DiscardUnknown(m)
 }
@@ -90,9 +102,11 @@ func (*ProjectRequest) ProtoMessage() {}
 func (*ProjectRequest) Descriptor() ([]byte, []int) {
 	return fileDescriptor_fbf46eaac05029bf, []int{2}
 }
+
 func (m *ProjectRequest) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ProjectRequest) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -101,12 +115,15 @@ func (m *ProjectRequest) XXX_Marshal(b []byte, deterministic bool) ([]byte, erro
 	}
 	return b[:n], nil
 }
+
 func (m *ProjectRequest) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ProjectRequest.Merge(m, src)
 }
+
 func (m *ProjectRequest) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ProjectRequest) XXX_DiscardUnknown() {
 	xxx_messageInfo_ProjectRequest.DiscardUnknown(m)
 }
@@ -118,9 +135,11 @@ func (*ProjectSpec) ProtoMessage() {}
 func (*ProjectSpec) Descriptor() ([]byte, []int) {
 	return fileDescriptor_fbf46eaac05029bf, []int{3}
 }
+
 func (m *ProjectSpec) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ProjectSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -129,12 +148,15 @@ func (m *ProjectSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) 
 	}
 	return b[:n], nil
 }
+
 func (m *ProjectSpec) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ProjectSpec.Merge(m, src)
 }
+
 func (m *ProjectSpec) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ProjectSpec) XXX_DiscardUnknown() {
 	xxx_messageInfo_ProjectSpec.DiscardUnknown(m)
 }
@@ -146,9 +168,11 @@ func (*ProjectStatus) ProtoMessage() {}
 func (*ProjectStatus) Descriptor() ([]byte, []int) {
 	return fileDescriptor_fbf46eaac05029bf, []int{4}
 }
+
 func (m *ProjectStatus) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ProjectStatus) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -157,12 +181,15 @@ func (m *ProjectStatus) XXX_Marshal(b []byte, deterministic bool) ([]byte, error
 	}
 	return b[:n], nil
 }
+
 func (m *ProjectStatus) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ProjectStatus.Merge(m, src)
 }
+
 func (m *ProjectStatus) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ProjectStatus) XXX_DiscardUnknown() {
 	xxx_messageInfo_ProjectStatus.DiscardUnknown(m)
 }
@@ -449,6 +476,7 @@ func encodeVarintGenerated(dAtA []byte, offset int, v uint64) int {
 	dAtA[offset] = uint8(v)
 	return base
 }
+
 func (m *Project) Size() (n int) {
 	if m == nil {
 		return 0
@@ -531,14 +559,17 @@ func (m *ProjectStatus) Size() (n int) {
 func sovGenerated(x uint64) (n int) {
 	return (math_bits.Len64(x|1) + 6) / 7
 }
+
 func sozGenerated(x uint64) (n int) {
 	return sovGenerated(uint64((x << 1) ^ uint64((int64(x) >> 63))))
 }
+
 func (this *Project) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&Project{`,
+	s := strings.Join([]string{
+		`&Project{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Spec:` + strings.Replace(strings.Replace(this.Spec.String(), "ProjectSpec", "ProjectSpec", 1), `&`, ``, 1) + `,`,
 		`Status:` + strings.Replace(strings.Replace(this.Status.String(), "ProjectStatus", "ProjectStatus", 1), `&`, ``, 1) + `,`,
@@ -546,6 +577,7 @@ func (this *Project) String() string {
 	}, "")
 	return s
 }
+
 func (this *ProjectList) String() string {
 	if this == nil {
 		return "nil"
@@ -555,18 +587,21 @@ func (this *ProjectList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "Project", "Project", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&ProjectList{`,
+	s := strings.Join([]string{
+		`&ProjectList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *ProjectRequest) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ProjectRequest{`,
+	s := strings.Join([]string{
+		`&ProjectRequest{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`DisplayName:` + fmt.Sprintf("%v", this.DisplayName) + `,`,
 		`Description:` + fmt.Sprintf("%v", this.Description) + `,`,
@@ -574,16 +609,19 @@ func (this *ProjectRequest) String() string {
 	}, "")
 	return s
 }
+
 func (this *ProjectSpec) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ProjectSpec{`,
+	s := strings.Join([]string{
+		`&ProjectSpec{`,
 		`Finalizers:` + fmt.Sprintf("%v", this.Finalizers) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *ProjectStatus) String() string {
 	if this == nil {
 		return "nil"
@@ -593,13 +631,15 @@ func (this *ProjectStatus) String() string {
 		repeatedStringForConditions += fmt.Sprintf("%v", f) + ","
 	}
 	repeatedStringForConditions += "}"
-	s := strings.Join([]string{`&ProjectStatus{`,
+	s := strings.Join([]string{
+		`&ProjectStatus{`,
 		`Phase:` + fmt.Sprintf("%v", this.Phase) + `,`,
 		`Conditions:` + repeatedStringForConditions + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func valueToStringGenerated(v interface{}) string {
 	rv := reflect.ValueOf(v)
 	if rv.IsNil() {
@@ -608,6 +648,7 @@ func valueToStringGenerated(v interface{}) string {
 	pv := reflect.Indirect(rv).Interface()
 	return fmt.Sprintf("*%v", pv)
 }
+
 func (m *Project) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -760,6 +801,7 @@ func (m *Project) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ProjectList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -880,6 +922,7 @@ func (m *ProjectList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ProjectRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1030,6 +1073,7 @@ func (m *ProjectRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ProjectSpec) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1115,6 +1159,7 @@ func (m *ProjectSpec) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ProjectStatus) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -1234,6 +1279,7 @@ func (m *ProjectStatus) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func skipGenerated(dAtA []byte) (n int, err error) {
 	l := len(dAtA)
 	iNdEx := 0

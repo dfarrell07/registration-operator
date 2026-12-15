@@ -73,8 +73,7 @@ type DNSZone struct {
 	Tags map[string]string `json:"tags,omitempty"`
 }
 
-type DNSStatus struct {
-	// dnsSuffix (service-ca amongst others)
+type DNSStatus struct { // dnsSuffix (service-ca amongst others)
 }
 
 // +k8s:deepcopy-gen:interfaces=k8s.io/apimachinery/pkg/runtime.Object

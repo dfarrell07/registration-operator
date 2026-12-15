@@ -20,9 +20,11 @@ import (
 )
 
 // Reference imports to suppress errors if they are not otherwise used.
-var _ = proto.Marshal
-var _ = fmt.Errorf
-var _ = math.Inf
+var (
+	_ = proto.Marshal
+	_ = fmt.Errorf
+	_ = math.Inf
+)
 
 // This is a compile-time assertion to ensure that this generated file
 // is compatible with the proto package it is being compiled against.
@@ -35,9 +37,11 @@ func (*Action) ProtoMessage() {}
 func (*Action) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{0}
 }
+
 func (m *Action) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *Action) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -46,12 +50,15 @@ func (m *Action) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *Action) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Action.Merge(m, src)
 }
+
 func (m *Action) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *Action) XXX_DiscardUnknown() {
 	xxx_messageInfo_Action.DiscardUnknown(m)
 }
@@ -63,9 +70,11 @@ func (*ClusterRole) ProtoMessage() {}
 func (*ClusterRole) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{1}
 }
+
 func (m *ClusterRole) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ClusterRole) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -74,12 +83,15 @@ func (m *ClusterRole) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) 
 	}
 	return b[:n], nil
 }
+
 func (m *ClusterRole) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ClusterRole.Merge(m, src)
 }
+
 func (m *ClusterRole) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ClusterRole) XXX_DiscardUnknown() {
 	xxx_messageInfo_ClusterRole.DiscardUnknown(m)
 }
@@ -91,9 +103,11 @@ func (*ClusterRoleBinding) ProtoMessage() {}
 func (*ClusterRoleBinding) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{2}
 }
+
 func (m *ClusterRoleBinding) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ClusterRoleBinding) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -102,12 +116,15 @@ func (m *ClusterRoleBinding) XXX_Marshal(b []byte, deterministic bool) ([]byte, 
 	}
 	return b[:n], nil
 }
+
 func (m *ClusterRoleBinding) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ClusterRoleBinding.Merge(m, src)
 }
+
 func (m *ClusterRoleBinding) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ClusterRoleBinding) XXX_DiscardUnknown() {
 	xxx_messageInfo_ClusterRoleBinding.DiscardUnknown(m)
 }
@@ -119,9 +136,11 @@ func (*ClusterRoleBindingList) ProtoMessage() {}
 func (*ClusterRoleBindingList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{3}
 }
+
 func (m *ClusterRoleBindingList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ClusterRoleBindingList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -130,12 +149,15 @@ func (m *ClusterRoleBindingList) XXX_Marshal(b []byte, deterministic bool) ([]by
 	}
 	return b[:n], nil
 }
+
 func (m *ClusterRoleBindingList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ClusterRoleBindingList.Merge(m, src)
 }
+
 func (m *ClusterRoleBindingList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ClusterRoleBindingList) XXX_DiscardUnknown() {
 	xxx_messageInfo_ClusterRoleBindingList.DiscardUnknown(m)
 }
@@ -147,9 +169,11 @@ func (*ClusterRoleList) ProtoMessage() {}
 func (*ClusterRoleList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{4}
 }
+
 func (m *ClusterRoleList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ClusterRoleList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -158,12 +182,15 @@ func (m *ClusterRoleList) XXX_Marshal(b []byte, deterministic bool) ([]byte, err
 	}
 	return b[:n], nil
 }
+
 func (m *ClusterRoleList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ClusterRoleList.Merge(m, src)
 }
+
 func (m *ClusterRoleList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ClusterRoleList) XXX_DiscardUnknown() {
 	xxx_messageInfo_ClusterRoleList.DiscardUnknown(m)
 }
@@ -175,9 +202,11 @@ func (*GroupRestriction) ProtoMessage() {}
 func (*GroupRestriction) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{5}
 }
+
 func (m *GroupRestriction) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *GroupRestriction) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -186,12 +215,15 @@ func (m *GroupRestriction) XXX_Marshal(b []byte, deterministic bool) ([]byte, er
 	}
 	return b[:n], nil
 }
+
 func (m *GroupRestriction) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_GroupRestriction.Merge(m, src)
 }
+
 func (m *GroupRestriction) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *GroupRestriction) XXX_DiscardUnknown() {
 	xxx_messageInfo_GroupRestriction.DiscardUnknown(m)
 }
@@ -203,9 +235,11 @@ func (*IsPersonalSubjectAccessReview) ProtoMessage() {}
 func (*IsPersonalSubjectAccessReview) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{6}
 }
+
 func (m *IsPersonalSubjectAccessReview) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *IsPersonalSubjectAccessReview) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -214,12 +248,15 @@ func (m *IsPersonalSubjectAccessReview) XXX_Marshal(b []byte, deterministic bool
 	}
 	return b[:n], nil
 }
+
 func (m *IsPersonalSubjectAccessReview) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_IsPersonalSubjectAccessReview.Merge(m, src)
 }
+
 func (m *IsPersonalSubjectAccessReview) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *IsPersonalSubjectAccessReview) XXX_DiscardUnknown() {
 	xxx_messageInfo_IsPersonalSubjectAccessReview.DiscardUnknown(m)
 }
@@ -231,9 +268,11 @@ func (*LocalResourceAccessReview) ProtoMessage() {}
 func (*LocalResourceAccessReview) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{7}
 }
+
 func (m *LocalResourceAccessReview) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *LocalResourceAccessReview) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -242,12 +281,15 @@ func (m *LocalResourceAccessReview) XXX_Marshal(b []byte, deterministic bool) ([
 	}
 	return b[:n], nil
 }
+
 func (m *LocalResourceAccessReview) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_LocalResourceAccessReview.Merge(m, src)
 }
+
 func (m *LocalResourceAccessReview) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *LocalResourceAccessReview) XXX_DiscardUnknown() {
 	xxx_messageInfo_LocalResourceAccessReview.DiscardUnknown(m)
 }
@@ -259,9 +301,11 @@ func (*LocalSubjectAccessReview) ProtoMessage() {}
 func (*LocalSubjectAccessReview) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{8}
 }
+
 func (m *LocalSubjectAccessReview) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *LocalSubjectAccessReview) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -270,12 +314,15 @@ func (m *LocalSubjectAccessReview) XXX_Marshal(b []byte, deterministic bool) ([]
 	}
 	return b[:n], nil
 }
+
 func (m *LocalSubjectAccessReview) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_LocalSubjectAccessReview.Merge(m, src)
 }
+
 func (m *LocalSubjectAccessReview) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *LocalSubjectAccessReview) XXX_DiscardUnknown() {
 	xxx_messageInfo_LocalSubjectAccessReview.DiscardUnknown(m)
 }
@@ -287,9 +334,11 @@ func (*NamedClusterRole) ProtoMessage() {}
 func (*NamedClusterRole) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{9}
 }
+
 func (m *NamedClusterRole) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *NamedClusterRole) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -298,12 +347,15 @@ func (m *NamedClusterRole) XXX_Marshal(b []byte, deterministic bool) ([]byte, er
 	}
 	return b[:n], nil
 }
+
 func (m *NamedClusterRole) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_NamedClusterRole.Merge(m, src)
 }
+
 func (m *NamedClusterRole) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *NamedClusterRole) XXX_DiscardUnknown() {
 	xxx_messageInfo_NamedClusterRole.DiscardUnknown(m)
 }
@@ -315,9 +367,11 @@ func (*NamedClusterRoleBinding) ProtoMessage() {}
 func (*NamedClusterRoleBinding) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{10}
 }
+
 func (m *NamedClusterRoleBinding) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *NamedClusterRoleBinding) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -326,12 +380,15 @@ func (m *NamedClusterRoleBinding) XXX_Marshal(b []byte, deterministic bool) ([]b
 	}
 	return b[:n], nil
 }
+
 func (m *NamedClusterRoleBinding) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_NamedClusterRoleBinding.Merge(m, src)
 }
+
 func (m *NamedClusterRoleBinding) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *NamedClusterRoleBinding) XXX_DiscardUnknown() {
 	xxx_messageInfo_NamedClusterRoleBinding.DiscardUnknown(m)
 }
@@ -343,9 +400,11 @@ func (*NamedRole) ProtoMessage() {}
 func (*NamedRole) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{11}
 }
+
 func (m *NamedRole) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *NamedRole) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -354,12 +413,15 @@ func (m *NamedRole) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *NamedRole) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_NamedRole.Merge(m, src)
 }
+
 func (m *NamedRole) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *NamedRole) XXX_DiscardUnknown() {
 	xxx_messageInfo_NamedRole.DiscardUnknown(m)
 }
@@ -371,9 +433,11 @@ func (*NamedRoleBinding) ProtoMessage() {}
 func (*NamedRoleBinding) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{12}
 }
+
 func (m *NamedRoleBinding) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *NamedRoleBinding) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -382,12 +446,15 @@ func (m *NamedRoleBinding) XXX_Marshal(b []byte, deterministic bool) ([]byte, er
 	}
 	return b[:n], nil
 }
+
 func (m *NamedRoleBinding) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_NamedRoleBinding.Merge(m, src)
 }
+
 func (m *NamedRoleBinding) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *NamedRoleBinding) XXX_DiscardUnknown() {
 	xxx_messageInfo_NamedRoleBinding.DiscardUnknown(m)
 }
@@ -399,9 +466,11 @@ func (*OptionalNames) ProtoMessage() {}
 func (*OptionalNames) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{13}
 }
+
 func (m *OptionalNames) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *OptionalNames) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -410,12 +479,15 @@ func (m *OptionalNames) XXX_Marshal(b []byte, deterministic bool) ([]byte, error
 	}
 	return b[:n], nil
 }
+
 func (m *OptionalNames) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_OptionalNames.Merge(m, src)
 }
+
 func (m *OptionalNames) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *OptionalNames) XXX_DiscardUnknown() {
 	xxx_messageInfo_OptionalNames.DiscardUnknown(m)
 }
@@ -427,9 +499,11 @@ func (*OptionalScopes) ProtoMessage() {}
 func (*OptionalScopes) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{14}
 }
+
 func (m *OptionalScopes) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *OptionalScopes) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -438,12 +512,15 @@ func (m *OptionalScopes) XXX_Marshal(b []byte, deterministic bool) ([]byte, erro
 	}
 	return b[:n], nil
 }
+
 func (m *OptionalScopes) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_OptionalScopes.Merge(m, src)
 }
+
 func (m *OptionalScopes) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *OptionalScopes) XXX_DiscardUnknown() {
 	xxx_messageInfo_OptionalScopes.DiscardUnknown(m)
 }
@@ -455,9 +532,11 @@ func (*PolicyRule) ProtoMessage() {}
 func (*PolicyRule) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{15}
 }
+
 func (m *PolicyRule) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *PolicyRule) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -466,12 +545,15 @@ func (m *PolicyRule) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *PolicyRule) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_PolicyRule.Merge(m, src)
 }
+
 func (m *PolicyRule) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *PolicyRule) XXX_DiscardUnknown() {
 	xxx_messageInfo_PolicyRule.DiscardUnknown(m)
 }
@@ -483,9 +565,11 @@ func (*ResourceAccessReview) ProtoMessage() {}
 func (*ResourceAccessReview) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{16}
 }
+
 func (m *ResourceAccessReview) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ResourceAccessReview) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -494,12 +578,15 @@ func (m *ResourceAccessReview) XXX_Marshal(b []byte, deterministic bool) ([]byte
 	}
 	return b[:n], nil
 }
+
 func (m *ResourceAccessReview) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ResourceAccessReview.Merge(m, src)
 }
+
 func (m *ResourceAccessReview) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ResourceAccessReview) XXX_DiscardUnknown() {
 	xxx_messageInfo_ResourceAccessReview.DiscardUnknown(m)
 }
@@ -511,9 +598,11 @@ func (*ResourceAccessReviewResponse) ProtoMessage() {}
 func (*ResourceAccessReviewResponse) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{17}
 }
+
 func (m *ResourceAccessReviewResponse) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ResourceAccessReviewResponse) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -522,12 +611,15 @@ func (m *ResourceAccessReviewResponse) XXX_Marshal(b []byte, deterministic bool)
 	}
 	return b[:n], nil
 }
+
 func (m *ResourceAccessReviewResponse) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ResourceAccessReviewResponse.Merge(m, src)
 }
+
 func (m *ResourceAccessReviewResponse) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ResourceAccessReviewResponse) XXX_DiscardUnknown() {
 	xxx_messageInfo_ResourceAccessReviewResponse.DiscardUnknown(m)
 }
@@ -539,9 +631,11 @@ func (*Role) ProtoMessage() {}
 func (*Role) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{18}
 }
+
 func (m *Role) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *Role) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -550,12 +644,15 @@ func (m *Role) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *Role) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Role.Merge(m, src)
 }
+
 func (m *Role) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *Role) XXX_DiscardUnknown() {
 	xxx_messageInfo_Role.DiscardUnknown(m)
 }
@@ -567,9 +664,11 @@ func (*RoleBinding) ProtoMessage() {}
 func (*RoleBinding) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{19}
 }
+
 func (m *RoleBinding) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *RoleBinding) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -578,12 +677,15 @@ func (m *RoleBinding) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) 
 	}
 	return b[:n], nil
 }
+
 func (m *RoleBinding) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_RoleBinding.Merge(m, src)
 }
+
 func (m *RoleBinding) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *RoleBinding) XXX_DiscardUnknown() {
 	xxx_messageInfo_RoleBinding.DiscardUnknown(m)
 }
@@ -595,9 +697,11 @@ func (*RoleBindingList) ProtoMessage() {}
 func (*RoleBindingList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{20}
 }
+
 func (m *RoleBindingList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *RoleBindingList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -606,12 +710,15 @@ func (m *RoleBindingList) XXX_Marshal(b []byte, deterministic bool) ([]byte, err
 	}
 	return b[:n], nil
 }
+
 func (m *RoleBindingList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_RoleBindingList.Merge(m, src)
 }
+
 func (m *RoleBindingList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *RoleBindingList) XXX_DiscardUnknown() {
 	xxx_messageInfo_RoleBindingList.DiscardUnknown(m)
 }
@@ -623,9 +730,11 @@ func (*RoleBindingRestriction) ProtoMessage() {}
 func (*RoleBindingRestriction) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{21}
 }
+
 func (m *RoleBindingRestriction) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *RoleBindingRestriction) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -634,12 +743,15 @@ func (m *RoleBindingRestriction) XXX_Marshal(b []byte, deterministic bool) ([]by
 	}
 	return b[:n], nil
 }
+
 func (m *RoleBindingRestriction) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_RoleBindingRestriction.Merge(m, src)
 }
+
 func (m *RoleBindingRestriction) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *RoleBindingRestriction) XXX_DiscardUnknown() {
 	xxx_messageInfo_RoleBindingRestriction.DiscardUnknown(m)
 }
@@ -651,9 +763,11 @@ func (*RoleBindingRestrictionList) ProtoMessage() {}
 func (*RoleBindingRestrictionList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{22}
 }
+
 func (m *RoleBindingRestrictionList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *RoleBindingRestrictionList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -662,12 +776,15 @@ func (m *RoleBindingRestrictionList) XXX_Marshal(b []byte, deterministic bool) (
 	}
 	return b[:n], nil
 }
+
 func (m *RoleBindingRestrictionList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_RoleBindingRestrictionList.Merge(m, src)
 }
+
 func (m *RoleBindingRestrictionList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *RoleBindingRestrictionList) XXX_DiscardUnknown() {
 	xxx_messageInfo_RoleBindingRestrictionList.DiscardUnknown(m)
 }
@@ -679,9 +796,11 @@ func (*RoleBindingRestrictionSpec) ProtoMessage() {}
 func (*RoleBindingRestrictionSpec) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{23}
 }
+
 func (m *RoleBindingRestrictionSpec) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *RoleBindingRestrictionSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -690,12 +809,15 @@ func (m *RoleBindingRestrictionSpec) XXX_Marshal(b []byte, deterministic bool) (
 	}
 	return b[:n], nil
 }
+
 func (m *RoleBindingRestrictionSpec) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_RoleBindingRestrictionSpec.Merge(m, src)
 }
+
 func (m *RoleBindingRestrictionSpec) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *RoleBindingRestrictionSpec) XXX_DiscardUnknown() {
 	xxx_messageInfo_RoleBindingRestrictionSpec.DiscardUnknown(m)
 }
@@ -707,9 +829,11 @@ func (*RoleList) ProtoMessage() {}
 func (*RoleList) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{24}
 }
+
 func (m *RoleList) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *RoleList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -718,12 +842,15 @@ func (m *RoleList) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	}
 	return b[:n], nil
 }
+
 func (m *RoleList) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_RoleList.Merge(m, src)
 }
+
 func (m *RoleList) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *RoleList) XXX_DiscardUnknown() {
 	xxx_messageInfo_RoleList.DiscardUnknown(m)
 }
@@ -735,9 +862,11 @@ func (*SelfSubjectRulesReview) ProtoMessage() {}
 func (*SelfSubjectRulesReview) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{25}
 }
+
 func (m *SelfSubjectRulesReview) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *SelfSubjectRulesReview) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -746,12 +875,15 @@ func (m *SelfSubjectRulesReview) XXX_Marshal(b []byte, deterministic bool) ([]by
 	}
 	return b[:n], nil
 }
+
 func (m *SelfSubjectRulesReview) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_SelfSubjectRulesReview.Merge(m, src)
 }
+
 func (m *SelfSubjectRulesReview) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *SelfSubjectRulesReview) XXX_DiscardUnknown() {
 	xxx_messageInfo_SelfSubjectRulesReview.DiscardUnknown(m)
 }
@@ -763,9 +895,11 @@ func (*SelfSubjectRulesReviewSpec) ProtoMessage() {}
 func (*SelfSubjectRulesReviewSpec) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{26}
 }
+
 func (m *SelfSubjectRulesReviewSpec) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *SelfSubjectRulesReviewSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -774,12 +908,15 @@ func (m *SelfSubjectRulesReviewSpec) XXX_Marshal(b []byte, deterministic bool) (
 	}
 	return b[:n], nil
 }
+
 func (m *SelfSubjectRulesReviewSpec) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_SelfSubjectRulesReviewSpec.Merge(m, src)
 }
+
 func (m *SelfSubjectRulesReviewSpec) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *SelfSubjectRulesReviewSpec) XXX_DiscardUnknown() {
 	xxx_messageInfo_SelfSubjectRulesReviewSpec.DiscardUnknown(m)
 }
@@ -791,9 +928,11 @@ func (*ServiceAccountReference) ProtoMessage() {}
 func (*ServiceAccountReference) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{27}
 }
+
 func (m *ServiceAccountReference) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ServiceAccountReference) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -802,12 +941,15 @@ func (m *ServiceAccountReference) XXX_Marshal(b []byte, deterministic bool) ([]b
 	}
 	return b[:n], nil
 }
+
 func (m *ServiceAccountReference) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ServiceAccountReference.Merge(m, src)
 }
+
 func (m *ServiceAccountReference) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ServiceAccountReference) XXX_DiscardUnknown() {
 	xxx_messageInfo_ServiceAccountReference.DiscardUnknown(m)
 }
@@ -819,9 +961,11 @@ func (*ServiceAccountRestriction) ProtoMessage() {}
 func (*ServiceAccountRestriction) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{28}
 }
+
 func (m *ServiceAccountRestriction) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *ServiceAccountRestriction) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -830,12 +974,15 @@ func (m *ServiceAccountRestriction) XXX_Marshal(b []byte, deterministic bool) ([
 	}
 	return b[:n], nil
 }
+
 func (m *ServiceAccountRestriction) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ServiceAccountRestriction.Merge(m, src)
 }
+
 func (m *ServiceAccountRestriction) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *ServiceAccountRestriction) XXX_DiscardUnknown() {
 	xxx_messageInfo_ServiceAccountRestriction.DiscardUnknown(m)
 }
@@ -847,9 +994,11 @@ func (*SubjectAccessReview) ProtoMessage() {}
 func (*SubjectAccessReview) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{29}
 }
+
 func (m *SubjectAccessReview) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *SubjectAccessReview) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -858,12 +1007,15 @@ func (m *SubjectAccessReview) XXX_Marshal(b []byte, deterministic bool) ([]byte,
 	}
 	return b[:n], nil
 }
+
 func (m *SubjectAccessReview) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_SubjectAccessReview.Merge(m, src)
 }
+
 func (m *SubjectAccessReview) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *SubjectAccessReview) XXX_DiscardUnknown() {
 	xxx_messageInfo_SubjectAccessReview.DiscardUnknown(m)
 }
@@ -875,9 +1027,11 @@ func (*SubjectAccessReviewResponse) ProtoMessage() {}
 func (*SubjectAccessReviewResponse) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{30}
 }
+
 func (m *SubjectAccessReviewResponse) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *SubjectAccessReviewResponse) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -886,12 +1040,15 @@ func (m *SubjectAccessReviewResponse) XXX_Marshal(b []byte, deterministic bool) 
 	}
 	return b[:n], nil
 }
+
 func (m *SubjectAccessReviewResponse) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_SubjectAccessReviewResponse.Merge(m, src)
 }
+
 func (m *SubjectAccessReviewResponse) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *SubjectAccessReviewResponse) XXX_DiscardUnknown() {
 	xxx_messageInfo_SubjectAccessReviewResponse.DiscardUnknown(m)
 }
@@ -903,9 +1060,11 @@ func (*SubjectRulesReview) ProtoMessage() {}
 func (*SubjectRulesReview) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{31}
 }
+
 func (m *SubjectRulesReview) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *SubjectRulesReview) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -914,12 +1073,15 @@ func (m *SubjectRulesReview) XXX_Marshal(b []byte, deterministic bool) ([]byte, 
 	}
 	return b[:n], nil
 }
+
 func (m *SubjectRulesReview) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_SubjectRulesReview.Merge(m, src)
 }
+
 func (m *SubjectRulesReview) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *SubjectRulesReview) XXX_DiscardUnknown() {
 	xxx_messageInfo_SubjectRulesReview.DiscardUnknown(m)
 }
@@ -931,9 +1093,11 @@ func (*SubjectRulesReviewSpec) ProtoMessage() {}
 func (*SubjectRulesReviewSpec) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{32}
 }
+
 func (m *SubjectRulesReviewSpec) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *SubjectRulesReviewSpec) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -942,12 +1106,15 @@ func (m *SubjectRulesReviewSpec) XXX_Marshal(b []byte, deterministic bool) ([]by
 	}
 	return b[:n], nil
 }
+
 func (m *SubjectRulesReviewSpec) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_SubjectRulesReviewSpec.Merge(m, src)
 }
+
 func (m *SubjectRulesReviewSpec) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *SubjectRulesReviewSpec) XXX_DiscardUnknown() {
 	xxx_messageInfo_SubjectRulesReviewSpec.DiscardUnknown(m)
 }
@@ -959,9 +1126,11 @@ func (*SubjectRulesReviewStatus) ProtoMessage() {}
 func (*SubjectRulesReviewStatus) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{33}
 }
+
 func (m *SubjectRulesReviewStatus) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *SubjectRulesReviewStatus) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -970,12 +1139,15 @@ func (m *SubjectRulesReviewStatus) XXX_Marshal(b []byte, deterministic bool) ([]
 	}
 	return b[:n], nil
 }
+
 func (m *SubjectRulesReviewStatus) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_SubjectRulesReviewStatus.Merge(m, src)
 }
+
 func (m *SubjectRulesReviewStatus) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *SubjectRulesReviewStatus) XXX_DiscardUnknown() {
 	xxx_messageInfo_SubjectRulesReviewStatus.DiscardUnknown(m)
 }
@@ -987,9 +1159,11 @@ func (*UserRestriction) ProtoMessage() {}
 func (*UserRestriction) Descriptor() ([]byte, []int) {
 	return fileDescriptor_39b89822f939ca46, []int{34}
 }
+
 func (m *UserRestriction) XXX_Unmarshal(b []byte) error {
 	return m.Unmarshal(b)
 }
+
 func (m *UserRestriction) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	b = b[:cap(b)]
 	n, err := m.MarshalToSizedBuffer(b)
@@ -998,12 +1172,15 @@ func (m *UserRestriction) XXX_Marshal(b []byte, deterministic bool) ([]byte, err
 	}
 	return b[:n], nil
 }
+
 func (m *UserRestriction) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_UserRestriction.Merge(m, src)
 }
+
 func (m *UserRestriction) XXX_Size() int {
 	return m.Size()
 }
+
 func (m *UserRestriction) XXX_DiscardUnknown() {
 	xxx_messageInfo_UserRestriction.DiscardUnknown(m)
 }
@@ -2852,6 +3029,7 @@ func encodeVarintGenerated(dAtA []byte, offset int, v uint64) int {
 	dAtA[offset] = uint8(v)
 	return base
 }
+
 func (m *Action) Size() (n int) {
 	if m == nil {
 		return 0
@@ -3492,14 +3670,17 @@ func (m *UserRestriction) Size() (n int) {
 func sovGenerated(x uint64) (n int) {
 	return (math_bits.Len64(x|1) + 6) / 7
 }
+
 func sozGenerated(x uint64) (n int) {
 	return sovGenerated(uint64((x << 1) ^ uint64((int64(x) >> 63))))
 }
+
 func (this *Action) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&Action{`,
+	s := strings.Join([]string{
+		`&Action{`,
 		`Namespace:` + fmt.Sprintf("%v", this.Namespace) + `,`,
 		`Verb:` + fmt.Sprintf("%v", this.Verb) + `,`,
 		`Group:` + fmt.Sprintf("%v", this.Group) + `,`,
@@ -3513,6 +3694,7 @@ func (this *Action) String() string {
 	}, "")
 	return s
 }
+
 func (this *ClusterRole) String() string {
 	if this == nil {
 		return "nil"
@@ -3522,7 +3704,8 @@ func (this *ClusterRole) String() string {
 		repeatedStringForRules += strings.Replace(strings.Replace(f.String(), "PolicyRule", "PolicyRule", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForRules += "}"
-	s := strings.Join([]string{`&ClusterRole{`,
+	s := strings.Join([]string{
+		`&ClusterRole{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Rules:` + repeatedStringForRules + `,`,
 		`AggregationRule:` + strings.Replace(fmt.Sprintf("%v", this.AggregationRule), "AggregationRule", "v11.AggregationRule", 1) + `,`,
@@ -3530,6 +3713,7 @@ func (this *ClusterRole) String() string {
 	}, "")
 	return s
 }
+
 func (this *ClusterRoleBinding) String() string {
 	if this == nil {
 		return "nil"
@@ -3539,7 +3723,8 @@ func (this *ClusterRoleBinding) String() string {
 		repeatedStringForSubjects += fmt.Sprintf("%v", f) + ","
 	}
 	repeatedStringForSubjects += "}"
-	s := strings.Join([]string{`&ClusterRoleBinding{`,
+	s := strings.Join([]string{
+		`&ClusterRoleBinding{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`UserNames:` + strings.Replace(fmt.Sprintf("%v", this.UserNames), "OptionalNames", "OptionalNames", 1) + `,`,
 		`GroupNames:` + strings.Replace(fmt.Sprintf("%v", this.GroupNames), "OptionalNames", "OptionalNames", 1) + `,`,
@@ -3549,6 +3734,7 @@ func (this *ClusterRoleBinding) String() string {
 	}, "")
 	return s
 }
+
 func (this *ClusterRoleBindingList) String() string {
 	if this == nil {
 		return "nil"
@@ -3558,13 +3744,15 @@ func (this *ClusterRoleBindingList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "ClusterRoleBinding", "ClusterRoleBinding", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&ClusterRoleBindingList{`,
+	s := strings.Join([]string{
+		`&ClusterRoleBindingList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *ClusterRoleList) String() string {
 	if this == nil {
 		return "nil"
@@ -3574,13 +3762,15 @@ func (this *ClusterRoleList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "ClusterRole", "ClusterRole", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&ClusterRoleList{`,
+	s := strings.Join([]string{
+		`&ClusterRoleList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *GroupRestriction) String() string {
 	if this == nil {
 		return "nil"
@@ -3590,37 +3780,44 @@ func (this *GroupRestriction) String() string {
 		repeatedStringForSelectors += fmt.Sprintf("%v", f) + ","
 	}
 	repeatedStringForSelectors += "}"
-	s := strings.Join([]string{`&GroupRestriction{`,
+	s := strings.Join([]string{
+		`&GroupRestriction{`,
 		`Groups:` + fmt.Sprintf("%v", this.Groups) + `,`,
 		`Selectors:` + repeatedStringForSelectors + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *IsPersonalSubjectAccessReview) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&IsPersonalSubjectAccessReview{`,
+	s := strings.Join([]string{
+		`&IsPersonalSubjectAccessReview{`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *LocalResourceAccessReview) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&LocalResourceAccessReview{`,
+	s := strings.Join([]string{
+		`&LocalResourceAccessReview{`,
 		`Action:` + strings.Replace(strings.Replace(this.Action.String(), "Action", "Action", 1), `&`, ``, 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *LocalSubjectAccessReview) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&LocalSubjectAccessReview{`,
+	s := strings.Join([]string{
+		`&LocalSubjectAccessReview{`,
 		`Action:` + strings.Replace(strings.Replace(this.Action.String(), "Action", "Action", 1), `&`, ``, 1) + `,`,
 		`User:` + fmt.Sprintf("%v", this.User) + `,`,
 		`GroupsSlice:` + fmt.Sprintf("%v", this.GroupsSlice) + `,`,
@@ -3629,55 +3826,65 @@ func (this *LocalSubjectAccessReview) String() string {
 	}, "")
 	return s
 }
+
 func (this *NamedClusterRole) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&NamedClusterRole{`,
+	s := strings.Join([]string{
+		`&NamedClusterRole{`,
 		`Name:` + fmt.Sprintf("%v", this.Name) + `,`,
 		`Role:` + strings.Replace(strings.Replace(this.Role.String(), "ClusterRole", "ClusterRole", 1), `&`, ``, 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *NamedClusterRoleBinding) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&NamedClusterRoleBinding{`,
+	s := strings.Join([]string{
+		`&NamedClusterRoleBinding{`,
 		`Name:` + fmt.Sprintf("%v", this.Name) + `,`,
 		`RoleBinding:` + strings.Replace(strings.Replace(this.RoleBinding.String(), "ClusterRoleBinding", "ClusterRoleBinding", 1), `&`, ``, 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *NamedRole) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&NamedRole{`,
+	s := strings.Join([]string{
+		`&NamedRole{`,
 		`Name:` + fmt.Sprintf("%v", this.Name) + `,`,
 		`Role:` + strings.Replace(strings.Replace(this.Role.String(), "Role", "Role", 1), `&`, ``, 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *NamedRoleBinding) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&NamedRoleBinding{`,
+	s := strings.Join([]string{
+		`&NamedRoleBinding{`,
 		`Name:` + fmt.Sprintf("%v", this.Name) + `,`,
 		`RoleBinding:` + strings.Replace(strings.Replace(this.RoleBinding.String(), "RoleBinding", "RoleBinding", 1), `&`, ``, 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *PolicyRule) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&PolicyRule{`,
+	s := strings.Join([]string{
+		`&PolicyRule{`,
 		`Verbs:` + fmt.Sprintf("%v", this.Verbs) + `,`,
 		`AttributeRestrictions:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.AttributeRestrictions), "RawExtension", "runtime.RawExtension", 1), `&`, ``, 1) + `,`,
 		`APIGroups:` + fmt.Sprintf("%v", this.APIGroups) + `,`,
@@ -3688,21 +3895,25 @@ func (this *PolicyRule) String() string {
 	}, "")
 	return s
 }
+
 func (this *ResourceAccessReview) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ResourceAccessReview{`,
+	s := strings.Join([]string{
+		`&ResourceAccessReview{`,
 		`Action:` + strings.Replace(strings.Replace(this.Action.String(), "Action", "Action", 1), `&`, ``, 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *ResourceAccessReviewResponse) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ResourceAccessReviewResponse{`,
+	s := strings.Join([]string{
+		`&ResourceAccessReviewResponse{`,
 		`Namespace:` + fmt.Sprintf("%v", this.Namespace) + `,`,
 		`UsersSlice:` + fmt.Sprintf("%v", this.UsersSlice) + `,`,
 		`GroupsSlice:` + fmt.Sprintf("%v", this.GroupsSlice) + `,`,
@@ -3711,6 +3922,7 @@ func (this *ResourceAccessReviewResponse) String() string {
 	}, "")
 	return s
 }
+
 func (this *Role) String() string {
 	if this == nil {
 		return "nil"
@@ -3720,13 +3932,15 @@ func (this *Role) String() string {
 		repeatedStringForRules += strings.Replace(strings.Replace(f.String(), "PolicyRule", "PolicyRule", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForRules += "}"
-	s := strings.Join([]string{`&Role{`,
+	s := strings.Join([]string{
+		`&Role{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Rules:` + repeatedStringForRules + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *RoleBinding) String() string {
 	if this == nil {
 		return "nil"
@@ -3736,7 +3950,8 @@ func (this *RoleBinding) String() string {
 		repeatedStringForSubjects += fmt.Sprintf("%v", f) + ","
 	}
 	repeatedStringForSubjects += "}"
-	s := strings.Join([]string{`&RoleBinding{`,
+	s := strings.Join([]string{
+		`&RoleBinding{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`UserNames:` + strings.Replace(fmt.Sprintf("%v", this.UserNames), "OptionalNames", "OptionalNames", 1) + `,`,
 		`GroupNames:` + strings.Replace(fmt.Sprintf("%v", this.GroupNames), "OptionalNames", "OptionalNames", 1) + `,`,
@@ -3746,6 +3961,7 @@ func (this *RoleBinding) String() string {
 	}, "")
 	return s
 }
+
 func (this *RoleBindingList) String() string {
 	if this == nil {
 		return "nil"
@@ -3755,24 +3971,28 @@ func (this *RoleBindingList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "RoleBinding", "RoleBinding", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&RoleBindingList{`,
+	s := strings.Join([]string{
+		`&RoleBindingList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *RoleBindingRestriction) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&RoleBindingRestriction{`,
+	s := strings.Join([]string{
+		`&RoleBindingRestriction{`,
 		`ObjectMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ObjectMeta), "ObjectMeta", "v1.ObjectMeta", 1), `&`, ``, 1) + `,`,
 		`Spec:` + strings.Replace(strings.Replace(this.Spec.String(), "RoleBindingRestrictionSpec", "RoleBindingRestrictionSpec", 1), `&`, ``, 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *RoleBindingRestrictionList) String() string {
 	if this == nil {
 		return "nil"
@@ -3782,18 +4002,21 @@ func (this *RoleBindingRestrictionList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "RoleBindingRestriction", "RoleBindingRestriction", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&RoleBindingRestrictionList{`,
+	s := strings.Join([]string{
+		`&RoleBindingRestrictionList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *RoleBindingRestrictionSpec) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&RoleBindingRestrictionSpec{`,
+	s := strings.Join([]string{
+		`&RoleBindingRestrictionSpec{`,
 		`UserRestriction:` + strings.Replace(this.UserRestriction.String(), "UserRestriction", "UserRestriction", 1) + `,`,
 		`GroupRestriction:` + strings.Replace(this.GroupRestriction.String(), "GroupRestriction", "GroupRestriction", 1) + `,`,
 		`ServiceAccountRestriction:` + strings.Replace(this.ServiceAccountRestriction.String(), "ServiceAccountRestriction", "ServiceAccountRestriction", 1) + `,`,
@@ -3801,6 +4024,7 @@ func (this *RoleBindingRestrictionSpec) String() string {
 	}, "")
 	return s
 }
+
 func (this *RoleList) String() string {
 	if this == nil {
 		return "nil"
@@ -3810,45 +4034,53 @@ func (this *RoleList) String() string {
 		repeatedStringForItems += strings.Replace(strings.Replace(f.String(), "Role", "Role", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForItems += "}"
-	s := strings.Join([]string{`&RoleList{`,
+	s := strings.Join([]string{
+		`&RoleList{`,
 		`ListMeta:` + strings.Replace(strings.Replace(fmt.Sprintf("%v", this.ListMeta), "ListMeta", "v1.ListMeta", 1), `&`, ``, 1) + `,`,
 		`Items:` + repeatedStringForItems + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *SelfSubjectRulesReview) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&SelfSubjectRulesReview{`,
+	s := strings.Join([]string{
+		`&SelfSubjectRulesReview{`,
 		`Spec:` + strings.Replace(strings.Replace(this.Spec.String(), "SelfSubjectRulesReviewSpec", "SelfSubjectRulesReviewSpec", 1), `&`, ``, 1) + `,`,
 		`Status:` + strings.Replace(strings.Replace(this.Status.String(), "SubjectRulesReviewStatus", "SubjectRulesReviewStatus", 1), `&`, ``, 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *SelfSubjectRulesReviewSpec) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&SelfSubjectRulesReviewSpec{`,
+	s := strings.Join([]string{
+		`&SelfSubjectRulesReviewSpec{`,
 		`Scopes:` + strings.Replace(fmt.Sprintf("%v", this.Scopes), "OptionalScopes", "OptionalScopes", 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *ServiceAccountReference) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&ServiceAccountReference{`,
+	s := strings.Join([]string{
+		`&ServiceAccountReference{`,
 		`Name:` + fmt.Sprintf("%v", this.Name) + `,`,
 		`Namespace:` + fmt.Sprintf("%v", this.Namespace) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *ServiceAccountRestriction) String() string {
 	if this == nil {
 		return "nil"
@@ -3858,18 +4090,21 @@ func (this *ServiceAccountRestriction) String() string {
 		repeatedStringForServiceAccounts += strings.Replace(strings.Replace(f.String(), "ServiceAccountReference", "ServiceAccountReference", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForServiceAccounts += "}"
-	s := strings.Join([]string{`&ServiceAccountRestriction{`,
+	s := strings.Join([]string{
+		`&ServiceAccountRestriction{`,
 		`ServiceAccounts:` + repeatedStringForServiceAccounts + `,`,
 		`Namespaces:` + fmt.Sprintf("%v", this.Namespaces) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *SubjectAccessReview) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&SubjectAccessReview{`,
+	s := strings.Join([]string{
+		`&SubjectAccessReview{`,
 		`Action:` + strings.Replace(strings.Replace(this.Action.String(), "Action", "Action", 1), `&`, ``, 1) + `,`,
 		`User:` + fmt.Sprintf("%v", this.User) + `,`,
 		`GroupsSlice:` + fmt.Sprintf("%v", this.GroupsSlice) + `,`,
@@ -3878,11 +4113,13 @@ func (this *SubjectAccessReview) String() string {
 	}, "")
 	return s
 }
+
 func (this *SubjectAccessReviewResponse) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&SubjectAccessReviewResponse{`,
+	s := strings.Join([]string{
+		`&SubjectAccessReviewResponse{`,
 		`Namespace:` + fmt.Sprintf("%v", this.Namespace) + `,`,
 		`Allowed:` + fmt.Sprintf("%v", this.Allowed) + `,`,
 		`Reason:` + fmt.Sprintf("%v", this.Reason) + `,`,
@@ -3891,22 +4128,26 @@ func (this *SubjectAccessReviewResponse) String() string {
 	}, "")
 	return s
 }
+
 func (this *SubjectRulesReview) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&SubjectRulesReview{`,
+	s := strings.Join([]string{
+		`&SubjectRulesReview{`,
 		`Spec:` + strings.Replace(strings.Replace(this.Spec.String(), "SubjectRulesReviewSpec", "SubjectRulesReviewSpec", 1), `&`, ``, 1) + `,`,
 		`Status:` + strings.Replace(strings.Replace(this.Status.String(), "SubjectRulesReviewStatus", "SubjectRulesReviewStatus", 1), `&`, ``, 1) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *SubjectRulesReviewSpec) String() string {
 	if this == nil {
 		return "nil"
 	}
-	s := strings.Join([]string{`&SubjectRulesReviewSpec{`,
+	s := strings.Join([]string{
+		`&SubjectRulesReviewSpec{`,
 		`User:` + fmt.Sprintf("%v", this.User) + `,`,
 		`Groups:` + fmt.Sprintf("%v", this.Groups) + `,`,
 		`Scopes:` + strings.Replace(fmt.Sprintf("%v", this.Scopes), "OptionalScopes", "OptionalScopes", 1) + `,`,
@@ -3914,6 +4155,7 @@ func (this *SubjectRulesReviewSpec) String() string {
 	}, "")
 	return s
 }
+
 func (this *SubjectRulesReviewStatus) String() string {
 	if this == nil {
 		return "nil"
@@ -3923,13 +4165,15 @@ func (this *SubjectRulesReviewStatus) String() string {
 		repeatedStringForRules += strings.Replace(strings.Replace(f.String(), "PolicyRule", "PolicyRule", 1), `&`, ``, 1) + ","
 	}
 	repeatedStringForRules += "}"
-	s := strings.Join([]string{`&SubjectRulesReviewStatus{`,
+	s := strings.Join([]string{
+		`&SubjectRulesReviewStatus{`,
 		`Rules:` + repeatedStringForRules + `,`,
 		`EvaluationError:` + fmt.Sprintf("%v", this.EvaluationError) + `,`,
 		`}`,
 	}, "")
 	return s
 }
+
 func (this *UserRestriction) String() string {
 	if this == nil {
 		return "nil"
@@ -3939,7 +4183,8 @@ func (this *UserRestriction) String() string {
 		repeatedStringForSelectors += fmt.Sprintf("%v", f) + ","
 	}
 	repeatedStringForSelectors += "}"
-	s := strings.Join([]string{`&UserRestriction{`,
+	s := strings.Join([]string{
+		`&UserRestriction{`,
 		`Users:` + fmt.Sprintf("%v", this.Users) + `,`,
 		`Groups:` + fmt.Sprintf("%v", this.Groups) + `,`,
 		`Selectors:` + repeatedStringForSelectors + `,`,
@@ -3947,6 +4192,7 @@ func (this *UserRestriction) String() string {
 	}, "")
 	return s
 }
+
 func valueToStringGenerated(v interface{}) string {
 	rv := reflect.ValueOf(v)
 	if rv.IsNil() {
@@ -3955,6 +4201,7 @@ func valueToStringGenerated(v interface{}) string {
 	pv := reflect.Indirect(rv).Interface()
 	return fmt.Sprintf("*%v", pv)
 }
+
 func (m *Action) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -4285,6 +4532,7 @@ func (m *Action) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ClusterRole) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -4441,6 +4689,7 @@ func (m *ClusterRole) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ClusterRoleBinding) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -4666,6 +4915,7 @@ func (m *ClusterRoleBinding) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ClusterRoleBindingList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -4786,6 +5036,7 @@ func (m *ClusterRoleBindingList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ClusterRoleList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -4906,6 +5157,7 @@ func (m *ClusterRoleList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *GroupRestriction) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -5025,6 +5277,7 @@ func (m *GroupRestriction) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *IsPersonalSubjectAccessReview) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -5078,6 +5331,7 @@ func (m *IsPersonalSubjectAccessReview) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *LocalResourceAccessReview) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -5164,6 +5418,7 @@ func (m *LocalResourceAccessReview) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *LocalSubjectAccessReview) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -5350,6 +5605,7 @@ func (m *LocalSubjectAccessReview) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *NamedClusterRole) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -5468,6 +5724,7 @@ func (m *NamedClusterRole) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *NamedClusterRoleBinding) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -5586,6 +5843,7 @@ func (m *NamedClusterRoleBinding) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *NamedRole) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -5704,6 +5962,7 @@ func (m *NamedRole) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *NamedRoleBinding) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -5822,6 +6081,7 @@ func (m *NamedRoleBinding) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *OptionalNames) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -5907,6 +6167,7 @@ func (m *OptionalNames) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *OptionalScopes) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -5992,6 +6253,7 @@ func (m *OptionalScopes) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *PolicyRule) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -6238,6 +6500,7 @@ func (m *PolicyRule) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ResourceAccessReview) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -6324,6 +6587,7 @@ func (m *ResourceAccessReview) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ResourceAccessReviewResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -6505,6 +6769,7 @@ func (m *ResourceAccessReviewResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *Role) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -6625,6 +6890,7 @@ func (m *Role) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *RoleBinding) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -6850,6 +7116,7 @@ func (m *RoleBinding) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *RoleBindingList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -6970,6 +7237,7 @@ func (m *RoleBindingList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *RoleBindingRestriction) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -7089,6 +7357,7 @@ func (m *RoleBindingRestriction) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *RoleBindingRestrictionList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -7209,6 +7478,7 @@ func (m *RoleBindingRestrictionList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *RoleBindingRestrictionSpec) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -7370,6 +7640,7 @@ func (m *RoleBindingRestrictionSpec) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *RoleList) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -7490,6 +7761,7 @@ func (m *RoleList) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *SelfSubjectRulesReview) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -7609,6 +7881,7 @@ func (m *SelfSubjectRulesReview) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *SelfSubjectRulesReviewSpec) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -7698,6 +7971,7 @@ func (m *SelfSubjectRulesReviewSpec) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ServiceAccountReference) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -7815,6 +8089,7 @@ func (m *ServiceAccountReference) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ServiceAccountRestriction) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -7934,6 +8209,7 @@ func (m *ServiceAccountRestriction) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *SubjectAccessReview) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -8120,6 +8396,7 @@ func (m *SubjectAccessReview) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *SubjectAccessReviewResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -8289,6 +8566,7 @@ func (m *SubjectAccessReviewResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *SubjectRulesReview) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -8408,6 +8686,7 @@ func (m *SubjectRulesReview) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *SubjectRulesReviewSpec) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -8561,6 +8840,7 @@ func (m *SubjectRulesReviewSpec) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *SubjectRulesReviewStatus) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -8680,6 +8960,7 @@ func (m *SubjectRulesReviewStatus) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *UserRestriction) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -8831,6 +9112,7 @@ func (m *UserRestriction) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func skipGenerated(dAtA []byte) (n int, err error) {
 	l := len(dAtA)
 	iNdEx := 0

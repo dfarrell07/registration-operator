@@ -194,7 +194,7 @@ func writeTOC(w io.Writer, toc []Asset) error {
 		return err
 	}
 
-	var maxlen = 0
+	maxlen := 0
 	for i := range toc {
 		l := len(toc[i].Name)
 		if l > maxlen {

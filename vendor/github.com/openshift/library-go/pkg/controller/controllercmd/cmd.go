@@ -66,7 +66,6 @@ func NewControllerCommandConfig(componentName string, version version.Info, star
 // Deprecated: Use the NewCommandWithContext instead, this is here to be less disturbing for existing usages.
 func (c *ControllerCommandConfig) NewCommand() *cobra.Command {
 	return c.NewCommandWithContext(context.TODO())
-
 }
 
 // NewCommandWithContext returns a new command that a caller must set the Use and Descriptions on.  It wires default log, profiling,

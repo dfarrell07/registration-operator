@@ -18,7 +18,6 @@ import (
 func main() {
 	cfg := parseArgs()
 	err := bindata.Translate(cfg)
-
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "bindata: %v\n", err)
 		os.Exit(1)
@@ -104,5 +103,4 @@ func parseInput(path string) bindata.InputConfig {
 			Recursive: false,
 		}
 	}
-
 }

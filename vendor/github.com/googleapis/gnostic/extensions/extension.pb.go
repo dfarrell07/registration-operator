@@ -5,15 +5,18 @@ package openapiextension_v1
 
 import (
 	fmt "fmt"
+	math "math"
+
 	proto "github.com/golang/protobuf/proto"
 	any "github.com/golang/protobuf/ptypes/any"
-	math "math"
 )
 
 // Reference imports to suppress errors if they are not otherwise used.
-var _ = proto.Marshal
-var _ = fmt.Errorf
-var _ = math.Inf
+var (
+	_ = proto.Marshal
+	_ = fmt.Errorf
+	_ = math.Inf
+)
 
 // This is a compile-time assertion to ensure that this generated file
 // is compatible with the proto package it is being compiled against.
@@ -44,15 +47,19 @@ func (*Version) Descriptor() ([]byte, []int) {
 func (m *Version) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_Version.Unmarshal(m, b)
 }
+
 func (m *Version) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_Version.Marshal(b, m, deterministic)
 }
+
 func (m *Version) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Version.Merge(m, src)
 }
+
 func (m *Version) XXX_Size() int {
 	return xxx_messageInfo_Version.Size(m)
 }
+
 func (m *Version) XXX_DiscardUnknown() {
 	xxx_messageInfo_Version.DiscardUnknown(m)
 }
@@ -109,15 +116,19 @@ func (*ExtensionHandlerRequest) Descriptor() ([]byte, []int) {
 func (m *ExtensionHandlerRequest) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_ExtensionHandlerRequest.Unmarshal(m, b)
 }
+
 func (m *ExtensionHandlerRequest) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_ExtensionHandlerRequest.Marshal(b, m, deterministic)
 }
+
 func (m *ExtensionHandlerRequest) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ExtensionHandlerRequest.Merge(m, src)
 }
+
 func (m *ExtensionHandlerRequest) XXX_Size() int {
 	return xxx_messageInfo_ExtensionHandlerRequest.Size(m)
 }
+
 func (m *ExtensionHandlerRequest) XXX_DiscardUnknown() {
 	xxx_messageInfo_ExtensionHandlerRequest.DiscardUnknown(m)
 }
@@ -169,15 +180,19 @@ func (*ExtensionHandlerResponse) Descriptor() ([]byte, []int) {
 func (m *ExtensionHandlerResponse) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_ExtensionHandlerResponse.Unmarshal(m, b)
 }
+
 func (m *ExtensionHandlerResponse) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_ExtensionHandlerResponse.Marshal(b, m, deterministic)
 }
+
 func (m *ExtensionHandlerResponse) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_ExtensionHandlerResponse.Merge(m, src)
 }
+
 func (m *ExtensionHandlerResponse) XXX_Size() int {
 	return xxx_messageInfo_ExtensionHandlerResponse.Size(m)
 }
+
 func (m *ExtensionHandlerResponse) XXX_DiscardUnknown() {
 	xxx_messageInfo_ExtensionHandlerResponse.DiscardUnknown(m)
 }
@@ -227,15 +242,19 @@ func (*Wrapper) Descriptor() ([]byte, []int) {
 func (m *Wrapper) XXX_Unmarshal(b []byte) error {
 	return xxx_messageInfo_Wrapper.Unmarshal(m, b)
 }
+
 func (m *Wrapper) XXX_Marshal(b []byte, deterministic bool) ([]byte, error) {
 	return xxx_messageInfo_Wrapper.Marshal(b, m, deterministic)
 }
+
 func (m *Wrapper) XXX_Merge(src proto.Message) {
 	xxx_messageInfo_Wrapper.Merge(m, src)
 }
+
 func (m *Wrapper) XXX_Size() int {
 	return xxx_messageInfo_Wrapper.Size(m)
 }
+
 func (m *Wrapper) XXX_DiscardUnknown() {
 	xxx_messageInfo_Wrapper.DiscardUnknown(m)
 }

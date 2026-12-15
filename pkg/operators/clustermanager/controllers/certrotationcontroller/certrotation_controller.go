@@ -31,9 +31,11 @@ const (
 //
 // 1) SigningCertValidity * 1/5 * 1/5 > ResyncInterval * 2
 // 2) TargetCertValidity * 1/5 > ResyncInterval * 2
-var SigningCertValidity = time.Hour * 24 * 365
-var TargetCertValidity = time.Hour * 24 * 30
-var ResyncInterval = time.Minute * 5
+var (
+	SigningCertValidity = time.Hour * 24 * 365
+	TargetCertValidity  = time.Hour * 24 * 30
+	ResyncInterval      = time.Minute * 5
+)
 
 // certRotationController does:
 //

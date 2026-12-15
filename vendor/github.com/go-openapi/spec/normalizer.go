@@ -64,7 +64,6 @@ func normalizePaths(refPath, base string) string {
 			newBase := fmt.Sprintf("%s#%s", filepath.Join(filepath.Dir(base), filepath.FromSlash(refURL.Path)), refURL.Fragment)
 			return newBase
 		}
-
 	}
 	// copying fragment from ref to base
 	baseURL.Fragment = refURL.Fragment

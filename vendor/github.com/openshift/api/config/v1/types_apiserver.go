@@ -146,8 +146,7 @@ const (
 	EncryptionTypeAESCBC EncryptionType = "aescbc"
 )
 
-type APIServerStatus struct {
-}
+type APIServerStatus struct{}
 
 // +k8s:deepcopy-gen:interfaces=k8s.io/apimachinery/pkg/runtime.Object
 

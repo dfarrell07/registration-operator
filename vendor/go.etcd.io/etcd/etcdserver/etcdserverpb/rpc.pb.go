@@ -24,9 +24,11 @@ import (
 )
 
 // Reference imports to suppress errors if they are not otherwise used.
-var _ = proto.Marshal
-var _ = fmt.Errorf
-var _ = math.Inf
+var (
+	_ = proto.Marshal
+	_ = fmt.Errorf
+	_ = math.Inf
+)
 
 type AlarmType int32
 
@@ -41,6 +43,7 @@ var AlarmType_name = map[int32]string{
 	1: "NOSPACE",
 	2: "CORRUPT",
 }
+
 var AlarmType_value = map[string]int32{
 	"NONE":    0,
 	"NOSPACE": 1,
@@ -65,6 +68,7 @@ var RangeRequest_SortOrder_name = map[int32]string{
 	1: "ASCEND",
 	2: "DESCEND",
 }
+
 var RangeRequest_SortOrder_value = map[string]int32{
 	"NONE":    0,
 	"ASCEND":  1,
@@ -93,6 +97,7 @@ var RangeRequest_SortTarget_name = map[int32]string{
 	3: "MOD",
 	4: "VALUE",
 }
+
 var RangeRequest_SortTarget_value = map[string]int32{
 	"KEY":     0,
 	"VERSION": 1,
@@ -104,6 +109,7 @@ var RangeRequest_SortTarget_value = map[string]int32{
 func (x RangeRequest_SortTarget) String() string {
 	return proto.EnumName(RangeRequest_SortTarget_name, int32(x))
 }
+
 func (RangeRequest_SortTarget) EnumDescriptor() ([]byte, []int) {
 	return fileDescriptorRpc, []int{1, 1}
 }
@@ -123,6 +129,7 @@ var Compare_CompareResult_name = map[int32]string{
 	2: "LESS",
 	3: "NOT_EQUAL",
 }
+
 var Compare_CompareResult_value = map[string]int32{
 	"EQUAL":     0,
 	"GREATER":   1,
@@ -152,6 +159,7 @@ var Compare_CompareTarget_name = map[int32]string{
 	3: "VALUE",
 	4: "LEASE",
 }
+
 var Compare_CompareTarget_value = map[string]int32{
 	"VERSION": 0,
 	"CREATE":  1,
@@ -178,6 +186,7 @@ var WatchCreateRequest_FilterType_name = map[int32]string{
 	0: "NOPUT",
 	1: "NODELETE",
 }
+
 var WatchCreateRequest_FilterType_value = map[string]int32{
 	"NOPUT":    0,
 	"NODELETE": 1,
@@ -186,6 +195,7 @@ var WatchCreateRequest_FilterType_value = map[string]int32{
 func (x WatchCreateRequest_FilterType) String() string {
 	return proto.EnumName(WatchCreateRequest_FilterType_name, int32(x))
 }
+
 func (WatchCreateRequest_FilterType) EnumDescriptor() ([]byte, []int) {
 	return fileDescriptorRpc, []int{21, 0}
 }
@@ -203,6 +213,7 @@ var AlarmRequest_AlarmAction_name = map[int32]string{
 	1: "ACTIVATE",
 	2: "DEACTIVATE",
 }
+
 var AlarmRequest_AlarmAction_value = map[string]int32{
 	"GET":        0,
 	"ACTIVATE":   1,
@@ -212,6 +223,7 @@ var AlarmRequest_AlarmAction_value = map[string]int32{
 func (x AlarmRequest_AlarmAction) String() string {
 	return proto.EnumName(AlarmRequest_AlarmAction_name, int32(x))
 }
+
 func (AlarmRequest_AlarmAction) EnumDescriptor() ([]byte, []int) {
 	return fileDescriptorRpc, []int{54, 0}
 }
@@ -638,12 +650,15 @@ type isRequestOp_Request interface {
 type RequestOp_RequestRange struct {
 	RequestRange *RangeRequest `protobuf:"bytes,1,opt,name=request_range,json=requestRange,oneof"`
 }
+
 type RequestOp_RequestPut struct {
 	RequestPut *PutRequest `protobuf:"bytes,2,opt,name=request_put,json=requestPut,oneof"`
 }
+
 type RequestOp_RequestDeleteRange struct {
 	RequestDeleteRange *DeleteRangeRequest `protobuf:"bytes,3,opt,name=request_delete_range,json=requestDeleteRange,oneof"`
 }
+
 type RequestOp_RequestTxn struct {
 	RequestTxn *TxnRequest `protobuf:"bytes,4,opt,name=request_txn,json=requestTxn,oneof"`
 }
@@ -825,12 +840,15 @@ type isResponseOp_Response interface {
 type ResponseOp_ResponseRange struct {
 	ResponseRange *RangeResponse `protobuf:"bytes,1,opt,name=response_range,json=responseRange,oneof"`
 }
+
 type ResponseOp_ResponsePut struct {
 	ResponsePut *PutResponse `protobuf:"bytes,2,opt,name=response_put,json=responsePut,oneof"`
 }
+
 type ResponseOp_ResponseDeleteRange struct {
 	ResponseDeleteRange *DeleteRangeResponse `protobuf:"bytes,3,opt,name=response_delete_range,json=responseDeleteRange,oneof"`
 }
+
 type ResponseOp_ResponseTxn struct {
 	ResponseTxn *TxnResponse `protobuf:"bytes,4,opt,name=response_txn,json=responseTxn,oneof"`
 }
@@ -1020,15 +1038,19 @@ type isCompare_TargetUnion interface {
 type Compare_Version struct {
 	Version int64 `protobuf:"varint,4,opt,name=version,proto3,oneof"`
 }
+
 type Compare_CreateRevision struct {
 	CreateRevision int64 `protobuf:"varint,5,opt,name=create_revision,json=createRevision,proto3,oneof"`
 }
+
 type Compare_ModRevision struct {
 	ModRevision int64 `protobuf:"varint,6,opt,name=mod_revision,json=modRevision,proto3,oneof"`
 }
+
 type Compare_Value struct {
 	Value []byte `protobuf:"bytes,7,opt,name=value,proto3,oneof"`
 }
+
 type Compare_Lease struct {
 	Lease int64 `protobuf:"varint,8,opt,name=lease,proto3,oneof"`
 }
@@ -1351,8 +1373,7 @@ func (m *CompactionResponse) GetHeader() *ResponseHeader {
 	return nil
 }
 
-type HashRequest struct {
-}
+type HashRequest struct{}
 
 func (m *HashRequest) Reset()                    { *m = HashRequest{} }
 func (m *HashRequest) String() string            { return proto.CompactTextString(m) }
@@ -1435,8 +1456,7 @@ func (m *HashResponse) GetHash() uint32 {
 	return 0
 }
 
-type SnapshotRequest struct {
-}
+type SnapshotRequest struct{}
 
 func (m *SnapshotRequest) Reset()                    { *m = SnapshotRequest{} }
 func (m *SnapshotRequest) String() string            { return proto.CompactTextString(m) }
@@ -1503,9 +1523,11 @@ type isWatchRequest_RequestUnion interface {
 type WatchRequest_CreateRequest struct {
 	CreateRequest *WatchCreateRequest `protobuf:"bytes,1,opt,name=create_request,json=createRequest,oneof"`
 }
+
 type WatchRequest_CancelRequest struct {
 	CancelRequest *WatchCancelRequest `protobuf:"bytes,2,opt,name=cancel_request,json=cancelRequest,oneof"`
 }
+
 type WatchRequest_ProgressRequest struct {
 	ProgressRequest *WatchProgressRequest `protobuf:"bytes,3,opt,name=progress_request,json=progressRequest,oneof"`
 }
@@ -1746,8 +1768,7 @@ func (m *WatchCancelRequest) GetWatchId() int64 {
 
 // Requests the a watch stream progress status be sent in the watch response stream as soon as
 // possible.
-type WatchProgressRequest struct {
-}
+type WatchProgressRequest struct{}
 
 func (m *WatchProgressRequest) Reset()                    { *m = WatchProgressRequest{} }
 func (m *WatchProgressRequest) String() string            { return proto.CompactTextString(m) }
@@ -2131,8 +2152,7 @@ func (m *LeaseTimeToLiveResponse) GetKeys() [][]byte {
 	return nil
 }
 
-type LeaseLeasesRequest struct {
-}
+type LeaseLeasesRequest struct{}
 
 func (m *LeaseLeasesRequest) Reset()                    { *m = LeaseLeasesRequest{} }
 func (m *LeaseLeasesRequest) String() string            { return proto.CompactTextString(m) }
@@ -2385,8 +2405,7 @@ func (m *MemberUpdateResponse) GetMembers() []*Member {
 	return nil
 }
 
-type MemberListRequest struct {
-}
+type MemberListRequest struct{}
 
 func (m *MemberListRequest) Reset()                    { *m = MemberListRequest{} }
 func (m *MemberListRequest) String() string            { return proto.CompactTextString(m) }
@@ -2460,8 +2479,7 @@ func (m *MemberPromoteResponse) GetMembers() []*Member {
 	return nil
 }
 
-type DefragmentRequest struct {
-}
+type DefragmentRequest struct{}
 
 func (m *DefragmentRequest) Reset()                    { *m = DefragmentRequest{} }
 func (m *DefragmentRequest) String() string            { return proto.CompactTextString(m) }
@@ -2606,8 +2624,7 @@ func (m *AlarmResponse) GetAlarms() []*AlarmMember {
 	return nil
 }
 
-type StatusRequest struct {
-}
+type StatusRequest struct{}
 
 func (m *StatusRequest) Reset()                    { *m = StatusRequest{} }
 func (m *StatusRequest) String() string            { return proto.CompactTextString(m) }
@@ -2711,16 +2728,14 @@ func (m *StatusResponse) GetIsLearner() bool {
 	return false
 }
 
-type AuthEnableRequest struct {
-}
+type AuthEnableRequest struct{}
 
 func (m *AuthEnableRequest) Reset()                    { *m = AuthEnableRequest{} }
 func (m *AuthEnableRequest) String() string            { return proto.CompactTextString(m) }
 func (*AuthEnableRequest) ProtoMessage()               {}
 func (*AuthEnableRequest) Descriptor() ([]byte, []int) { return fileDescriptorRpc, []int{59} }
 
-type AuthDisableRequest struct {
-}
+type AuthDisableRequest struct{}
 
 func (m *AuthDisableRequest) Reset()                    { *m = AuthDisableRequest{} }
 func (m *AuthDisableRequest) String() string            { return proto.CompactTextString(m) }
@@ -2927,16 +2942,14 @@ func (m *AuthRoleGetRequest) GetRole() string {
 	return ""
 }
 
-type AuthUserListRequest struct {
-}
+type AuthUserListRequest struct{}
 
 func (m *AuthUserListRequest) Reset()                    { *m = AuthUserListRequest{} }
 func (m *AuthUserListRequest) String() string            { return proto.CompactTextString(m) }
 func (*AuthUserListRequest) ProtoMessage()               {}
 func (*AuthUserListRequest) Descriptor() ([]byte, []int) { return fileDescriptorRpc, []int{70} }
 
-type AuthRoleListRequest struct {
-}
+type AuthRoleListRequest struct{}
 
 func (m *AuthRoleListRequest) Reset()                    { *m = AuthRoleListRequest{} }
 func (m *AuthRoleListRequest) String() string            { return proto.CompactTextString(m) }
@@ -3426,8 +3439,10 @@ func init() {
 }
 
 // Reference imports to suppress errors if they are not otherwise used.
-var _ context.Context
-var _ grpc.ClientConn
+var (
+	_ context.Context
+	_ grpc.ClientConn
+)
 
 // This is a compile-time assertion to ensure that this generated file
 // is compatible with the grpc package it is being compiled against.
@@ -5541,6 +5556,7 @@ func (m *RequestOp_RequestRange) MarshalTo(dAtA []byte) (int, error) {
 	}
 	return i, nil
 }
+
 func (m *RequestOp_RequestPut) MarshalTo(dAtA []byte) (int, error) {
 	i := 0
 	if m.RequestPut != nil {
@@ -5555,6 +5571,7 @@ func (m *RequestOp_RequestPut) MarshalTo(dAtA []byte) (int, error) {
 	}
 	return i, nil
 }
+
 func (m *RequestOp_RequestDeleteRange) MarshalTo(dAtA []byte) (int, error) {
 	i := 0
 	if m.RequestDeleteRange != nil {
@@ -5569,6 +5586,7 @@ func (m *RequestOp_RequestDeleteRange) MarshalTo(dAtA []byte) (int, error) {
 	}
 	return i, nil
 }
+
 func (m *RequestOp_RequestTxn) MarshalTo(dAtA []byte) (int, error) {
 	i := 0
 	if m.RequestTxn != nil {
@@ -5583,6 +5601,7 @@ func (m *RequestOp_RequestTxn) MarshalTo(dAtA []byte) (int, error) {
 	}
 	return i, nil
 }
+
 func (m *ResponseOp) Marshal() (dAtA []byte, err error) {
 	size := m.Size()
 	dAtA = make([]byte, size)
@@ -5622,6 +5641,7 @@ func (m *ResponseOp_ResponseRange) MarshalTo(dAtA []byte) (int, error) {
 	}
 	return i, nil
 }
+
 func (m *ResponseOp_ResponsePut) MarshalTo(dAtA []byte) (int, error) {
 	i := 0
 	if m.ResponsePut != nil {
@@ -5636,6 +5656,7 @@ func (m *ResponseOp_ResponsePut) MarshalTo(dAtA []byte) (int, error) {
 	}
 	return i, nil
 }
+
 func (m *ResponseOp_ResponseDeleteRange) MarshalTo(dAtA []byte) (int, error) {
 	i := 0
 	if m.ResponseDeleteRange != nil {
@@ -5650,6 +5671,7 @@ func (m *ResponseOp_ResponseDeleteRange) MarshalTo(dAtA []byte) (int, error) {
 	}
 	return i, nil
 }
+
 func (m *ResponseOp_ResponseTxn) MarshalTo(dAtA []byte) (int, error) {
 	i := 0
 	if m.ResponseTxn != nil {
@@ -5664,6 +5686,7 @@ func (m *ResponseOp_ResponseTxn) MarshalTo(dAtA []byte) (int, error) {
 	}
 	return i, nil
 }
+
 func (m *Compare) Marshal() (dAtA []byte, err error) {
 	size := m.Size()
 	dAtA = make([]byte, size)
@@ -5720,6 +5743,7 @@ func (m *Compare_Version) MarshalTo(dAtA []byte) (int, error) {
 	i = encodeVarintRpc(dAtA, i, uint64(m.Version))
 	return i, nil
 }
+
 func (m *Compare_CreateRevision) MarshalTo(dAtA []byte) (int, error) {
 	i := 0
 	dAtA[i] = 0x28
@@ -5727,6 +5751,7 @@ func (m *Compare_CreateRevision) MarshalTo(dAtA []byte) (int, error) {
 	i = encodeVarintRpc(dAtA, i, uint64(m.CreateRevision))
 	return i, nil
 }
+
 func (m *Compare_ModRevision) MarshalTo(dAtA []byte) (int, error) {
 	i := 0
 	dAtA[i] = 0x30
@@ -5734,6 +5759,7 @@ func (m *Compare_ModRevision) MarshalTo(dAtA []byte) (int, error) {
 	i = encodeVarintRpc(dAtA, i, uint64(m.ModRevision))
 	return i, nil
 }
+
 func (m *Compare_Value) MarshalTo(dAtA []byte) (int, error) {
 	i := 0
 	if m.Value != nil {
@@ -5744,6 +5770,7 @@ func (m *Compare_Value) MarshalTo(dAtA []byte) (int, error) {
 	}
 	return i, nil
 }
+
 func (m *Compare_Lease) MarshalTo(dAtA []byte) (int, error) {
 	i := 0
 	dAtA[i] = 0x40
@@ -5751,6 +5778,7 @@ func (m *Compare_Lease) MarshalTo(dAtA []byte) (int, error) {
 	i = encodeVarintRpc(dAtA, i, uint64(m.Lease))
 	return i, nil
 }
+
 func (m *TxnRequest) Marshal() (dAtA []byte, err error) {
 	size := m.Size()
 	dAtA = make([]byte, size)
@@ -6124,6 +6152,7 @@ func (m *WatchRequest_CreateRequest) MarshalTo(dAtA []byte) (int, error) {
 	}
 	return i, nil
 }
+
 func (m *WatchRequest_CancelRequest) MarshalTo(dAtA []byte) (int, error) {
 	i := 0
 	if m.CancelRequest != nil {
@@ -6138,6 +6167,7 @@ func (m *WatchRequest_CancelRequest) MarshalTo(dAtA []byte) (int, error) {
 	}
 	return i, nil
 }
+
 func (m *WatchRequest_ProgressRequest) MarshalTo(dAtA []byte) (int, error) {
 	i := 0
 	if m.ProgressRequest != nil {
@@ -6152,6 +6182,7 @@ func (m *WatchRequest_ProgressRequest) MarshalTo(dAtA []byte) (int, error) {
 	}
 	return i, nil
 }
+
 func (m *WatchCreateRequest) Marshal() (dAtA []byte, err error) {
 	size := m.Size()
 	dAtA = make([]byte, size)
@@ -8472,6 +8503,7 @@ func encodeVarintRpc(dAtA []byte, offset int, v uint64) int {
 	dAtA[offset] = uint8(v)
 	return offset + 1
 }
+
 func (m *ResponseHeader) Size() (n int) {
 	var l int
 	_ = l
@@ -8653,6 +8685,7 @@ func (m *RequestOp_RequestRange) Size() (n int) {
 	}
 	return n
 }
+
 func (m *RequestOp_RequestPut) Size() (n int) {
 	var l int
 	_ = l
@@ -8662,6 +8695,7 @@ func (m *RequestOp_RequestPut) Size() (n int) {
 	}
 	return n
 }
+
 func (m *RequestOp_RequestDeleteRange) Size() (n int) {
 	var l int
 	_ = l
@@ -8671,6 +8705,7 @@ func (m *RequestOp_RequestDeleteRange) Size() (n int) {
 	}
 	return n
 }
+
 func (m *RequestOp_RequestTxn) Size() (n int) {
 	var l int
 	_ = l
@@ -8680,6 +8715,7 @@ func (m *RequestOp_RequestTxn) Size() (n int) {
 	}
 	return n
 }
+
 func (m *ResponseOp) Size() (n int) {
 	var l int
 	_ = l
@@ -8698,6 +8734,7 @@ func (m *ResponseOp_ResponseRange) Size() (n int) {
 	}
 	return n
 }
+
 func (m *ResponseOp_ResponsePut) Size() (n int) {
 	var l int
 	_ = l
@@ -8707,6 +8744,7 @@ func (m *ResponseOp_ResponsePut) Size() (n int) {
 	}
 	return n
 }
+
 func (m *ResponseOp_ResponseDeleteRange) Size() (n int) {
 	var l int
 	_ = l
@@ -8716,6 +8754,7 @@ func (m *ResponseOp_ResponseDeleteRange) Size() (n int) {
 	}
 	return n
 }
+
 func (m *ResponseOp_ResponseTxn) Size() (n int) {
 	var l int
 	_ = l
@@ -8725,6 +8764,7 @@ func (m *ResponseOp_ResponseTxn) Size() (n int) {
 	}
 	return n
 }
+
 func (m *Compare) Size() (n int) {
 	var l int
 	_ = l
@@ -8754,18 +8794,21 @@ func (m *Compare_Version) Size() (n int) {
 	n += 1 + sovRpc(uint64(m.Version))
 	return n
 }
+
 func (m *Compare_CreateRevision) Size() (n int) {
 	var l int
 	_ = l
 	n += 1 + sovRpc(uint64(m.CreateRevision))
 	return n
 }
+
 func (m *Compare_ModRevision) Size() (n int) {
 	var l int
 	_ = l
 	n += 1 + sovRpc(uint64(m.ModRevision))
 	return n
 }
+
 func (m *Compare_Value) Size() (n int) {
 	var l int
 	_ = l
@@ -8775,12 +8818,14 @@ func (m *Compare_Value) Size() (n int) {
 	}
 	return n
 }
+
 func (m *Compare_Lease) Size() (n int) {
 	var l int
 	_ = l
 	n += 1 + sovRpc(uint64(m.Lease))
 	return n
 }
+
 func (m *TxnRequest) Size() (n int) {
 	var l int
 	_ = l
@@ -8931,6 +8976,7 @@ func (m *WatchRequest_CreateRequest) Size() (n int) {
 	}
 	return n
 }
+
 func (m *WatchRequest_CancelRequest) Size() (n int) {
 	var l int
 	_ = l
@@ -8940,6 +8986,7 @@ func (m *WatchRequest_CancelRequest) Size() (n int) {
 	}
 	return n
 }
+
 func (m *WatchRequest_ProgressRequest) Size() (n int) {
 	var l int
 	_ = l
@@ -8949,6 +8996,7 @@ func (m *WatchRequest_ProgressRequest) Size() (n int) {
 	}
 	return n
 }
+
 func (m *WatchCreateRequest) Size() (n int) {
 	var l int
 	_ = l
@@ -9882,9 +9930,11 @@ func sovRpc(x uint64) (n int) {
 	}
 	return n
 }
+
 func sozRpc(x uint64) (n int) {
 	return sovRpc(uint64((x << 1) ^ uint64((int64(x) >> 63))))
 }
+
 func (m *ResponseHeader) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -10011,6 +10061,7 @@ func (m *ResponseHeader) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *RangeRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -10335,6 +10386,7 @@ func (m *RangeRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *RangeResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -10488,6 +10540,7 @@ func (m *RangeResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *PutRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -10679,6 +10732,7 @@ func (m *PutRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *PutResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -10795,6 +10849,7 @@ func (m *PutResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *DeleteRangeRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -10927,6 +10982,7 @@ func (m *DeleteRangeRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *DeleteRangeResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -11060,6 +11116,7 @@ func (m *DeleteRangeResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *RequestOp) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -11238,6 +11295,7 @@ func (m *RequestOp) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *ResponseOp) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -11416,6 +11474,7 @@ func (m *ResponseOp) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *Compare) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -11676,6 +11735,7 @@ func (m *Compare) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *TxnRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -11819,6 +11879,7 @@ func (m *TxnRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *TxnResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -11953,6 +12014,7 @@ func (m *TxnResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *CompactionRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -12042,6 +12104,7 @@ func (m *CompactionRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *CompactionResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -12125,6 +12188,7 @@ func (m *CompactionResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *HashRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -12175,6 +12239,7 @@ func (m *HashRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *HashKVRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -12244,6 +12309,7 @@ func (m *HashKVRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *HashKVResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -12365,6 +12431,7 @@ func (m *HashKVResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *HashResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -12467,6 +12534,7 @@ func (m *HashResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *SnapshotRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -12517,6 +12585,7 @@ func (m *SnapshotRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *SnapshotResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -12650,6 +12719,7 @@ func (m *SnapshotResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *WatchRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -12796,6 +12866,7 @@ func (m *WatchRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *WatchCreateRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -13068,6 +13139,7 @@ func (m *WatchCreateRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *WatchCancelRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -13137,6 +13209,7 @@ func (m *WatchCancelRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *WatchProgressRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -13187,6 +13260,7 @@ func (m *WatchProgressRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *WatchResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -13428,6 +13502,7 @@ func (m *WatchResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *LeaseGrantRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -13516,6 +13591,7 @@ func (m *LeaseGrantRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *LeaseGrantResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -13666,6 +13742,7 @@ func (m *LeaseGrantResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *LeaseRevokeRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -13735,6 +13812,7 @@ func (m *LeaseRevokeRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *LeaseRevokeResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -13818,6 +13896,7 @@ func (m *LeaseRevokeResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *LeaseCheckpoint) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -13906,6 +13985,7 @@ func (m *LeaseCheckpoint) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *LeaseCheckpointRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -13987,6 +14067,7 @@ func (m *LeaseCheckpointRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *LeaseCheckpointResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -14070,6 +14151,7 @@ func (m *LeaseCheckpointResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *LeaseKeepAliveRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -14139,6 +14221,7 @@ func (m *LeaseKeepAliveRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *LeaseKeepAliveResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -14260,6 +14343,7 @@ func (m *LeaseKeepAliveResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *LeaseTimeToLiveRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -14349,6 +14433,7 @@ func (m *LeaseTimeToLiveRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *LeaseTimeToLiveResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -14518,6 +14603,7 @@ func (m *LeaseTimeToLiveResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *LeaseLeasesRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -14568,6 +14654,7 @@ func (m *LeaseLeasesRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *LeaseStatus) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -14637,6 +14724,7 @@ func (m *LeaseStatus) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *LeaseLeasesResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -14751,6 +14839,7 @@ func (m *LeaseLeasesResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *Member) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -14927,6 +15016,7 @@ func (m *Member) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *MemberAddRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -15026,6 +15116,7 @@ func (m *MemberAddRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *MemberAddResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -15173,6 +15264,7 @@ func (m *MemberAddResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *MemberRemoveRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -15242,6 +15334,7 @@ func (m *MemberRemoveRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *MemberRemoveResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -15356,6 +15449,7 @@ func (m *MemberRemoveResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *MemberUpdateRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -15454,6 +15548,7 @@ func (m *MemberUpdateRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *MemberUpdateResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -15568,6 +15663,7 @@ func (m *MemberUpdateResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *MemberListRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -15618,6 +15714,7 @@ func (m *MemberListRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *MemberListResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -15732,6 +15829,7 @@ func (m *MemberListResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *MemberPromoteRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -15801,6 +15899,7 @@ func (m *MemberPromoteRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *MemberPromoteResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -15915,6 +16014,7 @@ func (m *MemberPromoteResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *DefragmentRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -15965,6 +16065,7 @@ func (m *DefragmentRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *DefragmentResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -16048,6 +16149,7 @@ func (m *DefragmentResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *MoveLeaderRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -16117,6 +16219,7 @@ func (m *MoveLeaderRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *MoveLeaderResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -16200,6 +16303,7 @@ func (m *MoveLeaderResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AlarmRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -16307,6 +16411,7 @@ func (m *AlarmRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AlarmMember) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -16395,6 +16500,7 @@ func (m *AlarmMember) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AlarmResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -16509,6 +16615,7 @@ func (m *AlarmResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *StatusRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -16559,6 +16666,7 @@ func (m *StatusRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *StatusResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -16834,6 +16942,7 @@ func (m *StatusResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthEnableRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -16884,6 +16993,7 @@ func (m *AuthEnableRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthDisableRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -16934,6 +17044,7 @@ func (m *AuthDisableRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthenticateRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -17042,6 +17153,7 @@ func (m *AuthenticateRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthUserAddRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -17183,6 +17295,7 @@ func (m *AuthUserAddRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthUserGetRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -17262,6 +17375,7 @@ func (m *AuthUserGetRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthUserDeleteRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -17341,6 +17455,7 @@ func (m *AuthUserDeleteRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthUserChangePasswordRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -17449,6 +17564,7 @@ func (m *AuthUserChangePasswordRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthUserGrantRoleRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -17557,6 +17673,7 @@ func (m *AuthUserGrantRoleRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthUserRevokeRoleRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -17665,6 +17782,7 @@ func (m *AuthUserRevokeRoleRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthRoleAddRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -17744,6 +17862,7 @@ func (m *AuthRoleAddRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthRoleGetRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -17823,6 +17942,7 @@ func (m *AuthRoleGetRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthUserListRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -17873,6 +17993,7 @@ func (m *AuthUserListRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthRoleListRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -17923,6 +18044,7 @@ func (m *AuthRoleListRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthRoleDeleteRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -18002,6 +18124,7 @@ func (m *AuthRoleDeleteRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthRoleGrantPermissionRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -18114,6 +18237,7 @@ func (m *AuthRoleGrantPermissionRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthRoleRevokePermissionRequest) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -18255,6 +18379,7 @@ func (m *AuthRoleRevokePermissionRequest) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthEnableResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -18338,6 +18463,7 @@ func (m *AuthEnableResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthDisableResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -18421,6 +18547,7 @@ func (m *AuthDisableResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthenticateResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -18533,6 +18660,7 @@ func (m *AuthenticateResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthUserAddResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -18616,6 +18744,7 @@ func (m *AuthUserAddResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthUserGetResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -18728,6 +18857,7 @@ func (m *AuthUserGetResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthUserDeleteResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -18811,6 +18941,7 @@ func (m *AuthUserDeleteResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthUserChangePasswordResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -18894,6 +19025,7 @@ func (m *AuthUserChangePasswordResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthUserGrantRoleResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -18977,6 +19109,7 @@ func (m *AuthUserGrantRoleResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthUserRevokeRoleResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -19060,6 +19193,7 @@ func (m *AuthUserRevokeRoleResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthRoleAddResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -19143,6 +19277,7 @@ func (m *AuthRoleAddResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthRoleGetResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -19257,6 +19392,7 @@ func (m *AuthRoleGetResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthRoleListResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -19369,6 +19505,7 @@ func (m *AuthRoleListResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthUserListResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -19481,6 +19618,7 @@ func (m *AuthUserListResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthRoleDeleteResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -19564,6 +19702,7 @@ func (m *AuthRoleDeleteResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthRoleGrantPermissionResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -19647,6 +19786,7 @@ func (m *AuthRoleGrantPermissionResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func (m *AuthRoleRevokePermissionResponse) Unmarshal(dAtA []byte) error {
 	l := len(dAtA)
 	iNdEx := 0
@@ -19730,6 +19870,7 @@ func (m *AuthRoleRevokePermissionResponse) Unmarshal(dAtA []byte) error {
 	}
 	return nil
 }
+
 func skipRpc(dAtA []byte) (n int, err error) {
 	l := len(dAtA)
 	iNdEx := 0

@@ -12,12 +12,12 @@ import (
 )
 
 var _ = Describe("Create klusterlet and then create a configmap by manifestwork", func() {
-	var klusterletName = fmt.Sprintf("e2e-klusterlet-%s", rand.String(6))
-	var clusterName = fmt.Sprintf("e2e-managedcluster-%s", rand.String(6))
-	var agentNamespace = fmt.Sprintf("e2e-agent-%s", rand.String(6))
-	var workName = fmt.Sprintf("e2e-work-configmap-%s", rand.String(6))
-	var configMapNamespace = "default"
-	var configMapName = fmt.Sprintf("e2e-configmap-%s", rand.String(6))
+	klusterletName := fmt.Sprintf("e2e-klusterlet-%s", rand.String(6))
+	clusterName := fmt.Sprintf("e2e-managedcluster-%s", rand.String(6))
+	agentNamespace := fmt.Sprintf("e2e-agent-%s", rand.String(6))
+	workName := fmt.Sprintf("e2e-work-configmap-%s", rand.String(6))
+	configMapNamespace := "default"
+	configMapName := fmt.Sprintf("e2e-configmap-%s", rand.String(6))
 
 	AfterEach(func() {
 		By(fmt.Sprintf("clean klusterlet %v resources after the test case", klusterletName))
